@@ -1,11 +1,11 @@
 {
   "manifest": {
-    "total_archived": 21128,
+    "total_archived": 21146,
     "retention_days": 14,
     "first_archived_at": "2026-09-23T16:43:07.215300+00:00",
-    "last_archived_at": "2026-12-04T22:56:00.265419+00:00",
+    "last_archived_at": "2026-12-05T04:01:29.976290+00:00",
     "oldest_event_timestamp": "2023-06-05T21:48:13+00:00",
-    "newest_event_timestamp": "2026-11-20T22:45:11+00:00",
+    "newest_event_timestamp": "2026-11-21T03:46:33+00:00",
     "cloud_sync_enabled": false
   },
   "events": {
@@ -915621,6 +915621,744 @@
       "title_pl": "Koalicja pod przewodnictwem Arabii Saudyjskiej twierdzi, że przechwyciła i zniszczyła dwie rakiety balistyczne wystrzelone przez Houthi w stronę Jazanu w S...",
       "text_pl": "Koalicja pod przewodnictwem Arabii Saudyjskiej twierdzi, że przechwyciła i zniszczyła dwa pociski balistyczne wystrzelone przez Houthi w kierunku Jazan w Arabii Saudyjskiej. https://yemen.liveuamap.com/en/2026/20-listopada-15-koalicja-saudiled-mówi-to-przechwycono",
       "archived_at": "2026-12-04T22:56:00.263047+00:00"
+    },
+    "514c82240179227a": {
+      "id": "514c82240179227a",
+      "timestamp": "2026-11-21T03:46:33+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "U.S. Defense Secretary Pete Hegseth has imposed new restrictions on defense cooperation with Canada through a classified...",
+      "text": "U.S. Defense Secretary Pete Hegseth has imposed new restrictions on defense cooperation with Canada through a classified memo, further straining relations between Washington and Ottawa. The Pentagon said the restrictions would not affect intelligence sharing or military cooperation through NATO and NORAD. Source: WaPo",
+      "location_name": "Inne",
+      "lat": 48.026,
+      "lon": 35.2334,
+      "url": "https://t.me/ClashReport/107088",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/107088"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/uDGIv9o1O3caElbSdDK0jA9-MyNIQxum4ozApqfLdvlw2bwGRaIxKRzBCFK0vdBffihYAN1hf1_RewLFKieyFB8KGOD2Hn0P9wKtfHwC4gk9uaAvDjXFSjZi__bWhwxmaNpcp6uYw6QQaSn42TmFzAjWazAUT8Fx4USgMuW7k4ctfQgLakENZg1yPtWwnp6StlkcEKy7bK1ZVs3DhfJWfLP3-iB5ynGvuG82zWEy0zMIV4tI82NJwbUr3veKx8LXSC7CjUy2SB1M8JW5VGhMfW1aUNGsM12RutY2GwQ9ZobY0HSz-I4n2FcHehsJomDvdYn6hT2MiQA_tSKU-m87ug.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-11-21T07:51:29.274419+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Sekretarz obrony USA Pete Hegseth nałożył nowe ograniczenia na współpracę obronną z Kanadą w drodze tajnego...",
+      "text_pl": "Sekretarz obrony USA Pete Hegseth w drodze tajnej notatki nałożył nowe ograniczenia na współpracę obronną z Kanadą, co jeszcze bardziej nadwyrężyło stosunki między Waszyngtonem a Ottawą. Pentagon stwierdził, że ograniczenia nie wpłyną na wymianę informacji wywiadowczych ani współpracę wojskową w ramach NATO i NORAD. źródło: WaPo",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "e3d4ff577d487731": {
+      "id": "e3d4ff577d487731",
+      "timestamp": "2026-11-21T00:21:03+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🛵 Група БпЛА на півночі Дніпропетровщини - курсом на Полтавщину.",
+      "text": "🛵 Група БпЛА на півночі Дніпропетровщини - курсом на Полтавщину.",
+      "location_name": "Dniepr",
+      "lat": 48.4647,
+      "lon": 35.0462,
+      "url": "https://t.me/kpszsu/97876",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97876"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 9,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813382+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🛵 Grupa BpLA na północy obwodu dniepropietrowskiego – w kierunku obwodu połtawskiego.",
+      "text_pl": "🛵 Grupa BpLA na północy obwodu dniepropietrowskiego – w kierunku obwodu połtawskiego.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "d4e4a03047783c9b": {
+      "id": "d4e4a03047783c9b",
+      "timestamp": "2026-11-21T00:18:46+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА з Кіровоградщини - на Вінниччину, курсом на Ладижин.",
+      "text": "🏍 Реактивний БпЛА з Кіровоградщини - на Вінниччину, курсом на Ладижин.",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.11,
+      "lon": 35.03,
+      "url": "https://t.me/kpszsu/97875",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97875"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813389+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy BSP z obwodu kirowogradzkiego – do obwodu winnickiego, w kierunku Ładziżyna.",
+      "text_pl": "🏍 Odrzutowy BSP z obwodu kirowogradzkiego – do obwodu winnickiego, w kierunku Ładziżyna.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "984436a573652492": {
+      "id": "984436a573652492",
+      "timestamp": "2026-11-21T00:17:43+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Група реактивних БпЛА з Херсонщини - на Миколаївщину, курсом на Снігурівку, Баштанку.",
+      "text": "🏍 Група реактивних БпЛА з Херсонщини - на Миколаївщину, курсом на Снігурівку, Баштанку.",
+      "location_name": "Chersoń",
+      "lat": 46.6354,
+      "lon": 32.6169,
+      "url": "https://t.me/kpszsu/97874",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97874"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813392+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Grupa odrzutowych UAV z obwodu chersońskiego – do obwodu mikołajowskiego, kierująca się w stronę Śnigurówki, Basztanki.",
+      "text_pl": "🏍 Grupa odrzutowych UAV z obwodu chersońskiego – do obwodu mikołajowskiego, kierująca się w stronę Śnigurówki, Basztanki.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "243f497d927131b9": {
+      "id": "243f497d927131b9",
+      "timestamp": "2026-11-21T00:15:44+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на Кривий Ріг зі сходу.",
+      "text": "🏍 Реактивний БпЛА на Кривий Ріг зі сходу.",
+      "location_name": "Krzywy Róg",
+      "lat": 47.9105,
+      "lon": 33.3918,
+      "url": "https://t.me/kpszsu/97873",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97873"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813393+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV do Krzywego Rogu od wschodu.",
+      "text_pl": "🏍 Odrzutowy UAV do Krzywego Rogu od wschodu.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "3bb160b5812a4d3c": {
+      "id": "3bb160b5812a4d3c",
+      "timestamp": "2026-11-21T00:15:20+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину.",
+      "text": "🏍 Реактивний БпЛА з Брянської обл., рф - на Чернігівщину.",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.0224,
+      "lon": 34.721,
+      "url": "https://t.me/kpszsu/97872",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97872"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813396+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Reaktywne BpLA z obwodu briańskiego, Federacja Rosyjska - do obwodu czernihowskiego.",
+      "text_pl": "🏍 Reaktywne BpLA z obwodu briańskiego, Federacja Rosyjska - do obwodu czernihowskiego.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "5e0466ecc9e5ecd4": {
+      "id": "5e0466ecc9e5ecd4",
+      "timestamp": "2026-11-21T00:02:26+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Миколаївщина: реактивні БпЛА у напрямку Первомайська зі сходу.",
+      "text": "🏍 Миколаївщина: реактивні БпЛА у напрямку Первомайська зі сходу.",
+      "location_name": "Mikołajów",
+      "lat": 46.975,
+      "lon": 31.9946,
+      "url": "https://t.me/kpszsu/97871",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97871"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813397+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód Mikołajowski: odrzutowe UAV w kierunku Pierwomajska od wschodu.",
+      "text_pl": "🏍 Obwód Mikołajowski: odrzutowe UAV w kierunku Pierwomajska od wschodu.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "a30413de45d25edc": {
+      "id": "a30413de45d25edc",
+      "timestamp": "2026-11-21T00:00:12+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Новий реактивний БпЛА курсом на Кривий Ріг",
+      "text": "🏍 Новий реактивний БпЛА курсом на Кривий Ріг",
+      "location_name": "Krzywy Róg",
+      "lat": 47.9105,
+      "lon": 33.3918,
+      "url": "https://t.me/kpszsu/97870",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97870"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813399+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Nowy odrzutowy UAV skierował się do Krzywego Rogu",
+      "text_pl": "🏍 Nowy odrzutowy UAV skierował się do Krzywego Rogu",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "f0bc4103fdc0eef7": {
+      "id": "f0bc4103fdc0eef7",
+      "timestamp": "2026-11-20T23:48:39+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 БпЛА з Кіровоградщини на Вінниччину (Бершадь)",
+      "text": "🏍 БпЛА з Кіровоградщини на Вінниччину (Бершадь)",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.0928,
+      "lon": 35.0288,
+      "url": "https://t.me/kpszsu/97869",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97869"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813408+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 UAV z obwodu kirowogradzkiego do obwodu winnickiego (Berszad)",
+      "text_pl": "🏍 UAV z obwodu kirowogradzkiego do obwodu winnickiego (Berszad)",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "76044b503a9c0010": {
+      "id": "76044b503a9c0010",
+      "timestamp": "2026-11-20T23:47:03+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Київщина: реактивний БпЛА в напрямку Гостомеля/Вишгорода з півночі.",
+      "text": "🏍 Київщина: реактивний БпЛА в напрямку Гостомеля/Вишгорода з півночі.",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/97868",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97868"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813410+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód kijowski: odrzutowy UAV w kierunku Gostomel/Wyszogród od północy.",
+      "text_pl": "🏍 Obwód kijowski: odrzutowy UAV w kierunku Gostomel/Wyszogród od północy.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "f59cf4cc4ff60079": {
+      "id": "f59cf4cc4ff60079",
+      "timestamp": "2026-11-20T23:44:39+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Київщина: Реактивні БпЛА через зону відчуження Чорнобильської АЕС курсом на захід.",
+      "text": "🏍 Київщина: Реактивні БпЛА через зону відчуження Чорнобильської АЕС курсом на захід.",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/97867",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97867"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813412+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód kijowski: Odrzutowe UAV przez strefę wykluczenia elektrowni jądrowej w Czarnobylu w kierunku zachodnim.",
+      "text_pl": "🏍 Obwód kijowski: Odrzutowe UAV przez strefę wykluczenia elektrowni jądrowej w Czarnobylu w kierunku zachodnim.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "d39a379cf5cfd9e8": {
+      "id": "d39a379cf5cfd9e8",
+      "timestamp": "2026-11-20T23:42:19+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🛵 Група БпЛА на Дніпро зі сходу.",
+      "text": "🛵 Група БпЛА на Дніпро зі сходу.",
+      "location_name": "Dniepr",
+      "lat": 48.4647,
+      "lon": 35.0462,
+      "url": "https://t.me/kpszsu/97866",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97866"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 9,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813413+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🛵 Grupa BpLA nad Dnieprem od wschodu.",
+      "text_pl": "🛵 Grupa BpLA nad Dnieprem od wschodu.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "21d1c45824d53e05": {
+      "id": "21d1c45824d53e05",
+      "timestamp": "2026-11-20T23:38:05+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 БпЛА з Кіровоградщини на Вінниччину (Бершадь)",
+      "text": "🏍 БпЛА з Кіровоградщини на Вінниччину (Бершадь)",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8816,
+      "lon": 35.051,
+      "url": "https://t.me/kpszsu/97865",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97865"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813415+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 UAV z obwodu kirowogradzkiego do obwodu winnickiego (Berszad)",
+      "text_pl": "🏍 UAV z obwodu kirowogradzkiego do obwodu winnickiego (Berszad)",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "b145daa0a93d0389": {
+      "id": "b145daa0a93d0389",
+      "timestamp": "2026-11-20T23:27:54+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Київщина: Реактивні БпЛА через зону відчуження Чорнобильської АЕС курсом на захід.",
+      "text": "🏍 Київщина: Реактивні БпЛА через зону відчуження Чорнобильської АЕС курсом на захід.",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/97864",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97864"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813416+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód kijowski: Odrzutowe UAV przez strefę wykluczenia elektrowni jądrowej w Czarnobylu w kierunku zachodnim.",
+      "text_pl": "🏍 Obwód kijowski: Odrzutowe UAV przez strefę wykluczenia elektrowni jądrowej w Czarnobylu w kierunku zachodnim.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "1c190b7dff2d6472": {
+      "id": "1c190b7dff2d6472",
+      "timestamp": "2026-11-20T23:24:13+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Eksplozja / Detonacja",
+      "tactical_icon": "💥",
+      "title": "Мощный хлопок прозвучал в центре Сочи — на парковке загорелся чёрный Range Rover. По данным «Базы», жители дома на улице...",
+      "text": "Мощный хлопок прозвучал в центре Сочи — на парковке загорелся чёрный Range Rover. По данным «Базы», жители дома на улице Роз услышали сразу три громких звука, похожих на взрывы. После этого на парковке заметили горящий автомобиль. На место прибыли пожарные, которые ликвидировали возгорание. Машина получила серьёзные повреждения. Что именно вызвало пожар и с чем связаны громкие хлопки, пока неизвестно. BAZA в Telegram BAZA в MAX",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.1092,
+      "lon": 34.877,
+      "url": "https://t.me/bazabazon/50980",
+      "tactical_sources": [
+        {
+          "name": "Baza",
+          "url": "https://t.me/bazabazon/50980"
+        },
+        {
+          "name": "Baza",
+          "url": "https://t.me/bazabazon"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/baza"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/nMmiE50-9yTCGA93jSqyeNAZCAIQIXzTXXDjyKYYMeUMq4PihqJGUu5JusVRGQY63rVr2RHGVQh4warSbE3IReSbTYA9km4AzPRoNOMPmRnap-ztl_6QhvhsSTdad2MgrQIcfWnMdsugMU1GW79yHvoilulSdijjtnTfv_vYmtbw4sw0iWdVvi-_oas8QxwfamtJCu44mnSzzel5ek_v2ckaOlTrVeDPWV75cL-WiCXHZ4WJe3aH3tRboNHax0LNsG0yYgcLvKmSmPgqujJvfBlfrhfD-1Ec5cqG3x3apj-8bGXufXt1FeLhQfCla_dlDTBSjD6P4_nUfN-tdWf-GA.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "bazabazon",
+      "added_at": "2026-11-21T00:28:58.813475+00:00",
+      "verified_by_sources": [
+        "bazabazon"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "W centrum Soczi rozległ się potężny huk – na parkingu zapalił się czarny Range Rover. Jak twierdzi Baza, mieszkańcy domu przy ul.",
+      "text_pl": "W centrum Soczi rozległ się potężny huk – na parkingu zapalił się czarny Range Rover. Jak podaje „Baza”, mieszkańcy domu przy ulicy Różanej natychmiast usłyszeli trzy głośne dźwięki przypominające wybuchy. Następnie na parkingu zauważono płonący samochód. Strażacy przybyli na miejsce i ugasili ogień. Samochód został poważnie uszkodzony. Nadal nie wiadomo, co dokładnie spowodowało pożar i co było przyczyną głośnych huków. BAZA w Telegramie BAZA w MAX",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "325ef7914e3c3b72": {
+      "id": "325ef7914e3c3b72",
+      "timestamp": "2026-11-20T23:18:54+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА в напрямку Запоріжжя зі сходу.",
+      "text": "🏍 Реактивні БпЛА в напрямку Запоріжжя зі сходу.",
+      "location_name": "Zaporoże",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "url": "https://t.me/kpszsu/97863",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97863"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813418+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Samoloty odrzutowe w kierunku Zaporoża od wschodu.",
+      "text_pl": "🏍 Samoloty odrzutowe w kierunku Zaporoża od wschodu.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "a9fdff770b8c780a": {
+      "id": "a9fdff770b8c780a",
+      "timestamp": "2026-11-20T23:09:09+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Eksplozja / Detonacja",
+      "tactical_icon": "💥",
+      "title": "Автомобиль взорвался в центральном районе Сочи. На месте работают экстренные службы. Как рассказали SHOT местные жители,...",
+      "text": "Автомобиль взорвался в центральном районе Сочи. На месте работают экстренные службы. Как рассказали SHOT местные жители, около 30 минут назад они услышали три гулких звука взрыва на улице Роз (микрорайон Центральный). После этого они увидели пламя от пожара. По их словам, взорвался чёрный Range Rover прямо около жилого дома. Внедорожник выгорел полностью. На месте уже работают экстренные службы. Информации о пострадавших и причинах ЧП в данный момент нет. ☺ Подписаться на SHOT: MAX , Telegram",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.1092,
+      "lon": 35.0204,
+      "url": "https://t.me/shot_shot/102310",
+      "tactical_sources": [
+        {
+          "name": "Shot",
+          "url": "https://t.me/shot_shot/102310"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/shot"
+        },
+        {
+          "name": "Shot",
+          "url": "https://t.me/shot_shot"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/ZET4UjvlNAkZirS1ljrCpSCKB-UxUhWDd4FjrZcjIj7i5sfNvu89nH3GyWvJgyJO37GoVoyWSJ_v2ANPRmZKgaDZN9vuIF46oKtdzCgVSsoDSvoGGaT-zZIcprEGfZC2A0HF80uaR0zg-fwYbxExMDh2cDwxjyT6Ndhchf5rCTPfNFGlEYx5Ra1F72vMyEGh2wnKsAINFjbPmnr8MVVctTDUz809B8YCflkyHJOSMY6WJOQYw8BCp6mSejKgSQfbQcQSH69445xUx3InRNce4CaIZ9glWnQQ50p5x3IITNUMCwMRjbKMh8KGQf_RU_hEbMVcKs--Syeqtj7YAI_Hlw.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "shot_shot",
+      "added_at": "2026-11-21T00:28:58.813487+00:00",
+      "verified_by_sources": [
+        "shot_shot"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "W centralnym regionie Soczi eksplodował samochód. Służby ratunkowe są na miejscu. Jak powiedzieli SHOT lokalni mieszkańcy,...",
+      "text_pl": "W centralnym regionie Soczi eksplodował samochód. Służby ratunkowe są na miejscu. Jak powiedzieli SHOT lokalni mieszkańcy, około 30 minut temu usłyszeli trzy huczące dźwięki eksplozji na ulicy Roz (dzielnica Centralna). Potem zobaczyli płomienie wydobywające się z ogniska. Według nich tuż obok budynku mieszkalnego eksplodował czarny Range Rover. SUV uległ całkowitemu spaleniu. Służby ratunkowe są już na miejscu. Na chwilę obecną nie ma informacji o ofiarach ani przyczynach zdarzenia. ☺ Subskrybuj SHOT: MAX, Telegram",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
+    },
+    "dfd272e48ff0f9ac": {
+      "id": "dfd272e48ff0f9ac",
+      "timestamp": "2026-11-20T23:03:49+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА курсом на Херсон.",
+      "text": "🏍 Реактивний БпЛА курсом на Херсон.",
+      "location_name": "Chersoń",
+      "lat": 46.6354,
+      "lon": 32.6169,
+      "url": "https://t.me/kpszsu/97862",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/97862"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-11-21T00:28:58.813420+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV skierował się do Chersonia.",
+      "text_pl": "🏍 Odrzutowy UAV skierował się do Chersonia.",
+      "archived_at": "2026-12-05T04:01:29.974315+00:00"
     }
   }
 }
