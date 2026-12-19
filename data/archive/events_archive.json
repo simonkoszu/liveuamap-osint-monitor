@@ -1,11 +1,11 @@
 {
   "manifest": {
-    "total_archived": 24713,
+    "total_archived": 24798,
     "retention_days": 14,
     "first_archived_at": "2026-09-23T16:43:07.215300+00:00",
-    "last_archived_at": "2026-12-19T00:01:40.085762+00:00",
+    "last_archived_at": "2026-12-19T04:15:23.509829+00:00",
     "oldest_event_timestamp": "2023-06-05T21:48:13+00:00",
-    "newest_event_timestamp": "2026-12-04T23:48:50+00:00",
+    "newest_event_timestamp": "2026-12-05T03:51:11+00:00",
     "cloud_sync_enabled": false
   },
   "events": {
@@ -1073827,6 +1073827,3521 @@
       "title_pl": "🏍 Odrzutowy BSP w kierunku Dołyńska (obwód kirowogradzki) od południa",
       "text_pl": "🏍 Odrzutowy BSP w kierunku Dołyńska (obwód kirowogradzki) od południa",
       "archived_at": "2026-12-19T00:01:40.083399+00:00"
+    },
+    "31bfc2b102e7de72": {
+      "id": "31bfc2b102e7de72",
+      "timestamp": "2026-12-05T03:51:11+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Львівщина: Реактивні БпЛА в р-ні Меденичів курсом на захід та в р-ні Дашава у напрямку Стрия",
+      "text": "🏍 Львівщина: Реактивні БпЛА в р-ні Меденичів курсом на захід та в р-ні Дашава у напрямку Стрия",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1068,
+      "lon": 35.2544,
+      "url": "https://t.me/kpszsu/102164",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102164"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655144+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód lwowski: Reaktywne UAV w obwodzie miedeniczowskim w kierunku zachodnim oraz w obwodzie daszawskim w kierunku Stryi",
+      "text_pl": "🏍 Obwód lwowski: Reaktywne UAV w obwodzie miedeniczowskim w kierunku zachodnim oraz w obwodzie daszawskim w kierunku Stryi",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "10dc7459c13213c0": {
+      "id": "10dc7459c13213c0",
+      "timestamp": "2026-12-05T03:39:40+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА в р-ні Новоукраїнки курсом на північ",
+      "text": "🏍 Реактивний БпЛА в р-ні Новоукраїнки курсом на північ",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1104,
+      "lon": 34.8068,
+      "url": "https://t.me/kpszsu/102163",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102163"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655151+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Jet BpLA w dzielnicy Nowoukrainki w kierunku północnym",
+      "text_pl": "🏍 Jet BpLA w dzielnicy Nowoukrainki w kierunku północnym",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "41bbcd307e5a67a9": {
+      "id": "41bbcd307e5a67a9",
+      "timestamp": "2026-12-05T03:38:28+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини",
+      "text": "🏍 Реактивні БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.158,
+      "lon": 34.8992,
+      "url": "https://t.me/kpszsu/102162",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102162"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655154+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowe UAV z obwodu briańskiego, Federacja Rosyjska, ➡️ na północ od obwodu czernihowskiego",
+      "text_pl": "🏍 Odrzutowe UAV z obwodu briańskiego, Federacja Rosyjska, ➡️ na północ od obwodu czernihowskiego",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "fe2e7a0491cbb59e": {
+      "id": "fe2e7a0491cbb59e",
+      "timestamp": "2026-12-05T03:37:38+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на Житомир з північного сходу",
+      "text": "🏍 Реактивний БпЛА на Житомир з північного сходу",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1496,
+      "lon": 34.751,
+      "url": "https://t.me/kpszsu/102161",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102161"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655157+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV na Żytomierz od północnego wschodu",
+      "text_pl": "🏍 Odrzutowy UAV na Żytomierz od północnego wschodu",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "a02c65f7787a700d": {
+      "id": "a02c65f7787a700d",
+      "timestamp": "2026-12-05T03:36:12+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА на Тернопільщині в р-ні н.п. Гримайлів та Микулинці курс західний",
+      "text": "🏍 Реактивні БпЛА на Тернопільщині в р-ні н.п. Гримайлів та Микулинці курс західний",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8316,
+      "lon": 34.8458,
+      "url": "https://t.me/kpszsu/102160",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102160"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655160+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Reaktywne BSP w obwodzie tarnopolskim w powiecie N.P. Kurs Grimailova i Mykulyntsi jest zachodni",
+      "text_pl": "🏍 Reaktywne BSP w obwodzie tarnopolskim w powiecie N.P. Kurs Grimailova i Mykulyntsi jest zachodni",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "e2ced665ebb39f05": {
+      "id": "e2ced665ebb39f05",
+      "timestamp": "2026-12-05T03:24:13+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА в р-ні Старої Синяви (Хмельниччина)",
+      "text": "🏍 Реактивний БпЛА в р-ні Старої Синяви (Хмельниччина)",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8292,
+      "lon": 35.2208,
+      "url": "https://t.me/kpszsu/102159",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102159"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655162+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV w rejonie Staraya Sinyava (obwód chmielnicki)",
+      "text_pl": "🏍 Odrzutowy UAV w rejonie Staraya Sinyava (obwód chmielnicki)",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "ff8f17f87102f011": {
+      "id": "ff8f17f87102f011",
+      "timestamp": "2026-12-05T03:23:55+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА південніше Хмельницького у напрямку н.п. Городок",
+      "text": "🏍 Реактивний БпЛА південніше Хмельницького у напрямку н.п. Городок",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9924,
+      "lon": 35.147,
+      "url": "https://t.me/kpszsu/102158",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102158"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655165+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV na południe od Chmielnickiego w kierunku n.p. Miasto",
+      "text_pl": "🏍 Odrzutowy UAV na południe od Chmielnickiego w kierunku n.p. Miasto",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "87f83e57b6e36ba5": {
+      "id": "87f83e57b6e36ba5",
+      "timestamp": "2026-12-05T03:16:50+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА в р-ні Старої Синяви (Хмельниччина)",
+      "text": "🏍 Реактивний БпЛА в р-ні Старої Синяви (Хмельниччина)",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9688,
+      "lon": 35.0762,
+      "url": "https://t.me/kpszsu/102157",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102157"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655175+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV w rejonie Staraya Sinyava (obwód chmielnicki)",
+      "text_pl": "🏍 Odrzutowy UAV w rejonie Staraya Sinyava (obwód chmielnicki)",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "6e3d685a28d07f98": {
+      "id": "6e3d685a28d07f98",
+      "timestamp": "2026-12-05T03:15:56+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Минимум 26 человек погибли в результате возгорания грузовика в туннеле на востоке Китая. Также есть пострадавшие. Трагед...",
+      "text": "Минимум 26 человек погибли в результате возгорания грузовика в туннеле на востоке Китая. Также есть пострадавшие. Трагедия произошла в городе Ниндэ в провинции Фуцзянь сегодня ночью. Тяжёлый полуприцеп загорелся в туннеле на скоростной трасе, после этого там образовалась пробка, а внутри начал быстро  распространяться едкий дым. Десятки водителей и пассажиров оказались в ловушке, многие в итоге не смогли покинуть место ЧП. Пожар на данный момент уже потушен, участок автомагистрали пока полностью закрыт для транспорта — на месте работают службы. ☺ Подписаться на SHOT: MAX , Telegram",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 47.826,
+      "lon": 35.0612,
+      "url": "https://t.me/shot_shot/102785",
+      "tactical_sources": [
+        {
+          "name": "Shot",
+          "url": "https://t.me/shot_shot/102785"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/shot"
+        },
+        {
+          "name": "Shot",
+          "url": "https://t.me/shot_shot"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/DebF6uuU3VWHKJfz7HQi7HnQJlXYUD0VcBQ--dQ78EQ5tC3EO4e1hYzQ1fDpiBQQCfzWtYlO9SDves6LVQjY6yyGAHdvzA-7hYVz3x8JgvwIguiTeks1z76nk9Co-GoKYa3pK1ACAkaGSN-0qfKf2u47jw7bIs8mk8xDfxobeIO_xwzmNvq4SJ3XFsQESmCe9eei1BQtia0h3T5ew9KAlBuBeky-zv716jhxyf8DMfOOqN9J_DdxEazQlsYV5j20mxD5kmugv_19M-qvxXuQaXdB4EHBz0l-wbS3d4OSQsMYZFHNQTtl4CvNjytGzMrLVkn5j_3lfxUH1Q2n0t3IUQ"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/a0025d1ef8.mp4?token=tx4fqFZJyO0jYAHVeqXVqqTDvRKiWDfKlled_Erk5C9ejdZmadxoE1BjUn_6-r7oSX9BvTxKhotrPld-rq61VBYOw0mPKYE8Z6odVsqBlF3LYwvTtjNPvjYR6RgyfwHyx_6c5WbLghzwIBo-90ZfYAxZF4nodDedQJ1qlTMAAXrIJkgYPONAYMSRELEZ8QBQ_JVZzGJykslQdSLkfwUkQARcMD-gpkd8Sw1Sv1Gt6WC2pVNcieqhtrWHCDddxivleRsqUsXub-7BwPoHponaSuU1omenZgzFyE-jeBRBLXhD14Elmc3Hw3epalZGGDf5zgWC1xzxbtoQsrpVsk1pzA",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "shot_shot",
+      "added_at": "2026-12-05T03:58:25.655328+00:00",
+      "verified_by_sources": [
+        "shot_shot"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Co najmniej 26 osób zginęło w pożarze ciężarówki w tunelu we wschodnich Chinach. Są też ofiary. Tragedia...",
+      "text_pl": "Co najmniej 26 osób zginęło w pożarze ciężarówki w tunelu we wschodnich Chinach. Są też ofiary. Do tragedii doszło dziś wieczorem w mieście Ningde w prowincji Fujian. Ciężka naczepa zapaliła się w tunelu na autostradzie dużej prędkości, po czym utworzył się tam korek, a wewnątrz szybko zaczął rozprzestrzeniać się gryzący dym. Dziesiątki kierowców i pasażerów zostało uwięzionych, a wielu ostatecznie nie było w stanie opuścić miejsca zdarzenia. Pożar został już ugaszony, odcinek autostrady jest w dalszym ciągu całkowicie zamknięty dla ruchu – na miejscu pracują służby. ☺ Subskrybuj SHOT: MAX, Telegram",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "e2501a7112d84ac4": {
+      "id": "e2501a7112d84ac4",
+      "timestamp": "2026-12-05T03:09:36+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА повз/на Славутич, Городню у напрямку Київщини",
+      "text": "🏍 Реактивні БпЛА повз/на Славутич, Городню у напрямку Київщини",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102155",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102155"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655178+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍Przepustka reaktywna BpLA/do Sławutycz, Horodnia w kierunku obwodu kijowskiego",
+      "text_pl": "🏍Przepustka reaktywna BpLA/do Sławutycz, Horodnia w kierunku obwodu kijowskiego",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "3ec22b25a230a7a0": {
+      "id": "3ec22b25a230a7a0",
+      "timestamp": "2026-12-05T03:07:17+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "🚀 Балістична ракета на Київ з півночі",
+      "text": "🚀 Балістична ракета на Київ з півночі",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102153",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102153"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Balistyczna"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 8,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655181+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🚀 Rakieta balistyczna na Kijów od północy",
+      "text_pl": "🚀 Rakieta balistyczna na Kijów od północy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "32fdb045313e8b79": {
+      "id": "32fdb045313e8b79",
+      "timestamp": "2026-12-05T03:06:56+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА через північ Черкащини західним курсом на Київщину",
+      "text": "🏍 Реактивні БпЛА через північ Черкащини західним курсом на Київщину",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102152",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102152"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655183+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowce UAV przez północ Czerkas zachodnim kursem do obwodu kijowskiego",
+      "text_pl": "🏍 Odrzutowce UAV przez północ Czerkas zachodnim kursem do obwodu kijowskiego",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "8f2a9c2d26d5d717": {
+      "id": "8f2a9c2d26d5d717",
+      "timestamp": "2026-12-05T03:06:11+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА через Очаків у напрямку Одещини",
+      "text": "🏍 Реактивні БпЛА через Очаків у напрямку Одещини",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9696,
+      "lon": 35.1002,
+      "url": "https://t.me/kpszsu/102151",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102151"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655184+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Samoloty odrzutowe przez Oczaków w kierunku Odeszczyny",
+      "text_pl": "🏍 Samoloty odrzutowe przez Oczaków w kierunku Odeszczyny",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "6cc3c859f7cfe3ac": {
+      "id": "6cc3c859f7cfe3ac",
+      "timestamp": "2026-12-05T03:04:31+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА в р-ні Радомишля (Житомирщина)",
+      "text": "🏍 Реактивні БпЛА в р-ні Радомишля (Житомирщина)",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.148,
+      "lon": 34.9406,
+      "url": "https://t.me/kpszsu/102149",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102149"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655186+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowe UAV w powiecie radomyskim (obwód żytomierski)",
+      "text_pl": "🏍 Odrzutowe UAV w powiecie radomyskim (obwód żytomierski)",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "f1349980bfb73cf9": {
+      "id": "f1349980bfb73cf9",
+      "timestamp": "2026-12-05T03:04:17+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Obrona Przeciwlotnicza",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "🟣 Загроза балістики з Брянська. Увага. Імовірний пуск балістичних ракет комплексів «Іскандер» / С-400. або робота ворожо...",
+      "text": "🟣 Загроза балістики з Брянська. Увага. Імовірний пуск балістичних ракет комплексів «Іскандер» / С-400. або робота ворожої ППО С-300. Не знаходьтесь під відкритим небом — це небезпечно!",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1476,
+      "lon": 34.9412,
+      "url": "https://t.me/war_monitor/48184",
+      "tactical_sources": [
+        {
+          "name": "#war_monitor",
+          "url": "https://t.me/war_monitor/48184"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Balistyczna",
+        "Obrona Przeciwlotnicza (OPL)"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 8,
+      "source_channel": "war_monitor",
+      "added_at": "2026-12-05T03:58:25.655268+00:00",
+      "verified_by_sources": [
+        "war_monitor"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🟣 Zagrożenie balistyczne z Briańska. OSTRZEŻENIE. Prawdopodobne wystrzelenie rakiet balistycznych kompleksu „Iskander” / S-400. albo wrogie dzieło...",
+      "text_pl": "🟣 Zagrożenie balistyczne z Briańska. OSTRZEŻENIE. Prawdopodobne wystrzelenie rakiet balistycznych kompleksu „Iskander” / S-400. lub dzieło wroga przeciwlotniczego S-300. Nie przebywaj na świeżym powietrzu – jest to niebezpieczne!",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "410e2333bb596fd7": {
+      "id": "410e2333bb596fd7",
+      "timestamp": "2026-12-05T03:03:37+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА з Житомирщини на північ Вінниччини",
+      "text": "🏍 Реактивний БпЛА з Житомирщини на північ Вінниччини",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8316,
+      "lon": 35.1584,
+      "url": "https://t.me/kpszsu/102148",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102148"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655188+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV z obwodu żytomierskiego na północ od obwodu winnickiego",
+      "text_pl": "🏍 Odrzutowy UAV z obwodu żytomierskiego na północ od obwodu winnickiego",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "fed354b722a8ff82": {
+      "id": "fed354b722a8ff82",
+      "timestamp": "2026-12-05T02:40:22+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА у напрямку Білої Церкви зі сходу",
+      "text": "🏍 Реактивні БпЛА у напрямку Білої Церкви зі сходу",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8164,
+      "lon": 35.2628,
+      "url": "https://t.me/kpszsu/102147",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102147"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655190+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Samoloty odrzutowe w kierunku Białej Cerkwi od wschodu",
+      "text_pl": "🏍 Samoloty odrzutowe w kierunku Białej Cerkwi od wschodu",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "ec95404e21a1b7b5": {
+      "id": "ec95404e21a1b7b5",
+      "timestamp": "2026-12-05T02:39:38+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА з півночі Київщини на Житомирщину західним курсом",
+      "text": "🏍 Реактивний БпЛА з півночі Київщини на Житомирщину західним курсом",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102146",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102146"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655192+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy UAV z północy obwodu kijowskiego do obwodu żytomierskiego kursem zachodnim",
+      "text_pl": "🏍 Odrzutowy UAV z północy obwodu kijowskiego do obwodu żytomierskiego kursem zachodnim",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "3b31659a5e5dc712": {
+      "id": "3b31659a5e5dc712",
+      "timestamp": "2026-12-05T02:36:12+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на Миколаївщині в р-ні Ольшанського курсом на північ",
+      "text": "🏍 Реактивний БпЛА на Миколаївщині в р-ні Ольшанського курсом на північ",
+      "location_name": "Mikołajów",
+      "lat": 46.975,
+      "lon": 31.9946,
+      "url": "https://t.me/kpszsu/102144",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102144"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655195+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "rybar"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Reaktywne BpLA w obwodzie mikołajowskim w powiecie olszańskim w kierunku północnym",
+      "text_pl": "🏍 Reaktywne BpLA w obwodzie mikołajowskim w powiecie olszańskim w kierunku północnym",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "33cc6c76de4229e7": {
+      "id": "33cc6c76de4229e7",
+      "timestamp": "2026-12-05T02:35:24+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА на Одещині в р-ні Березівки та Ширяєва курсом на північ",
+      "text": "🏍 Реактивні БпЛА на Одещині в р-ні Березівки та Ширяєва курсом на північ",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1884,
+      "lon": 34.9892,
+      "url": "https://t.me/kpszsu/102143",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102143"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655196+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowe UAV w obwodzie odeskim w obwodach Berezovka i Shiryaeva zmierzają na północ",
+      "text_pl": "🏍 Odrzutowe UAV w obwodzie odeskim w obwodach Berezovka i Shiryaeva zmierzają na północ",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "a47f949c19b6bc85": {
+      "id": "a47f949c19b6bc85",
+      "timestamp": "2026-12-05T02:33:19+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА на Київщині в р-ні Переяслава та Ржищова курсом на захід",
+      "text": "🏍 Реактивні БпЛА на Київщині в р-ні Переяслава та Ржищова курсом на захід",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102142",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102142"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655199+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowe UAV w obwodzie kijowskim w obwodach perejasławskim i rzyszczewskim w kierunku zachodnim",
+      "text_pl": "🏍 Odrzutowe UAV w obwodzie kijowskim w obwodach perejasławskim i rzyszczewskim w kierunku zachodnim",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "fa6ea93c7416ef02": {
+      "id": "fa6ea93c7416ef02",
+      "timestamp": "2026-12-05T02:31:03+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини",
+      "text": "🏍 Реактивні БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 47.8328,
+      "lon": 34.7672,
+      "url": "https://t.me/kpszsu/102141",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102141"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655201+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowe UAV z obwodu briańskiego, Federacja Rosyjska, ➡️ na północ od obwodu czernihowskiego",
+      "text_pl": "🏍 Odrzutowe UAV z obwodu briańskiego, Federacja Rosyjska, ➡️ na północ od obwodu czernihowskiego",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "3ba2fd39cb8f52f9": {
+      "id": "3ba2fd39cb8f52f9",
+      "timestamp": "2026-12-05T02:18:23+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на Полтавщині в р-ні Оржиці курс північно-західний.",
+      "text": "🏍 Реактивний БпЛА на Полтавщині в р-ні Оржиці курс північно-західний.",
+      "location_name": "Połtawa",
+      "lat": 49.5883,
+      "lon": 34.5514,
+      "url": "https://t.me/kpszsu/102140",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102140"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655203+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Reaktywny BSP w obwodzie połtawskim, rejon Orżycki, kurs północno-zachodni.",
+      "text_pl": "🏍 Reaktywny BSP w obwodzie połtawskim, rejon Orżycki, kurs północno-zachodni.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "d4c887a44087de21": {
+      "id": "d4c887a44087de21",
+      "timestamp": "2026-12-05T02:16:25+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА з півночі Київщини на Житомирщину західним курсом",
+      "text": "🏍 Реактивний БпЛА з півночі Київщини на Житомирщину західним курсом",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102139",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102139"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655205+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy UAV z północy obwodu kijowskiego do obwodu żytomierskiego kursem zachodnim",
+      "text_pl": "🏍 Odrzutowy UAV z północy obwodu kijowskiego do obwodu żytomierskiego kursem zachodnim",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "e028da6e1bf69e46": {
+      "id": "e028da6e1bf69e46",
+      "timestamp": "2026-12-05T02:15:11+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Миколаївщина: реактивні БпЛА курсом на Очаків з моря",
+      "text": "🏍 Миколаївщина: реактивні БпЛА курсом на Очаків з моря",
+      "location_name": "Mikołajów",
+      "lat": 46.975,
+      "lon": 31.9946,
+      "url": "https://t.me/kpszsu/102138",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102138"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655207+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "rybar"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Obwód Mikołajowski: odrzutowe UAV skierowały się od strony morza do Oczakowa",
+      "text_pl": "🏍 Obwód Mikołajowski: odrzutowe UAV skierowały się od strony morza do Oczakowa",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "edfa5039c11cfe7c": {
+      "id": "edfa5039c11cfe7c",
+      "timestamp": "2026-12-05T02:07:00+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на Дніпро з півночі",
+      "text": "🏍 Реактивний БпЛА на Дніпро з півночі",
+      "location_name": "Dniepr",
+      "lat": 48.4647,
+      "lon": 35.0462,
+      "url": "https://t.me/kpszsu/102137",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102137"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 9,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655209+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "rybar",
+        "vanek_nikolaev"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy UAV nad Dnieprem od północy",
+      "text_pl": "🏍 Odrzutowy UAV nad Dnieprem od północy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "ba9c0dfc9860629e": {
+      "id": "ba9c0dfc9860629e",
+      "timestamp": "2026-12-05T01:53:25+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА в р-ні Дніпра курс північний",
+      "text": "🏍 Реактивний БпЛА в р-ні Дніпра курс північний",
+      "location_name": "Dniepr",
+      "lat": 48.4647,
+      "lon": 35.0462,
+      "url": "https://t.me/kpszsu/102136",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102136"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 9,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655211+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "rybar",
+        "vanek_nikolaev"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Reaktywne BpLA w rejonie Dniepru, w kierunku północnym",
+      "text_pl": "🏍 Reaktywne BpLA w rejonie Dniepru, w kierunku północnym",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "d3766cf00c8189d5": {
+      "id": "d3766cf00c8189d5",
+      "timestamp": "2026-12-05T01:52:31+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА з Дніпропетровщини на південь Полтавщини західним курсом",
+      "text": "🏍 Реактивний БпЛА з Дніпропетровщини на південь Полтавщини західним курсом",
+      "location_name": "Dniepr",
+      "lat": 48.4647,
+      "lon": 35.0462,
+      "url": "https://t.me/kpszsu/102135",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102135"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 9,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655213+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "rybar",
+        "vanek_nikolaev"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy UAV z obwodu dniepropietrowskiego na południe od obwodu połtawskiego na kursie zachodnim",
+      "text_pl": "🏍 Odrzutowy UAV z obwodu dniepropietrowskiego na południe od obwodu połtawskiego na kursie zachodnim",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "12181d35f871ea8f": {
+      "id": "12181d35f871ea8f",
+      "timestamp": "2026-12-05T01:51:39+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Чернігівщина: реактивні БпЛА повз Славутич, курс південний.",
+      "text": "🏍 Чернігівщина: реактивні БпЛА повз Славутич, курс південний.",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.166,
+      "lon": 35.1908,
+      "url": "https://t.me/kpszsu/102134",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102134"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655215+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód czernihowski: odrzutowe UAV miną Sławutycz, kierując się na południe.",
+      "text_pl": "🏍 Obwód czernihowski: odrzutowe UAV miną Sławutycz, kierując się na południe.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "3f528b2441cf3397": {
+      "id": "3f528b2441cf3397",
+      "timestamp": "2026-12-05T01:50:41+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА північніше Житомира курсом на захід",
+      "text": "🏍 Реактивний БпЛА північніше Житомира курсом на захід",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9636,
+      "lon": 35.2238,
+      "url": "https://t.me/kpszsu/102133",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102133"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655218+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV na północ od Żytomierza, kierujący się na zachód",
+      "text_pl": "🏍 Odrzutowy UAV na północ od Żytomierza, kierujący się na zachód",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "79a75b82076b9136": {
+      "id": "79a75b82076b9136",
+      "timestamp": "2026-12-05T01:47:48+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "🚀 Ще балістична ракета на Київ з півночі",
+      "text": "🚀 Ще балістична ракета на Київ з півночі",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102132",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102132"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Balistyczna"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 8,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655220+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🚀 Kolejny rakieta balistyczna na Kijów z północy",
+      "text_pl": "🚀 Kolejny rakieta balistyczna na Kijów z północy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "6fe5aefc6ba143f3": {
+      "id": "6fe5aefc6ba143f3",
+      "timestamp": "2026-12-05T01:47:26+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Eksplozja / Detonacja",
+      "tactical_icon": "💥",
+      "title": "💥 Вибухи лунали у Києві. Загроза балістики з Брянська триває",
+      "text": "💥 Вибухи лунали у Києві. Загроза балістики з Брянська триває",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8004,
+      "lon": 34.775,
+      "url": "https://t.me/war_monitor/48179",
+      "tactical_sources": [
+        {
+          "name": "#war_monitor",
+          "url": "https://t.me/war_monitor/48179"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "war_monitor",
+      "added_at": "2026-12-05T03:58:25.655270+00:00",
+      "verified_by_sources": [
+        "war_monitor"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "💥 W Kijowie rozległy się eksplozje. Zagrożenie balistyczne ze strony Briańska trwa",
+      "text_pl": "💥 W Kijowie rozległy się eksplozje. Zagrożenie balistyczne ze strony Briańska trwa",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "5af2691baec49ee5": {
+      "id": "5af2691baec49ee5",
+      "timestamp": "2026-12-05T01:45:53+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "🚀 Балістична ракета на Київ з півночі",
+      "text": "🚀 Балістична ракета на Київ з півночі",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102131",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102131"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Balistyczna"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 8,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655222+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🚀 Rakieta balistyczna na Kijów od północy",
+      "text_pl": "🚀 Rakieta balistyczna na Kijów od północy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "f883de70b5547108": {
+      "id": "f883de70b5547108",
+      "timestamp": "2026-12-05T01:45:19+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "🚀 Балістична ракета на Київ з півночі",
+      "text": "🚀 Балістична ракета на Київ з півночі",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102130",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102130"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Balistyczna"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 8,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655224+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🚀 Rakieta balistyczna na Kijów od północy",
+      "text_pl": "🚀 Rakieta balistyczna na Kijów od północy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "1e173c52c8c47061": {
+      "id": "1e173c52c8c47061",
+      "timestamp": "2026-12-05T01:43:51+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "🚀 Ще балістична ракета на Київ з півночі",
+      "text": "🚀 Ще балістична ракета на Київ з півночі",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102129",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102129"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Balistyczna"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 8,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655226+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🚀 Kolejny rakieta balistyczna na Kijów z północy",
+      "text_pl": "🚀 Kolejny rakieta balistyczna na Kijów z północy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "217b8f44472b9460": {
+      "id": "217b8f44472b9460",
+      "timestamp": "2026-12-05T01:43:34+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "🚀 Балістична ракета на Київ з півночі",
+      "text": "🚀 Балістична ракета на Київ з півночі",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102128",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102128"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Balistyczna"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 8,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655228+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🚀 Rakieta balistyczna na Kijów od północy",
+      "text_pl": "🚀 Rakieta balistyczna na Kijów od północy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "3d392c2112202117": {
+      "id": "3d392c2112202117",
+      "timestamp": "2026-12-05T01:43:07+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА в р-ні Київського водосховища у напрямку Києва",
+      "text": "🏍 Реактивний БпЛА в р-ні Київського водосховища у напрямку Києва",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102127",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102127"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655230+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy UAV w rejonie Zalewu Kijowskiego w kierunku Kijowa",
+      "text_pl": "🏍 Odrzutowy UAV w rejonie Zalewu Kijowskiego w kierunku Kijowa",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "5e61b1c2d24c69fd": {
+      "id": "5e61b1c2d24c69fd",
+      "timestamp": "2026-12-05T01:41:00+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Obrona Przeciwlotnicza",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "🟣 Загроза балістики з Брянська. Увага. Імовірний пуск балістичних ракет комплексів «Іскандер» / С-400. або робота ворожо...",
+      "text": "🟣 Загроза балістики з Брянська. Увага. Імовірний пуск балістичних ракет комплексів «Іскандер» / С-400. або робота ворожої ППО С-300. Не знаходьтесь під відкритим небом — це небезпечно!",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1008,
+      "lon": 34.8974,
+      "url": "https://t.me/war_monitor/48173",
+      "tactical_sources": [
+        {
+          "name": "#war_monitor",
+          "url": "https://t.me/war_monitor/48173"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Balistyczna",
+        "Obrona Przeciwlotnicza (OPL)"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 8,
+      "source_channel": "war_monitor",
+      "added_at": "2026-12-05T03:58:25.655272+00:00",
+      "verified_by_sources": [
+        "war_monitor"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🟣 Zagrożenie balistyczne z Briańska. OSTRZEŻENIE. Prawdopodobne wystrzelenie rakiet balistycznych kompleksu „Iskander” / S-400. albo wrogie dzieło...",
+      "text_pl": "🟣 Zagrożenie balistyczne z Briańska. OSTRZEŻENIE. Prawdopodobne wystrzelenie rakiet balistycznych kompleksu „Iskander” / S-400. lub dzieło wroga przeciwlotniczego S-300. Nie przebywaj na świeżym powietrzu – jest to niebezpieczne!",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "9d36c1ec45acb3b1": {
+      "id": "9d36c1ec45acb3b1",
+      "timestamp": "2026-12-05T01:38:02+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на півночі Черкащини курс південно-західний",
+      "text": "🏍 Реактивний БпЛА на півночі Черкащини курс південно-західний",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9644,
+      "lon": 35.1812,
+      "url": "https://t.me/kpszsu/102125",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102125"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655233+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV na północy Czerkaszczyny jest na kursie południowo-zachodnim",
+      "text_pl": "🏍 Odrzutowy UAV na północy Czerkaszczyny jest na kursie południowo-zachodnim",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "0ad2605f24749eed": {
+      "id": "0ad2605f24749eed",
+      "timestamp": "2026-12-05T01:35:00+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини",
+      "text": "🏍 Реактивні БпЛА з Брянської обл., рф, ➡️ на північ Чернігівщини",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 47.9364,
+      "lon": 34.9736,
+      "url": "https://t.me/kpszsu/102124",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102124"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655235+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowe UAV z obwodu briańskiego, Federacja Rosyjska, ➡️ na północ od obwodu czernihowskiego",
+      "text_pl": "🏍 Odrzutowe UAV z obwodu briańskiego, Federacja Rosyjska, ➡️ na północ od obwodu czernihowskiego",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "0661ef36eab15d3d": {
+      "id": "0661ef36eab15d3d",
+      "timestamp": "2026-12-05T01:27:11+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА з півночі Київщини на Житомирщину у напрямку Коростеня",
+      "text": "🏍 Реактивні БпЛА з півночі Київщини на Житомирщину  у напрямку Коростеня",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102123",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102123"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655237+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Samoloty odrzutowe z północy obwodu kijowskiego do obwodu żytomierskiego w kierunku Korostenia",
+      "text_pl": "🏍 Samoloty odrzutowe z północy obwodu kijowskiego do obwodu żytomierskiego w kierunku Korostenia",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "f6e7447ada714ce7": {
+      "id": "f6e7447ada714ce7",
+      "timestamp": "2026-12-05T01:15:43+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на Кіровоградщині в р-ні Смоліного курс північний",
+      "text": "🏍 Реактивний БпЛА на Кіровоградщині в р-ні Смоліного курс північний",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.916,
+      "lon": 34.9808,
+      "url": "https://t.me/kpszsu/102121",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102121"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655239+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Reaktywny BSP w rejonie Kirowogradzkim w powiecie smolińskim w kierunku północnym",
+      "text_pl": "🏍 Reaktywny BSP w rejonie Kirowogradzkim w powiecie smolińskim w kierunku północnym",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "110e09d4d971cb72": {
+      "id": "110e09d4d971cb72",
+      "timestamp": "2026-12-05T01:12:00+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Північ Сумщини та північ Чернігівщини реактивні БпЛА західним курсом на Київщину",
+      "text": "🏍 Північ Сумщини та північ Чернігівщини реактивні БпЛА західним курсом на Київщину",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102119",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102119"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655241+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Północ obwodu sumskiego i północ obwodu czernihowskiego znajdują się odrzutowe UAV na kursie zachodnim do obwodu kijowskiego",
+      "text_pl": "🏍 Północ obwodu sumskiego i północ obwodu czernihowskiego znajdują się odrzutowe UAV na kursie zachodnim do obwodu kijowskiego",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "11ae08812998d7eb": {
+      "id": "11ae08812998d7eb",
+      "timestamp": "2026-12-05T01:11:24+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: Not only will we not apologize for what the West has achieved, but we will promote that heritage proudly. We will...",
+      "text": "Trump: Not only will we not apologize for what the West has achieved, but we will promote that heritage proudly. We will brag about it because what we’ve done is incredible.",
+      "location_name": "Inne",
+      "lat": 47.9728,
+      "lon": 34.8116,
+      "url": "https://t.me/ClashReport/108800",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108800"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/E1QoYrSdjWP8I7IAfKfqY7YT_WMMb1PHR2aGNUkx553qE3O_P8r_kfdPXAGvAmL9ZeqfhBmkOOF0_lvel-6cRjnolKseBCbzA3NsWzabJAeHLG6UeHR3T5KSDAbsDRHcC-_OGWFgcPQ4tX6xKLoliiaOQGrIfmcm_MT9aeFdAL2nh-rxYKpH1d7MaOHhHr5ilLQ69JnWGzYFfx5rfe9YXBgdX6Jg6SopO-vH-dZNT_bXf3tsRjhjvQLor1aW2HvxUbF_ipTSE53Vbpe07d7vq9ZhTrYz1exTGurYiJcG-c1bROPkc-VTNJ0SudaSVx63l3MKChGBs27nu0GFVv9SmQ"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655365+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Nie tylko nie będziemy przepraszać za to, co Zachód osiągnął, ale z dumą będziemy promować to dziedzictwo. Będziemy...",
+      "text_pl": "Trump: Nie tylko nie będziemy przepraszać za to, co Zachód osiągnął, ale z dumą będziemy promować to dziedzictwo. Będziemy się tym chwalić, bo to, czego zrobiliśmy, jest niesamowite.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "1960df9c6d0a4141": {
+      "id": "1960df9c6d0a4141",
+      "timestamp": "2026-12-05T01:10:35+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА у напрямку Золотоноші з півночі",
+      "text": "🏍 Реактивний БпЛА у напрямку Золотоноші з півночі",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.06,
+      "lon": 34.9652,
+      "url": "https://t.me/kpszsu/102118",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102118"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655243+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV w kierunku Zolotonoshi od północy",
+      "text_pl": "🏍 Odrzutowy UAV w kierunku Zolotonoshi od północy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "5138bfb412685541": {
+      "id": "5138bfb412685541",
+      "timestamp": "2026-12-05T01:09:28+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА повз/на Славутич, Ріпки у напрямку Київщини",
+      "text": "🏍 Реактивні БпЛА повз/на Славутич, Ріпки у напрямку Київщини",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102117",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102117"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655245+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "rybar",
+        "shot_shot",
+        "astrapress",
+        "kpszsu"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Przejście reaktywne BpLA/do Sławutycz, Ripky w kierunku obwodu kijowskiego",
+      "text_pl": "🏍 Przejście reaktywne BpLA/do Sławutycz, Ripky w kierunku obwodu kijowskiego",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "643b4a4fb420484b": {
+      "id": "643b4a4fb420484b",
+      "timestamp": "2026-12-05T01:07:48+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: Chips. It’s the power. It used to be rifles. Used to be guns. Used to be weapons. Today, it’s a chip.",
+      "text": "Trump: Chips. It’s the power. It used to be rifles. Used to be guns. Used to be weapons. Today, it’s a chip.",
+      "location_name": "Inne",
+      "lat": 47.9344,
+      "lon": 35.255,
+      "url": "https://t.me/ClashReport/108799",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108799"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/DRB1FCWLNU4ngSWghQoknoH3oBIdLnFizrdDuV5SvGTw46YSTVScSBaEkaQX8BzNYTt_urBwNa2dbpB1bGmaEAhG0481Ie9FBHajto_NNSPNgJXgCVs2DgQI9KkvtUtwBb6-4b80Sf-7drfD-T89vcK3srOXlFeIzBSdDDdxyI6pUXgKM-Og07ilUNarw_sH52fbHRaYz6EZTmQ8urLpVU_e1jbdigf1tdOdTQR1jN07K5IPI9lfOXjeSf5lXcDHsyDFCe4oEm4PFd_i9EQjewZE33UsgPtO9NWSNQuwz8jTE-m5HtxLnVnD3qtI3WKP9nsRujX92-9ymtcO4ltlug"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/d488ebf017.mp4?token=rhic6aIXh4bMOzUcsnktPvmdlCTnTh5nF3JpGugDXX6xxisKpCi0hJ1eBLjr4DEQsv5HXW94nzs_76N645AGQrUzrNY5Mz4sbtcqC-DaJ_hIxzIoNBTCNSts2drMknBlv-tnWx-jcZx_ulbI6IBNAo83ogkvyk5p7dIrvuiNwVBL3XS05PHiCsq_agVSLIealD6NG_rqfRPxb46dX6M1w3q4v6OnwY0jzw94S1DYY_ewKwMEn98mrsvwdLTMqvpyJAPIB_RfA3Lg_felrr3m6gm_oXIhq1hBf5H7Rs-j7g0YK24TMghWAUeEOo0OVar6sZ6o8qr347lmmOUpPwt33TDyCszEfNg9Fj46odI-OOV-Lftq7IX9DL6YTT4WdfA1JHYDF9iafQFRQSMWZ7exTFbRB_O9BE-w2iRZTT69k8ppBlVEalk7MfYg-mD0mTs5de_OYWCXOS9GnUK1pR53BJDx4rpzLzwlk7dR7GZpLYWGdCKHDrwy51NJbI6SFKJEVO3d8KdGzmVY54gAJhMrppaxtDFRYWF-b0mrr6F9f1b8hZIqxGhR-ctJFg5a2dtt__dDr3BhF-C3WnOrAoR0bV-wArRANYaPtzpyfW2SBFpx329tx498ANWZlDzaKS8k7XKV3lyBD_oSKpysAlZBf0V7qetf-3IlvzAnTmWmgKY",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655367+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Chipsy. To jest moc. Kiedyś to były karabiny. Kiedyś były to pistolety. Kiedyś była bronią. Dziś jest to chip.",
+      "text_pl": "Trump: Chipsy. To jest moc. Kiedyś to były karabiny. Kiedyś były to pistolety. Kiedyś była bronią. Dziś jest to chip.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "47e727feab24f17b": {
+      "id": "47e727feab24f17b",
+      "timestamp": "2026-12-05T01:06:04+00:00",
+      "country": "Pakistan / Afganistan",
+      "flag": "🇵🇰 🇦🇫",
+      "theater": "Azja Południowa",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: I called the prime ministers of Pakistan and India, and I said, “You guys want to fight? That’s okay, but we’re n...",
+      "text": "Trump: I called the prime ministers of Pakistan and India, and I said, “You guys want to fight? That’s okay, but we’re not going to trade with you anymore.” They said, “No, no, no, sir, no!”",
+      "location_name": "Azja Południowa",
+      "lat": 33.0812,
+      "lon": 70.288,
+      "url": "https://t.me/ClashReport/108798",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108798"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/RqikR74RAX3gBrux1nGb1U_Ci_DNRJD4pTH4rdmDNC--SXBk4CqAJNEgWSXTtgvf67w03BaQr2nn0DsfEzWiH9M_0Epnou0hLJw0a7MNzZ6tZzX242-x3KR0-Zic5nt67sD68Y9MvSgyVoj8kXEWYWuSzRUqXB_WFOKtyzZwJdjqlRCXSk9lzt77uMo6hAVAPOeOEFjKBG1_cXvUkXhpxV9dxMdl2h9F4_F_QH6-KniCzvWFhJJx_e4_WDcSdPJiQ6sdPSpvgrs-vJZ78kCifzAh-cUDJZ_AuIeKGFotWNXkuC-c4eBZgLQem0TK9sifrbi7-zCmr437AbHrefScig"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655369+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Zadzwoniłem do premierów Pakistanu i Indii i powiedziałem: „Chcecie walczyć? W porządku, ale nie…",
+      "text_pl": "Trump: Zadzwoniłem do premierów Pakistanu i Indii i powiedziałem: „Chcecie walczyć? W porządku, ale nie będziemy już z wami handlować”. Powiedzieli: „Nie, nie, nie, proszę pana, nie!”",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "004defabb66c7a9a": {
+      "id": "004defabb66c7a9a",
+      "timestamp": "2026-12-05T01:04:13+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: I’ll tell you what. We don’t win that election November 3, we don’t have a country any longer.",
+      "text": "Trump: I’ll tell you what. We don’t win that election November 3, we don’t have a country any longer.",
+      "location_name": "Inne",
+      "lat": 47.9516,
+      "lon": 34.7006,
+      "url": "https://t.me/ClashReport/108797",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108797"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/odnX-u_iGpF0Sgpp_ny5_itozmlNoMjwr4RZO7zgGuuSl9admTEPb_MQoTixfebofp_-Uw_vtUSwcOu0xpalLCKT3Au6sb54DfVqFyxH6jdbPY_eV3gOpNhbCQXLytrNnR8xHLhSnsQamMfb4KeHWQ6NeXrOEjQHycGVlaEqb9Ts0MM53KLfmVDxMgk23m1RNYwI1PwsHeEdgzEj_IhOexxVwvEPjezmMKoQR2ESOfqHrCMLAGBxZApPFbr8SoyxBGMD_bysk6AW5gRl398KpiIlkJAjvIiMgvfucC1-Os59gnxgF2cEjrPYldLxfhZtpgBiIIa-FLA7WM3Cc91eqg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655371+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Powiem ci co. Nie wygramy tych wyborów 3 listopada, nie mamy już państwa.",
+      "text_pl": "Trump: Powiem ci co. Nie wygramy tych wyborów 3 listopada, nie mamy już państwa.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "e10fcfa006348217": {
+      "id": "e10fcfa006348217",
+      "timestamp": "2026-12-05T01:03:15+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "Russian soldiers came under Ukrainian drone attack. Published 12/2026",
+      "text": "Russian soldiers came under Ukrainian drone attack. Published 12/2026",
+      "location_name": "Inne",
+      "lat": 47.854,
+      "lon": 34.9544,
+      "url": "https://redd.it/1yd0mcw",
+      "tactical_sources": [
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://redd.it/1yd0mcw"
+        },
+        {
+          "name": "Telegram (#r_combatfootage)",
+          "url": "https://t.me/r_combatfootage/43214"
+        },
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://t.me/r_combatfootage"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/oSVZE6lZkT2eg2wobtXtbpMcHAEAvNW31vDMbjjocSHSi0DwiEWCIFzjBHi9YfHrTi_cW-DRVxawMtOBYcea_RfaON7Ejzb7jTvyC4NjfuTG9TbrBvdy2YJBMoiNgPi8VsGz7PECL_4Ol9OmYXjb993UjIRYRSd46f1BTJI3teIwwwaR0UgIAFauHlpStpETH8La2qK-7bj-Vd0ISsnHKesuW1bHPLtDQo4qMsEjgY3NxtaDSKDGMO-o1QTEqcYDwIkpQUqjk3LK61hMypN8GodJXFlho3gs4YcmYSW855PMULGy2GCqCINSWFLbQj289KLdYc0iSZXSzb0t--eyOw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/67543929de.mp4?token=H1NffRLF8KBAVKM35Ekym4zygavtp46Krn1TqcCwnjU_1CgmY1KPylk_Eh8hiTe4JbRw3LHqUg3pwu6jJIHKzzN_uw7rteRNjpAC9iB477r8cLS2fBY0JfH4igwsLiCf-1PIEmiTyJVWIAuyJmlXrcz-OYg_v970rI7zHVLe9D9RQVBoFyspWf1yLlTT_bZsInKnMQ3b5Z4UGcdKaons2oQPuO1hePtpvtqOM2Dleg6CbhutKozOE1JQ8_skuXp4EQpc1fRFNhz-fQa9CnnizKQKBgubtDp1jF9PNr4AtwRzVmFuRdCiZ5intb_zTtQd178IiJGUb4m8O3pgyUnl1A",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "r_combatfootage",
+      "added_at": "2026-12-05T03:58:25.655462+00:00",
+      "verified_by_sources": [
+        "r_combatfootage"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Rosyjscy żołnierze dostali się pod atak ukraińskich dronów. Opublikowano 12/2026",
+      "text_pl": "Rosyjscy żołnierze dostali się pod atak ukraińskich dronów. Opublikowano 12/2026",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "8fb16470f7c579c6": {
+      "id": "8fb16470f7c579c6",
+      "timestamp": "2026-12-05T01:02:56+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: I’m a smart guy.",
+      "text": "Trump: I’m a smart guy.",
+      "location_name": "Inne",
+      "lat": 48.0812,
+      "lon": 34.7372,
+      "url": "https://t.me/ClashReport/108796",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108796"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/dCv3dtOkZ5-VohK5VCtj7e0xelObeOYndmQcAJXG5CZcvqWPygOZNiJhch9x8z9rs94asbye8mi3M3hTBFNihnCWh4-GDNCMh91-lFmlQzMbFqGmuPfPERCUBFZY_U_Ub4MTUUKH5zQljlQpQ2AyPrkth1nDBp7jjx2NOb4CeZcbfCQa303KTU39HsMn8hX6fVcePSyJD7ppiwYjDukrwv3Z2cQtSgu-NSBC5FfNqhDbo5YfeZt009fUq8A80trfrONJCjhH_bCLt6LC060s4AX8qjPy0-Jg5T2tunD0sWcwOW9TwuJwpwWd2YLnhtWQEKahpb1v1glCsl6cYWJWdw"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655373+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Jestem mądrym facetem.",
+      "text_pl": "Trump: Jestem mądrym facetem.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "db116c42e6414344": {
+      "id": "db116c42e6414344",
+      "timestamp": "2026-12-05T01:02:09+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: For years, the USA was said to be run by stupid people, with the exception, of course, of Ronald Reagan.",
+      "text": "Trump: For years, the USA was said to be run by stupid people, with the exception, of course, of Ronald Reagan.",
+      "location_name": "Inne",
+      "lat": 47.8976,
+      "lon": 35.0192,
+      "url": "https://t.me/ClashReport/108795",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108795"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/dc-KiYfZImewSvks4yXIkhwWogUJzKEFF26zJ4WHfmer2ZNzoY1nALQ1X_sktHFIx5ymN2H8L0oMWmSPA-5InavZ3c4pNoq11_xIImFT9fZW3FgR0KX44vSOPDq5sOsUNum9s_ziEdMEEi5dfCLypXc6-BHUl-LJlv4TUlMzk-wcPy5dbAYGeKu_foPJwNCfNdYvNxrG5u24gH6QGj5sqnsymucMulGnKqPXMR_iNYIvgCoy-QaSDs-yIoiTQQxqvFW7xkjOKMCy7br7S2oBsfVVpFVk6CIBjEXf8-Nx4YU6e0VSZScexhOTMgo6vICxPudqk-mp_A0nPQxvezmMaQ"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/de91bd1dd0.mp4?token=Yx6pFZo64asenVKqgRCDuenHojBWZ1Q1RU3J4TIfASJ2WLgnubwOQvu_hQHdiacHwEcPYZIt9bomSY8VO3NWNjTbXNxIO8lxAvXF27cFz20x3BF4BWPwLZOJ2m-YXq59FHbEBhlyV5vzhWQXZxRauwdLA5U0jwP2nfDozzZdGsBnz3KREY7yB0cP1_Jk6Mck2aMqiFh7Gzb1Yz6bAqyEgl0wDA74wKNmw754e0qm6Pnqc3eVy5yRdH24_PFGLyGkGfUPmo4bbrquNkCbEiWgkgYEhzRl3c7i9fJ4i9YeIoFlWEhVpmHFBAJhvz-_CQ9EkWf6Gyom_BXerllHYW42mmnAfz2yUAiLGsEHz28XEKRvJUlAf2D9T05qWy3k_-vaUY8TrjN0vZ1Th0rz14D9rO4tofpoB8sEmCRUtxu4vvqj92UsjhUw0ykbfTIMlJd--KR33x-PCjPczcORRAwJYB_3sRwueCnpLt_g4DJ2yfibpRReJGE7o8Y-BLZNTyBv-Hi13QmVN2UZ8xH9simvqWbm-XbU6YQEQJqC5Crn9a_yGpi1ChDl-6WKSAVpSUh6htLzTtzlyHRpEUft-CS_nj87yQopgcfbOCcBLCt8HvRzHbMqXx5x7EseXxn1Pl6EJ9AZILohSsn8HnBUkLkWt_lZTqvx6DKWiRcN1BebUQ0",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655375+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Przez lata mówiono, że USA są rządzone przez głupich ludzi, z wyjątkiem oczywiście Ronalda Reagana.",
+      "text_pl": "Trump: Przez lata mówiono, że USA są rządzone przez głupich ludzi, z wyjątkiem oczywiście Ronalda Reagana.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "d54d6683b97cb048": {
+      "id": "d54d6683b97cb048",
+      "timestamp": "2026-12-05T01:01:35+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Canada: I want to make $90 billion a year with Canada.",
+      "text": "Trump on Canada: I want to make $90 billion a year with Canada.",
+      "location_name": "Inne",
+      "lat": 48.0592,
+      "lon": 35.1722,
+      "url": "https://t.me/ClashReport/108794",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108794"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/oFsy4eqP5CnBM2RdwYRLc_YUPNeyJoveGGc-nnPTJFP5aTSrcNYAK6FBm611Z-B9nFtiJUfsK_qVpzs3xtIvQldbvcDyq3orz5dzhPtV167E1JkDs9MMKA53OQHYV1QuYakQ1D_oAL3nIX3rhYJUhLCvoVtMIULFULbYdPuSLOx3SjneVdkr3s_8rCvdRX5WHERkJYR3AY_7_gNqDWbuVbud3VckiJgwY2gU45DKViEgpp0Vgd-qwYJeUZpjgWiVN5KFfIxe8vbhVwihCfidcfsg0mwfJcH8Ni4FYwvLGXttKthNpJso1xGplQPr3jT0L0-qz6dmgW-hFT6v68Mnvw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/8ab69791be.mp4?token=eozWBCEFlYQkx7tNuDAfukFB_1w9xSUxDXeQQPmcMp-rV94Nlx21KIKantYSvrfumCWsDyLHPdSXJ_QytEjW5mV3UQopWnFgaWF8jwT6rUoPCyVxLw_E15IkuYRTSJSkJcV_XgtDVyuNMqmTmtqmBTI5xsDvEuWLorrCSzHmh_CFROKbwzN29wGfOtp8pKuWpXN_jI9uEHwb_su2IB0QiS_7LDmaiD910PYLOy6rdR1D3wGD-aZAHGFFxwJoFaLu8x1T_NOQdX8g-jBSlt6KV-k9xRF51Nc4laBeIfJAzixLwhnhhLiidjQVzXa8Gr4NXR01U4E-VdeTfQ4NKaFfpy40wbtznTYchhoitg0OwnaP4NhVYoUckiEcec6ZC25Is-Npj50tZJzd0T0rg65QFdJkaWebzC9k-4o9rxiBrFFsJlmQJTX-XKsmdCWoUzXDnN0xh_IVUwwJiDqddwTCeqYi7j74jhKMWW5dyyUz0HPwXU6_6OCUOy32Blns_-4-p-j_-E85viuafnsQtc2pc2TvE6njYPA1lnr-O1pz6YYJXSMd64nO1xgtef121n1ebOy_gpsyuRPVL17LrCTuxc6wCltVN3_CMQmLAUS3wexaHeVS6tif79M5Z2FbIV7YFCTHBa8YWUraWFGhLM1KE1NIpufnlq1_Lsc4Tz_7C_Q",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655377+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Kanadzie: Chcę zarabiać 90 miliardów dolarów rocznie w Kanadzie.",
+      "text_pl": "Trump o Kanadzie: Chcę zarabiać 90 miliardów dolarów rocznie w Kanadzie.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "9111c395e27b0fcd": {
+      "id": "9111c395e27b0fcd",
+      "timestamp": "2026-12-05T01:00:59+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Canada: Canada was ripping us off so big. They’re dying to make a deal. They’re getting hammered.",
+      "text": "Trump on Canada: Canada was ripping us off so big. They’re dying to make a deal. They’re getting hammered.",
+      "location_name": "Inne",
+      "lat": 47.866,
+      "lon": 34.8896,
+      "url": "https://t.me/ClashReport/108793",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108793"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/cDx84Xl-Y3p7iul1_zdTXMJ0pgeP_UeqtolZ2S9vto7jrFpsAP8XpaFiVW9rikBgydc--SQXMYauuSbkI9dRn00EhxDE6w6ZafwvvZvHb2Q9UH8osK77bmFrqfKeD26vu_FueESnb2kHKfNHjtgt8X7GElntZjKkbTwiRhWDDP9RTL9OesgNe7gDcP2nS5puHIPQwykoAbB9siO6SP5TeA_NuWfMIPOSUC45KPdn615G8djZ6A9x-shR0hjDCtFzm-uGVprWqAtC_TZrZLx8J53j29W1Czjm-ejCFo3z3bE6qozgDZwukNpZLmLWuOPaydxW1XUtNRozSvL4wA6inw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/31849c5d05.mp4?token=c5ksJqnHpkP2hdTB2so7xOt_3_P_5AYE2R8tYeqjowyufrVAHMci6Pz4DRYm5h95qj783W_r2txpOxdZD4xQJE-v8xgtioRLMx29fe7TI9ZtjIUco5QxF9NKonSh6qPr8sEPvLEBwpxYpaEJhSS8YedD-O5wTtWFi9maHJM3kMREoZUKo_KfnC71_nKgGvUS2HhDJJbhTIblOvge9nsp5Glr3abtkc5fBZf9MllVMx4GROQQrtmCQWOdY9cluLo32noDOi3g7sghXT_AQKRrGzTSW7miD99DUxY6UnxqcSi0K_rWfiSjdvMU3ak4FzV56FMuHaRQlsoBoqzpeYJ9_HRRojWY7mVjHMjtrlfU0-XfGiDJnQc7uqrI9J6wtY1GxBLTn4gfgqgVOoOILyw2LLWTxaHO_TUNS6usqpsapMtXESYejcb7jh0cRfRFVWl5dXgp_OncZJX_-4tMRZiF4mHNUtpm0IBfa0wpTcGQvJfklJeRY-YjkpeomeZ3633hkd-LkokOcvpBmbdyb-mZiNoULdcRWhcYa9V-gpsRUsauRvDSBPI8a41oWuxMWQaf-9hJLItO6u2cIZEYpW-IGm68LKZU4y25s1jm1otGSJ7A3Ao1FKPquB0bSc6RcbuG2fbJ_dBd5bXDeWkTpNzu62ggX9IgWo1Ehbl3wfRFbrI",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655379+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Kanadzie: Kanada bardzo nas oszukała. Nie mogą się doczekać zawarcia umowy. Zaczynają być młotkowane.",
+      "text_pl": "Trump o Kanadzie: Kanada bardzo nas oszukała. Nie mogą się doczekać zawarcia umowy. Zaczynają być młotkowane.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "3cc6888963f59149": {
+      "id": "3cc6888963f59149",
+      "timestamp": "2026-12-05T00:59:16+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: You add to Greenland and you add to Venezuela what we get from Ukraine, we effectively tripled our access to rare...",
+      "text": "Trump: You add to Greenland and you add to Venezuela what we get from Ukraine, we effectively tripled our access to rare earths.",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.036,
+      "lon": 34.8446,
+      "url": "https://t.me/ClashReport/108792",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108792"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/uMgcCvC0v8JTIdisj6aDRZBPxhr_e98Y7J_jzwjMr-KmeHgcPR5Y2utrmSGsOz5HwgmJooa5Y7bRAB20x0PYzZKwZZ8a_cLkRg3e8EwTpHiKwMUhKRDKXOyU4uup0hozZkmy6n7CBs9Ct98uQCpRbmwMD0PG4xMwKA-rGqhSdnor2x_x2CVvVZiaRyycyU9wVDwE88CucWXEAosHsJszwtiYTQRnuwmkc90L_MLu-3_bg3YTIJ3D3F2TpZ36T5_UJamSvNhfbBN3bB2c6F__qZUmOHdSkKp0jTm3VJRr55COxfRF8YlxjWveICHV8HoTFMhrJ4gDEI_Wl6yLmuQYkw"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655381+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Dodając do Grenlandii i dodając do Wenezueli to, co dostajemy z Ukrainy, skutecznie potroiliśmy nasz dostęp do rzadkich…",
+      "text_pl": "Trump: Jeśli dodamy do Grenlandii i Wenezueli to, co dostajemy z Ukrainy, skutecznie potroimy nasz dostęp do pierwiastków ziem rzadkich.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "848bed5811e80b1a": {
+      "id": "848bed5811e80b1a",
+      "timestamp": "2026-12-05T00:59:01+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Ukraine: I went to Ukraine. I said, “Listen, Biden gave you $350 billion worth of weapons and cash, which is cr...",
+      "text": "Trump on Ukraine: I went to Ukraine. I said, “Listen, Biden gave you $350 billion worth of weapons and cash, which is crazy.” I said, “We want something for it.” They said, “No, no.” I said, “Yes, we can have it.” We agreed to a deal where we take billions of dollars, billions and billions of dollars of rare earth.",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1596,
+      "lon": 34.8932,
+      "url": "https://t.me/ClashReport/108791",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108791"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/UTLV2qCVqCHZ75ktAQuuUjb0uphkzpdmNf-HYDPlbPmzS34t20pp6lUZasiq0pyD-o8pY-Xna8iU71-rfF2LOhvNfjFNZhQAoz5codG1pXY33wEHRAiGqcC3sS1nj2CwjNFSSkcXndJ9UOBX8ZLMVKd1X5NOlRfUgW-yWtrPVoRFjD6ky31cVbv11L56dA9rb8PHd4lSSdBJEaWNESMH4nWagVsnkvTxp1iKU9i19WHAzjssx6pR94zbskTRfWun6VXIbsL6lDNRAqkuhpH4JeCFGz1OJEAzqYd-VJkwS8q2SC-XDlunqBehBCYH-pxy9G0TESEyY1uPB9wEkNnzow"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655383+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Ukrainie: Pojechałem na Ukrainę. Powiedziałem: „Słuchaj, Biden dał ci broń i gotówkę o wartości 350 miliardów dolarów, co stanowi...",
+      "text_pl": "Trump o Ukrainie: Pojechałem na Ukrainę. Powiedziałem: „Słuchaj, Biden dał ci broń i gotówkę o wartości 350 miliardów dolarów, co jest szaleństwem”. Powiedziałem: „Chcemy coś za to”. Powiedzieli: „Nie, nie”. Powiedziałem: „Tak, możemy to mieć”. Zgodziliśmy się na umowę, na mocy której pobierzemy miliardy dolarów, miliardy dolarów pierwiastków ziem rzadkich.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "9fe453d0a36bb134": {
+      "id": "9fe453d0a36bb134",
+      "timestamp": "2026-12-05T00:55:51+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Greenland: America now has complete and total control of Greenland. I want to thank Denmark and NATO for making...",
+      "text": "Trump on Greenland: America now has complete and total control of Greenland. I want to thank Denmark and NATO for making it happen.",
+      "location_name": "Inne",
+      "lat": 48.1968,
+      "lon": 34.7414,
+      "url": "https://t.me/ClashReport/108790",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108790"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/n16_F3BPwQfLsxBJ9XRU53OPA3iAoWJUUOZLYMu0xIW4QXdBwiq6HDiSmgVXkFjsT6IXNeS46T998DIEk_sbzjSxw_N8UNAeqngj8H3kndGvGyACCKIGL-VvqyuYnCwL3aEWWpkRMS24sKvuhRtEvK1DQzuAXhyXmTdkyroG_wnymxr-F91-paoMKopw3Q0_SqJqkpKAQAZsU-4z66_zX3ynmuiN9PUUXm1R5t7AQnYvkQKvaQlj6ztUQbNygkyU-f83ixudNOyqsy-K3YtQiAWo0ocKmjl_5b1sGa_ZVjz2p4lz18M8KpnA_MPkXpFpQl6FNVyGluqNC9eWsV-4Zw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/e4dfb86b9e.mp4?token=H8QQ_Vbv8k-fweN0C-C7CaW_VUlvJXjRo6bdelTHCH-CcJd3Z7YEbk3gE13_EXLIxFwDfeZSU3qreck7c6TytNqZxYxEs5NSv1R15SXv6EUsxeq1_gf074fV2shqv5-IdQfTuJw_10Lch8iGRHYp-wM8PXUwwYWoufIvVqBKgRzAcQQHMXaEcXqkHgR2Y-HTahvL02owQKsA6NasnXn6YAyxozis2ANbtg1m7g8b0uL4BJ0zYF1SZLYOFxVbcHafrn0teE6Q139IpPu4RiEmQ5AwP-2qjRU17HbLhCnk437Elj9A1P-LUF7aCmhyosMmAq8gQGn_utlihyqeRiKZjzc_QCK8_P0X0eBivZqnqvwnkbEE77Z5IWA5YUjmB_YFGUpzFv3kGG87gVGnkC4Ikb7KQmcvN6G0V7D0ZIO4gjClvsff_6KgokkH96T9o7SXw6A2chh4TlkqidlSAIGkHFZ--kiGkbL_5Ahk8nYC8AbmGaslgzte3-IjODCb_OGTpSUpdjA3wPcaLuCUv-cf12n5ZEuNbdy4uQAkJEUcb2oyFQc3FJXErqrM-njrgPqeDyvFgkEJoh1j9dXM4emMWqpdo6-5wUqWcb9PRiPMcrPTMgInREVo2p9y_BrNXldrzIW6-pysxkNP0lP7EvFumEkiGNODDjAK8BZvWkeqNuE",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655384+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Grenlandii: Ameryka ma teraz całkowitą i całkowitą kontrolę nad Grenlandią. Chcę podziękować Danii i NATO za...",
+      "text_pl": "Trump o Grenlandii: Ameryka ma teraz całkowitą i całkowitą kontrolę nad Grenlandią. Chcę podziękować Danii i NATO za umożliwienie tego.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "a20d7dd4cc9d9b46": {
+      "id": "a20d7dd4cc9d9b46",
+      "timestamp": "2026-12-05T00:55:26+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на півночі Чернігівщини, курс вздовж кордону з Білоруссю",
+      "text": "🏍 Реактивний БпЛА на півночі Чернігівщини, курс вздовж кордону з Білоруссю",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9752,
+      "lon": 34.9928,
+      "url": "https://t.me/kpszsu/102116",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102116"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655246+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy BSP na północy obwodu czernihowskiego, kurs wzdłuż granicy z Białorusią",
+      "text_pl": "🏍 Odrzutowy BSP na północy obwodu czernihowskiego, kurs wzdłuż granicy z Białorusią",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "e5275ad64ca9964e": {
+      "id": "e5275ad64ca9964e",
+      "timestamp": "2026-12-05T00:55:06+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Cuba: They’re calling all the time. They want to make a deal. The country is really at the end.",
+      "text": "Trump on Cuba: They’re calling all the time. They want to make a deal. The country is really at the end.",
+      "location_name": "Inne",
+      "lat": 48.1012,
+      "lon": 35.1032,
+      "url": "https://t.me/ClashReport/108789",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108789"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/Bt1rf6Cy1HOe6yhKf5CwHPWPtevhv_bCo-y_arSeKULGsS0iMM7TOFL9oDTUckF6yYVjSzCzxdSthG_yK5pxlYwvSTbb5Ety8ujYFlboRE0eESLj26v1VpAbB_k0jdBwluflNeS90uVebZPegw23W2sYuikNW6ONwRNqecse015nvo_59c7ng-7KNo1sCPQsZrq5QIXrAzMYWvwUddfSzjo4SN_6pyyd--zJ-FHnrVtoKfX8xsVxrBswRfC0qyluatQUVY1-YO_s1enrOHZFZmbYn-NKqxPwR9lk_iGeB0oBUlLIPuUsCfeO-XacePFh8Xee3Ua9ihtmoFWmWYVdeg"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/e34f628322.mp4?token=a4xcw18HwI1qzeBCiereR6rtZr7XS1QOO20Rq5zEA4B7hWQtwL-GIDVL4I5dzfMw7Yswi52SiJFTTDeZdRDeRPAen0BDSTKn9VL7xv6ViNiTW5coeyVppX4MPCYZoOGW6Wwv39ikIUXaTDBBRA_UsC16l1KRn0MuH9wEWuUZyUSD_difjLHvan290sBhTzGlrC7bI0fH-R29asGetyskpjy0wNI5UgEe3U38msArUKRhcvnJfBFk7D7_lpa8CYmYq_N2Ep1oMRHwOhkrx8zwTgPqFrXEkqsUrpc7pMY9s_hqiXud-CJGJwJQqyA2e_4NU1DThezX3rYDcYVYlIpe3z5SVjlV8YqBecAzAVnkV1vhJncdlWLXD9V9Os-JFHPMKJAJ9-LxBhcGmYmr7BCUT_Ykopn-lbzGvciXpnH9eNCG0e_sAnUg7n6FWui09mHBz0COWbmWyl4VgokqaJ_VrkmTuqZRKAesRehTCxQ_Yrul4oxNHheb4qKBzrRmszs41UaP_ZRKIXlYqlPI5cXlPCBlEnBV6jLNxKiIgEgZqHi9543N7P3YDme_rLSxU0XaGE-kG3pkQJDz6p91aUxjB898mipAWa_uOtA8IM1rvLKWh_QptnMo94xeoej7lpVTVd1Xida64TfaX4GeaOlTvDfQppCivrnZRkS86nF5YSY",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655386+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Kubie: Cały czas dzwonią. Chcą zawrzeć umowę. Kraj jest naprawdę na końcu.",
+      "text_pl": "Trump o Kubie: Cały czas dzwonią. Chcą zawrzeć umowę. Kraj jest naprawdę na końcu.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "33dc768bdb49ed31": {
+      "id": "33dc768bdb49ed31",
+      "timestamp": "2026-12-05T00:54:37+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Полтавщина: реактивний БпЛА курсом на Пирятин зі сходу",
+      "text": "🏍 Полтавщина: реактивний БпЛА курсом на Пирятин зі сходу",
+      "location_name": "Połtawa",
+      "lat": 49.5883,
+      "lon": 34.5514,
+      "url": "https://t.me/kpszsu/102115",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102115"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655248+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Region Połtawy: odrzutowy UAV zmierzający od wschodu w stronę Pyriatyna",
+      "text_pl": "🏍 Region Połtawy: odrzutowy UAV zmierzający od wschodu w stronę Pyriatyna",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "02da0cedf38e0b0f": {
+      "id": "02da0cedf38e0b0f",
+      "timestamp": "2026-12-05T00:54:35+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Cuba: Cuba will be free. It’s going to happen.",
+      "text": "Trump on Cuba: Cuba will be free. It’s going to happen.",
+      "location_name": "Inne",
+      "lat": 48.0572,
+      "lon": 34.7876,
+      "url": "https://t.me/ClashReport/108788",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108788"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/HASohH5Ul6_38ZTsXBi4kc4WVxk_Zfehj8h62u6s-hXm-Xq9n3PMd5bp7wpKZuj4kuzoTRTMTvS7bZJCFsbRcnEZg4kduSfZhvQlFSPIX3fxG1USjSNHJ02RrZSs60ui4VlRy44KqyiWl-Zg1RYM_5Gd33bUa_N7k4dN6BDeEDL75EP8HyTVQPHXU_FqaWiKudHf05ITILN1VstL7um0m_LkcyorR3Tcb0425Q39kr41Lc7POpHuK5ke-dBvjNmVh_ULx-Yz7DjXissoNkH_-5d7Uyitz4lLR0LRno5PWGzNXi1APLLZXb4gSQS-C6OhMYCowy70k5ACIDGvNpMNzQ"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655388+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump na Kubie: Kuba będzie wolna. To się stanie.",
+      "text_pl": "Trump na Kubie: Kuba będzie wolna. To się stanie.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "7925e19a61b1e72f": {
+      "id": "7925e19a61b1e72f",
+      "timestamp": "2026-12-05T00:53:12+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Миколаївщина: реактивний БпЛА на Південноукраїнськ з півдня.",
+      "text": "🏍 Миколаївщина: реактивний БпЛА на Південноукраїнськ з півдня.",
+      "location_name": "Mikołajów",
+      "lat": 46.975,
+      "lon": 31.9946,
+      "url": "https://t.me/kpszsu/102114",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102114"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655250+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "rybar"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Obwód Mikołajowski: odrzutowy UAV na południową Ukrainę od południa.",
+      "text_pl": "🏍 Obwód Mikołajowski: odrzutowy UAV na południową Ukrainę od południa.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "89147ea4894984c9": {
+      "id": "89147ea4894984c9",
+      "timestamp": "2026-12-05T00:52:54+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Infrastruktura & Logistyka",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Venezuela: 65 billion barrels of oil belong to the U.S. because we took over Venezuela. Now we’re running Venez...",
+      "text": "Trump on Venezuela: 65 billion barrels of oil belong to the U.S. because we took over Venezuela. Now we’re running Venezuela. We have Venezuela.",
+      "location_name": "Inne",
+      "lat": 47.8436,
+      "lon": 35.2706,
+      "url": "https://t.me/ClashReport/108787",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108787"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/cssmhGooBUvB5B28hCG4E0TTlij4qVuLS0odP7hJN_AIwg8aOEuf9O-8lPKMSkyvDXqr30TzGDpjheTK0jqvE1juli1mhAQ1qKbylvdAM66OXha6C8PCtS9dKk8n_B6vQlYuxCf4KuUnY8n2GTuj0L3MkIb6ErfdEHXKKF4eG8g2kHeVhJyjpbaJvAYQQxzww9wQZYPmUXmkhZfjlKjzE1Bf7foXrxjExsOdbRWnIvQ36wbqcBjz048gjKdeCoOWuSnEApD2gvlVwVL2Me0k61UhATOj2LJl6rWBauCECZ6fp8TJ3eOiwXQmAUtue6Zc6PpZFpMJayXbxZUNJXxe0Q"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/f62dd9f594.mp4?token=pdszbZ_oq2MM8DNXCcEfWhSfVfK-mQmhaUN_KGkkVq99wX51Ke43cqa4OQGRjdYA86F2iD8ly-ypMInA6cDlrSnrzb-eNM-2HBKt9DIPj9_agZ-2FgoEEd4TO97_KdMbeFyd7xnpUBRw8FnYLnSu0cGuRrY_09nvr6j2d0muToRQuv9WTL34qeIVEb4fNwUDe7tp4D8JKiq6Th6XAdk68ZofhAp4wD5hMp7cbXac506XOe_Ge6N3bvDrt7KQAg-rXk3LbBnHc5GTxPpRqhglYylQRtwcjKstgEkvZY__j6kvOQfUIAxpTdCHw7G00QTpmVA_ay3XfLacVfN6V_CNukn3bthxP_Q-dpvt52wf3pMyE3Ix90MfQp0MSA3UGv1b3HaSTEPo8wasKAmpHG366xuDorKB1l-yxCHVQkSRY0OJLMDKUBXlV8oo9epYvOIKqhkNHFeRK9MML0HdkWZu9arcmbVewRvgydOKaquBW6BoRcT-si21vgckklwdK8k-iURSdH4OxG3Jq5TapUSm1kGwYNAEMfwog7zakjwJAWuYNDjn6UI9Ev0Ww6nQVvKArzDQ305_Fso78Zt24jjEfVcTYid7rSO0H7m-2jAlH9ditG02-4S-fDv4zhGin6xkyQUaOro9UmVmy_E9ccEK9ZmP4lLxcAapZudYqNlsWrY",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655390+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Wenezueli: 65 miliardów baryłek ropy należy do USA, ponieważ przejęliśmy Wenezuelę. Teraz rządzimy Venez...",
+      "text_pl": "Trump o Wenezueli: 65 miliardów baryłek ropy należy do USA, ponieważ przejęliśmy Wenezuelę. Teraz rządzimy Wenezuelą. Mamy Wenezuelę.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "7636dc97f080a659": {
+      "id": "7636dc97f080a659",
+      "timestamp": "2026-12-05T00:51:55+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Venezuela: Biden’s diplomats had a meeting that lasted two hours and achieved absolutely nothing. We had a war ...",
+      "text": "Trump on Venezuela: Biden’s diplomats had a meeting that lasted two hours and achieved absolutely nothing. We had a war that lasted 48 minutes, and we took over the country.",
+      "location_name": "Inne",
+      "lat": 48.1504,
+      "lon": 34.8716,
+      "url": "https://t.me/ClashReport/108786",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108786"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/Pgh_5x8ANq2DG8QQTwmJfUk3R6AU1knrmflOMd_8AjFkXsUMN5erMq03o53JneDt_iYC5m6rhbP6F_ywJYRyoVDH8bZ_iFenaA7GIVqig6vrC_3VZt0XJEY5YJqO2YdBs3Lb9_Lhw9ZydJwk7KZjs2NraXYheRS8jmh5sNQnMYNTCA0zA4JnhAeDX-jVqKtSu0oYbYUmyiC5UbATWLGqMvM9AnPxr3_XfBYWkhLqz874Wo6KCFM2BROD6rmkTljnTRNIosHvUosHdGjMyCOJPpt0B2W03eFlBS8cRnZC1IK6mJQDLDmNY-DO9iJHxDsrN8AGYGqZTupjXabFpOWnbg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655392+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Wenezueli: Dyplomaci Bidena odbyli dwugodzinne spotkanie, podczas którego nie osiągnięto absolutnie niczego. Mieliśmy wojnę...",
+      "text_pl": "Trump o Wenezueli: Dyplomaci Bidena odbyli dwugodzinne spotkanie, podczas którego nie osiągnięto absolutnie niczego. Mieliśmy wojnę, która trwała 48 minut i przejęliśmy kraj.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "e14f564277043ad3": {
+      "id": "e14f564277043ad3",
+      "timestamp": "2026-12-05T00:50:54+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Venezuela: Joe Biden sent special envoys to meet with Maduro. I sent special forces. Much more effective.",
+      "text": "Trump on Venezuela: Joe Biden sent special envoys to meet with Maduro. I sent special forces. Much more effective.",
+      "location_name": "Inne",
+      "lat": 48.1728,
+      "lon": 34.892,
+      "url": "https://t.me/ClashReport/108785",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108785"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/A0EAGGclgQt3tjPUz4jg4quCVjcmfnAdAK-uYL23lSi_xOlsgYyIOXWD1OeL64rDmZONmUp0JUTI2lHpEc5o9FBGWcwTMuJe0_RkB8cEdjWD7G6MO8LhXZQK0VdzetCHaM9QIRU4VK-6_9NQM91xjkkU8sYj72xh2zqqKXD_qOGwROD3GduuQHq3laouhWvfoKYfheavf4uEXh7MVfjA3-vCHA6nFFRo2M-5PQAjmLTZ0OeNtnD50WNm4qofj_K_9DEoBc8F5KkQJJuThvzNtVDvIlSeALKJvHAcGTUJzscU3zFxxCrePdoOwuU_SK-ZKlg_FTSXX9-96Uk0K8p0mg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655393+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Wenezueli: Joe Biden wysłał specjalnych wysłanników na spotkanie z Maduro. Wysłałem siły specjalne. O wiele skuteczniejszy.",
+      "text_pl": "Trump o Wenezueli: Joe Biden wysłał specjalnych wysłanników na spotkanie z Maduro. Wysłałem siły specjalne. O wiele skuteczniejszy.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "265ee9bc29297acf": {
+      "id": "265ee9bc29297acf",
+      "timestamp": "2026-12-05T00:49:04+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Iran: We’ve totally defeated Iran. We can finish them off whenever we want. But we’re waiting for them. We’re t...",
+      "text": "Trump on Iran: We’ve totally defeated Iran. We can finish them off whenever we want. But we’re waiting for them. We’re trying to be nice. Being nice usually doesn’t work.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.0584,
+      "lon": 34.8044,
+      "url": "https://t.me/ClashReport/108784",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108784"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/gdcaniyjAzZc3fQiQiEvpDJ7DkTHiCC63AuRfmGwJt6mvkoqONrOrCNDkJBxidFLCGHQnTnYwAZFiNd405R3sR2inubknpolh4VoyoXg1AQxwbI1UdH7Dj_VovILLdUtccJCiyCNPmbf90_Ay3fogg8k0lUe8dKDHbczT9_VXq0Mdx5fHHfPfuU2UmRv-mr8yVVPk7bhJIaTSwjQ-rKQkP7vEISgXmySK-db24buv7WbN4XN3RrmfGyGcCnXdPC3y6DSy2oLamhEYFxWHwqzJzk4GnRfOXiqeX-pvNJp5KdfKboRNx_O-PIY9zz9D_MjqPpmvREq0i8Zpa1ePskAKw"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655395+00:00",
+      "verified_by_sources": [
+        "r_combatfootage",
+        "clashreport",
+        "liveuamap",
+        "defence24"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Trump o Iranie: Całkowicie pokonaliśmy Iran. Możemy je wykończyć, kiedy tylko chcemy. Ale czekamy na nich. Jesteśmy...",
+      "text_pl": "Trump o Iranie: Całkowicie pokonaliśmy Iran. Możemy je wykończyć, kiedy tylko chcemy. Ale czekamy na nich. Staramy się być mili. Bycie miłym zazwyczaj nie działa.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "36a1501283e393a1": {
+      "id": "36a1501283e393a1",
+      "timestamp": "2026-12-05T00:47:13+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Iran: The whole world is grateful for what we’re doing in Iran together.",
+      "text": "Trump on Iran: The whole world is grateful for what we’re doing in Iran together.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.088,
+      "lon": 35.2352,
+      "url": "https://t.me/ClashReport/108782",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108782"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/PzcJFIgUtOYUCPZNUdQMD2zbD7NsEqBeXwwNjw2wcJZEM22lq_0IPlzLBs0SdYgaTrcexM8haDOCx8Lv74889pMA4Hmd-F7wDIykjXSLNfGr-kXfrJCis0h6xjculhFKkbmB4jHL8RGF_jiXOF-kErYXszf1VRI8l9s30r3JW3Tq_hr29qgae1kYnCn81AY7GDgq5nX4i6mdNrV0MibCeTyaJBq_e9DkIaUapL5T8-kJ0_90OWlWN35uNqCUECy-oKx2kRm5HGCcLijRgnr7dpvFZqr3PLkS0Oh_oxyjPqfbhMz9WutdqME9928ntcKnv9HBnAHLqLhYGK9TetbVRg"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/57c2ba63e2.mp4?token=e_ssUjG58oZcvcNt77eG6f5-b7lLzWUwMMv_rOce6Sew_WfnkNOuwnKsLC_uYMRRP0knkfeC87tTFbHzdGKUEsdXbjMmJw8cv_pEwPNIM796gb8T_6nXtsrseeWUdbGiu4gxpiwlte2pn4Vyo26oFxn0jmpIBSsE0xKsyYJyNv-gPCfqQHvRGeAgqucqVIYXD-Idp1FtAlqLiTo-ZcNT9wMczFCNorbbzhJO9pNRoc1BxQLR5KTregcaQqNSq1iTdnhLTjDWKQQKHqD-DdxcvYWHge03VgqZzdizbX1it37T6Ax1w6ygk-6Bpra05z0GQwURveOeV4YZPekAzOsvuKFLGVs2Wp4C_DNw4_Pv3Sb5VgIDfLRpkm4_CPczLl14b3wMscWHvd6GD6AXd5reXBFYqSOVcmrxWn_rXbl7iQDWvMwyQZ5OmpisMOBV4gW2702S6Yfwwm2OlP8vuBftzxYnSMVozjfPL1BUTF07K1qx4VoCJQjTDyAhTdmNIbvKUohq8ZwjaIJieKAQMTFMcoRD5hpx1dcmu4H7Z0iC_lbsniwEdPPF6Xpsk05w_Di-BSryiuC4D9ge2C4QjrgtRwU2ButuCoANuAmb857lRVs1x8JpKC_Foru6vCWezlcXFE5i6X4SjGYmlLiMEsyC0m8FiQcDwhKRuinWwJBp-zg",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655399+00:00",
+      "verified_by_sources": [
+        "r_combatfootage",
+        "clashreport",
+        "liveuamap",
+        "defence24"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Trump o Iranie: Cały świat jest wdzięczny za to, co wspólnie robimy w Iranie.",
+      "text_pl": "Trump o Iranie: Cały świat jest wdzięczny za to, co wspólnie robimy w Iranie.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "9f8b65c04481191e": {
+      "id": "9f8b65c04481191e",
+      "timestamp": "2026-12-05T00:46:41+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Iran War: Say what you want. Even if the Iran war was hurtful to elections, I think there are other reasons, ac...",
+      "text": "Trump on Iran War: Say what you want. Even if the Iran war was hurtful to elections, I think there are other reasons, actually. We had to do it. It’s a small price to pay.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.0976,
+      "lon": 35.0078,
+      "url": "https://t.me/ClashReport/108781",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108781"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/ZYZJ3I3EfEpMRINnmsxqpyDGe1fLiD05IXdlxxseFSuhju9eyXCKsBTyPXndiCN8ktHe0zyTaErCh7SvIuv5ub-y4e1BZSxsq5Y4DYTfkWuWIdLY44cF740mZ16eERZSDyqkHaysYSlEQY8vvo5LtEubgaM4HftfrR7A4Win4cm7zo2o1sTfuuDEbgf-_G3wsASbQWJKZ3-m1_IvKVDQn3rorH3Wis04B26D1dt7N9Q9isDNGvxkZvKBiWTQa_vGCAzxziWjaTxyjHS_vp1S2weYUs_uH8Mfe2ze1SGZdr4w4eSTLHJV-slgPx4l7h1WIvEDxb0x_6KyC1wiV7uy9g"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655401+00:00",
+      "verified_by_sources": [
+        "r_combatfootage",
+        "clashreport",
+        "liveuamap",
+        "defence24"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Trump o wojnie w Iranie: mów, co chcesz. Nawet jeśli wojna w Iranie zaszkodziła wyborom, myślę, że są inne powody, według…",
+      "text_pl": "Trump o wojnie w Iranie: mów, co chcesz. Nawet jeśli wojna w Iranie zaszkodziła wyborom, myślę, że w rzeczywistości są inne powody. Musieliśmy to zrobić. To niewielka cena do zapłacenia.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "f701ae1a54be14b3": {
+      "id": "f701ae1a54be14b3",
+      "timestamp": "2026-12-05T00:44:27+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Iran: The Iranian president said that they have no heat, no money, and no future. He said that loud and clear. ...",
+      "text": "Trump on Iran: The Iranian president said that they have no heat, no money, and no future. He said that loud and clear. First time he did that.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.036,
+      "lon": 34.9772,
+      "url": "https://t.me/ClashReport/108780",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108780"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/agEJdJE1hNKJtg4ZdwR-144SZcyJPQiyX9NfSbLRVl0yq0V4R6xS3zR3OWWmyyVNQFOuYqbwfRr8gFWxC9z5_5ORHLoZzliTV50K0hDfY6xCuyxeYNRGJnN9oLeNU1JnitljoJXXjZ2TRAVWiJAtVt1zlutIUBHCUYiNWiNnXQPAyeSOrlGCz948BJK4lWi1eSZDzzHlQqCY6rdFE2lxBME9DPAlnEHldYxvd16OHUqX26qGVH2FI1JieF-SAOOCYSL0Hhb8xvrUtahnvDrv2b14Mvr28qVFB-HkeuAVyPmjpsnZ-k6s39iNZlwtSkiGU-oMDumXISlWhly34yb-_Q"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655403+00:00",
+      "verified_by_sources": [
+        "r_combatfootage",
+        "clashreport",
+        "liveuamap",
+        "defence24"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Trump o Iranie: Irański prezydent powiedział, że nie mają ciepła, pieniędzy ani przyszłości. Powiedział to głośno i wyraźnie. ...",
+      "text_pl": "Trump o Iranie: Irański prezydent powiedział, że nie mają ciepła, pieniędzy ani przyszłości. Powiedział to głośno i wyraźnie. Zrobił to po raz pierwszy.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "5ee987942f3838f0": {
+      "id": "5ee987942f3838f0",
+      "timestamp": "2026-12-05T00:42:41+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Iran: Others didn’t want to attack Iran, but I did, and I was right. I’m so happy I made that decision, and so ...",
+      "text": "Trump on Iran: Others didn’t want to attack Iran, but I did, and I was right. I’m so happy I made that decision, and so are most of you.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 47.9228,
+      "lon": 35.0348,
+      "url": "https://t.me/ClashReport/108779",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108779"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/d-WW4lV8nHFWR3C3z_M1G1RCBBiZCyz6mnXw9T5zfBJIfoq9Q78Zr56eN4kGDTdgp5qeKrHf8W7Q8AcArcnI4JIxcWQYAiS5T6Vc3_Efh9kIkSA12SWCy83ABBSXI8XGYXCO_35Kq4ZZoekLUvnVQosoNlbL5f-sDbVb2U7PdzxSXCHHSwSRLEFKxXQv_qzMyAp52RZaqWoAI0PqzZXFdMu5pv0wg4TmRT5nCy6vunXU6bZk3q4HFMsrUT3ZrqkDotMuKa44iKRJgubyvrFWVY0QkQGooJ_XaE0Jg0qgOw44r-8vBKv-3e2d-zbzZGg5bK13NjjhVqb5dKF1ZnpluQ"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/9f04550aad.mp4?token=GQ7PsCU2ncmQpuS7NVXS9mHTmgAE0CMl_KtXQucovR75xERMG9mqoMWXycNhcYuqe0Gd9gwjHbz36oWiSiiDB6zSPtKvTF_MroctbF0Ux5yTQ3WFEk8eZvcKEIOx3AZx2rhBKDuRxDa7HKNERRK-cn_UKVHB7D796R0UHpZgp5IoI_12TO7elOLAJXfCf0YUghy7geRD5hmew-KL9F53vMrLZ6JcLsffpv-hOm7AxECFGn7gm2IHuKSsk4TMS_QcgYfNUu5uYzwfF2Q6gLbXvyb-3yD8Cs-vgNAWpaxneq5fDBDtLxgoZTWy4o3LGzdyjzzySM0yDCGki9cCQilHeDZYC2v331kmWgSBAFNTcUJsnnMws6vGqSudBTPOACejN0CYjjIW9ftAxzcCHlqKQ0Lizm88vBMS3lUIxt42B5seEdvoVjUkMch45hqlZgoP6hQV7yeeRMLSMkJCTxqotnHkRttCq_Te5I7C50gf4W3GOK76ChS-P0jHpzuNnF4ToIpdYN9VUnzEw-l9GyJIeN37XraWgXnFGpVctPOCbVMIvfSVfEhdst0ZCerfYRexxZH8MrRYmWtrnB7YEWvCLRJ6vaZNj_DyXyvRONsXOGMnFXSqAhBeQuVLNiXC6TMU4QojGi_oWTmvKWckR2efijj53N0B_zlJ5YcVSZL1hUY",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655405+00:00",
+      "verified_by_sources": [
+        "r_combatfootage",
+        "clashreport",
+        "liveuamap",
+        "defence24"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Trump o Iranie: Inni nie chcieli atakować Iranu, ale ja to zrobiłem i miałem rację. Bardzo się cieszę, że podjęłam taką decyzję i dlatego…",
+      "text_pl": "Trump o Iranie: Inni nie chcieli atakować Iranu, ale ja to zrobiłem i miałem rację. Bardzo się cieszę, że podjęłam taką decyzję, podobnie jak większość z Was.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "c0ee8838095d6a7c": {
+      "id": "c0ee8838095d6a7c",
+      "timestamp": "2026-12-05T00:41:58+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Starcie Lądowe / Szturm",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Iran: Operation Epic Fury wasn’t about any think tanks or theories. It was about stopping the terrorist regime ...",
+      "text": "Trump on Iran: Operation Epic Fury wasn’t about any think tanks or theories. It was about stopping the terrorist regime from being armed with nukes.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.0168,
+      "lon": 35.2724,
+      "url": "https://t.me/ClashReport/108778",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108778"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/dZwdN_-_A4Frw46jTWgsDY_114ednabaSYOzpNfRLbbvEGteacJEJoJRF4a_tZNC91WV6f9DmOG3rTSbg661waGjHiaV6opSfAphMyAtGtSdP1oKGvRk4MlHzoTa6Ljcjm54WNsAMCTkC-IWpguvqd0_OqBfaqy1QAKijPA4a03aDJT4FgHY5yZHvvN2ogkWPGzN3ABTYc4FhjS52kEuX-4Oc787wgCjLa2InVYzAn6aaU4yPZSCdQUIz4WMD9DkUZUwck_gP0L-UOs4bM0238zvjdAN1YQU4xwhkkTQP8FtbIHJnsvcgmjYv72p--qKas7pLjuvq-QZXxIOvp8_qw"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655406+00:00",
+      "verified_by_sources": [
+        "r_combatfootage",
+        "clashreport",
+        "liveuamap",
+        "defence24"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Trump o Iranie: Operacja Epic Fury nie dotyczyła żadnych ośrodków doradczych ani teorii. Chodziło o powstrzymanie reżimu terrorystycznego…",
+      "text_pl": "Trump o Iranie: Operacja Epic Fury nie dotyczyła żadnych ośrodków doradczych ani teorii. Chodziło o powstrzymanie reżimu terrorystycznego od uzbrojenia się w broń nuklearną.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "ef2675f796f29d96": {
+      "id": "ef2675f796f29d96",
+      "timestamp": "2026-12-05T00:40:39+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Iran: The Iranian regime rejected every opportunity for peace. They wish they didn’t.",
+      "text": "Trump on Iran: The Iranian regime rejected every opportunity for peace. They wish they didn’t.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.0528,
+      "lon": 34.9952,
+      "url": "https://t.me/ClashReport/108777",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108777"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/TcYlWtaYoGEDTrx9Co-wXGtfPvuVl9ssc-d5v9c1AoG62c-Vr5ZnPGi2AUck5wpXkdqGJJGg8pSNmepqdkRcPelW1Iy0PJkkBnW0-h9htOlZIGLJ_uRnUG3lUFw8eL9EH4N1KtAd9Jv7GiRg_azn5jQ6NembY8zeH_27dtYn4df4ef0k0Z8Nj42iTfDeP8Di1wph0pqH-bW_isYrYpW-CKn5cVBdqZsGV5DqhYHVtYoch2DCd7-D70r7ZXnv81MDfROeKnhlryqN0i10-B2xUqQ9vn_6dU7c5zNYi8ZTWL2GEQKjkn7gPt8RkM3xFXoCRlBVJ4VLgrSj-eLOo3lrGw"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655408+00:00",
+      "verified_by_sources": [
+        "r_combatfootage",
+        "clashreport",
+        "liveuamap",
+        "defence24"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Trump o Iranie: Reżim irański odrzucił wszelkie możliwości zawarcia pokoju. Chcieliby, żeby tego nie robili.",
+      "text_pl": "Trump o Iranie: Reżim irański odrzucił wszelkie możliwości zawarcia pokoju. Chcieliby, żeby tego nie robili.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "7ea5d45bb5b915b7": {
+      "id": "7ea5d45bb5b915b7",
+      "timestamp": "2026-12-05T00:38:09+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: America’s strategy must secure American culture and civilization. We call it America First.",
+      "text": "Trump: America’s strategy must secure American culture and civilization. We call it America First.",
+      "location_name": "Inne",
+      "lat": 47.8836,
+      "lon": 35.1302,
+      "url": "https://t.me/ClashReport/108776",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108776"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/BFPCYGSur11ADmukx7vx1WqLrld3ZroQbJZ-u4Wlk9brSU62n05EDe22Z19uLjMOmD_gMYzUBIqxZjOtTqnlNwF1yJiQmzj1thOsOIFRAUbmuVYvTY-ggWQ5Bp1e8fjFeDbUoXFexvlWAqLY5AJzhZ4_8mG7tOlWcwvRJJSj1HMkchX-2hsUU7Bq-TDoD0pZR8sZDQiQxXbWNpLIY-mbJ9Rc7N_x4k1yd70-4n5lf3e_qnVdHEFPN1jW9lmtPoi0mNIXqGqu4DDaB4krr5EhYMgehGHjvSUi2ujvefeipYvNXUL4TxZtPKrNaAEjtyWnX9TUwNjNLe4P2JsiCXVPDw"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655410+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Strategia Ameryki musi zabezpieczać amerykańską kulturę i cywilizację. Nazywamy to America First.",
+      "text_pl": "Trump: Strategia Ameryki musi zabezpieczać amerykańską kulturę i cywilizację. Nazywamy to America First.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "1cd026d6b779b7fc": {
+      "id": "1cd026d6b779b7fc",
+      "timestamp": "2026-12-05T00:36:43+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Полтавщина: реактивний БпЛА курсом на Лубни",
+      "text": "🏍 Полтавщина: реактивний БпЛА курсом на Лубни",
+      "location_name": "Połtawa",
+      "lat": 49.5883,
+      "lon": 34.5514,
+      "url": "https://t.me/kpszsu/102113",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102113"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655253+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Region Połtawy: odrzutowy UAV skierował się do Lubny",
+      "text_pl": "🏍 Region Połtawy: odrzutowy UAV skierował się do Lubny",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "9284b3ddafdc5d3e": {
+      "id": "9284b3ddafdc5d3e",
+      "timestamp": "2026-12-05T00:36:11+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Харківщина: Реактивний БпЛА курсом на Чугуїв.",
+      "text": "🏍 Харківщина: Реактивний БпЛА курсом на Чугуїв.",
+      "location_name": "Charków",
+      "lat": 49.9935,
+      "lon": 36.2304,
+      "url": "https://t.me/kpszsu/102112",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102112"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655255+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód charkowski: Reaktywny UAV skierował się do Czuguowa.",
+      "text_pl": "🏍 Obwód charkowski: Reaktywny UAV skierował się do Czuguowa.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "66d89ff361e70459": {
+      "id": "66d89ff361e70459",
+      "timestamp": "2026-12-05T00:35:55+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: Congratulations to Ronald Reagan. Great job.",
+      "text": "Trump: Congratulations to Ronald Reagan. Great job.",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 47.9048,
+      "lon": 35.2988,
+      "url": "https://t.me/ClashReport/108775",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108775"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/UV-lN17twQD41H6T3VfilRIXeStIIXyJDCyt36xu2-nxk3G934cd14XF4Xt7r587sOTJDViF1UU19ENPJoS4-2ix3spSpkniv3_aCMHbfwpdo9IBkk9fjoGyTXOYHUga813zqIfG_UdpxEK6fauEgLkw5sTOIfgNgi3loDhvQ86963fENo43dbs27To0QHiuxRJ5qqFseRZEvkcvZZ-MvjrcQ8wspz32zHWYo04aNQA1rtPBh_A0gBEMg8q2MuH3QsJ_fvrfVo9hj_viX8tsffwXOq30vuSXwrZISJy5NAYuasQW3HTUCw6qN2eKvbr9mIeO2nTPbTq5qHAVtBe4oA"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/0682818f82.mp4?token=uEvw852hrEoAaKoHMqKPX3UVffEZjkaU1OCJZF2jBBJWXJQe1UlaWhfL1xeHrM3ibNSmdIb_H9b6R2yyvXyuwmufeqX17b7PlANb9PyTlMw7Gv-rwylr8VogQm72w7nh454n76J09Oz8Fovdg6VcDlQ2rsotwzkwvJlG5QFQKWYrG7CJg7IhnErWSitEabZul8RiQHHDmcgO3ptd8YWUSabDjluy6ZipC5YrhmGR9GhoZaTXUXT8LJ8fgz4ZtBCUmhlnZ6dTZp5sBArxoL-jDFaffbCrEol4Ayd7j8rj3A3TntzvTEvBSAVzlVoaLScGUbp6mFWGmtIRyafsd2pvsLhbfpgGOjOH9GS7f40fII7vb4B-j3meCmhHS9f6kMvnyJwrBoKX3bUsacZL3YTHp2SFs13B_4oQzbBd-U39vR_tvWzoeQoabuH8bXIY9MKwEwHU6wV4WGYcAhHWyCQ9xBJ8dw4Pe-WNs9Xba0qkJNL0_FdOE_Vsx2CxC6pS3k64veduGQO8yUS5hHSKVUxUuSlSI84YVB4Bx2pITUKJRoKFiLL52r3ivRBYBMg5wibsOdyWRR-vAyUa5te5sN5TCWiA31DX3gCcmOH5vKECxkfGpRAOgbsoFuSStTMqiA6PQDm1BAw222xuKFIad5GAW__LL5NSHnahbXSC2IOFQZQ",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655412+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Gratulacje dla Ronalda Reagana. Świetna robota.",
+      "text_pl": "Trump: Gratulacje dla Ronalda Reagana. Świetna robota.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "54de29f3f28eac30": {
+      "id": "54de29f3f28eac30",
+      "timestamp": "2026-12-05T00:35:28+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: President Reagan inherited from his predecessors a series of historic disasters. But so did I.",
+      "text": "Trump: President Reagan inherited from his predecessors a series of historic disasters. But so did I.",
+      "location_name": "Inne",
+      "lat": 48.016,
+      "lon": 34.8062,
+      "url": "https://t.me/ClashReport/108774",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108774"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/buXzdbMri2gLk0kUCVPwXK6svAftgpgP6X0NmcD6RsZdx6LmVosuLJLqC_1BoNAjgeV7Cqtgpkt7Kqiy-2qOyC0MbaZWIpNY7nzoUrweTQZTnj7kdQl2M7SSXqJDDXGXqx7Mw7MqDQ3qIU2W-931RBARd40eDxXq0xiAyU8kyGbZW8jws3QNNO9DYVdyefOTguwxv5IAQMCQePdofI1hhi4ZYE4yuoq5cClsHxp6VWpy4dtix0OFZ2ti_hNzNvNBw0ahaUrigImnhynssox9vAJJitCOcrwATo610Sdplp32Z3DI9rw9tUaIBMj-Dl2oUBy2c_GmYCufo0AopnW1OA"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655414+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Prezydent Reagan odziedziczył po swoich poprzednikach serię historycznych katastrof. Ale ja też.",
+      "text_pl": "Trump: Prezydent Reagan odziedziczył po swoich poprzednikach serię historycznych katastrof. Ale ja też.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "0defa0c2d60638e0": {
+      "id": "0defa0c2d60638e0",
+      "timestamp": "2026-12-05T00:34:10+00:00",
+      "country": "Syria",
+      "flag": "🇸🇾",
+      "theater": "Syria",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump: UN Ambassador Michael Waltz, we may be making a change, maybe moving him to another position.",
+      "text": "Trump: UN Ambassador Michael Waltz, we may be making a change, maybe moving him to another position.",
+      "location_name": "Syria",
+      "lat": 35.1484,
+      "lon": 37.4736,
+      "url": "https://t.me/ClashReport/108773",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108773"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/OCve8zPudQMpBa7PkszFqs8R7O0UfuxfYt6D_7fjCH-L8UAaPICVQMFFk0eQRI8obIcAh2hpH-C1toR-jczi2U6s13ODod1vc7zw88moNb8SBR7AMzTh7HmeaL0gK9ltz0PHzGpHMuqBLMFokD9viP_1jM5c60nh31KvgQaIJEAsiqc7bRAg_Hwt4Ku1EGFK2qvpN9KYB6MnPf-5zXejGjJH5SEVKAAiYAu8WncSbzRqDdWgOpCtKOxEZQ5BAt7lqriAa8G1ZGTbGwVxjFuPlDLtodyTFMJ_x9sEVNBeFvQVDm_JvDK8bZrTIXHD7SAxh6bfaZMjuCfHJghXIS5oEw"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655415+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump: Ambasadorze ONZ Michael Waltz, być może wprowadzamy zmianę, być może przenosimy go na inne stanowisko.",
+      "text_pl": "Trump: Ambasadorze ONZ Michael Waltz, być może wprowadzamy zmianę, być może przenosimy go na inne stanowisko.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "9b724e142d399405": {
+      "id": "9b724e142d399405",
+      "timestamp": "2026-12-05T00:33:23+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Миколаївщина: реактивний БпЛА курсом на Очаків з моря",
+      "text": "🏍 Миколаївщина: реактивний БпЛА курсом на Очаків з моря",
+      "location_name": "Mikołajów",
+      "lat": 46.975,
+      "lon": 31.9946,
+      "url": "https://t.me/kpszsu/102111",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102111"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655257+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "rybar"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Obwód Mikołajowski: odrzutowy UAV zmierzający od strony morza w stronę Oczakowa",
+      "text_pl": "🏍 Obwód Mikołajowski: odrzutowy UAV zmierzający od strony morza w stronę Oczakowa",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "a70b5c4458c419ab": {
+      "id": "a70b5c4458c419ab",
+      "timestamp": "2026-12-05T00:33:04+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Trump on Hegseth: Pete Hegseth, doing a great job.",
+      "text": "Trump on Hegseth: Pete Hegseth, doing a great job.",
+      "location_name": "Inne",
+      "lat": 48.0096,
+      "lon": 34.9148,
+      "url": "https://t.me/ClashReport/108772",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108772"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/pPV0pNoqrDHUAmctEcYP7kD8b6UGa0r_QrEEKxSlO56c_FUgjBeTqd_d1Z5N0G7BYtCxHpdpVv4ab2z5oa95NnWn7NAeNNH9pjhxWjzlsN1djY3xoC6K1nvuW_0Es4OA0Sr0zaC3ttOCfz7OqzKbVYaS8Fq6bwLf1AqRHsaVTGE6voNa4jDL7OTjYOxvlUVTKr_YQQNSILILEmPbyxosgBhmmbqCKP22lbLhjmHZPl4EP8RPmL_4E9ko5mssIt3zV1EE_nwAFpzDGawLnDUQ47rbIJRw3qNEv938L8yK4AgL_z_tfzYT5EkSuQ75gxevcPJwVgPWQhBr2wEqHoTvgQ"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/52eb504329.mp4?token=NlnROuaprLCdN5e9ZFMqTI3sJrPjluDBvGZTHAhSjmmbGyJW_J-40KAApqDTuKKVNHETCt3n9pDVKz3VUQyxapzMSiwWDokhU2rkaiR9uU2Bq652pGLWTZUHM9Lcz9D-dSjLzo6rCptAfxmol6A5Y_AaNw_VzS0uBppJtIpgs2SllD9Hef0tVuYCmK4Nz4910-SdPXrXdvLhEkkMAK9g7xRaNVXyilxTbRGeZ2Jhupct-DZ9OMnuvaXR_lhsDRYowX9RNTvJm-5cDcPMjA-ED77T4TGLlQtEfRZWEPDx-8V0LPZJPOHAqfri4-BPMbkW2rQST5vgNXHZgqYDvR1Y2DNQqR9QR6KytxwpJ9FnTblHkjpo5nfaZzUzm7mtiDbu-segCQ_2DG4_BR60NIU_zrOuwKnclqEjzdef6z71mvW9TicglRlVXXbyO77nrTooDKXU5Tf7kviI-pOzy4bwoAxTYhskZJsygvhV43uG4E0Wss_FkmwH_jiJzcUZrqH4DvTWnC26dKdDAGqpM7hhf7SFbItC2KWkcQfZ97d3Eshwyn4IPF8RhtSq5hisYqVfdexECCOzdJ9_Bd9l--74mJ4nASWJ6nBpvc8wnwuEFAWu2PQHYwxlehPL2Wr9X4cc69uxuQQ53nAMSe22z7RbdFLbHO4mUFWEagDCtWNVP4I",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T03:58:25.655417+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Trump o Hegseth: Pete Hegseth, wykonuje świetną robotę.",
+      "text_pl": "Trump o Hegseth: Pete Hegseth, wykonuje świetną robotę.",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "717b58af0d12adcf": {
+      "id": "717b58af0d12adcf",
+      "timestamp": "2026-12-05T00:28:18+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Закарпаття: реактивний БпЛА курсом на Чоп",
+      "text": "🏍 Закарпаття: реактивний БпЛА курсом на Чоп",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9164,
+      "lon": 34.9736,
+      "url": "https://t.me/kpszsu/102110",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102110"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655259+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Zakarpacie: odrzutowy UAV skierował się do Chop",
+      "text_pl": "🏍 Zakarpacie: odrzutowy UAV skierował się do Chop",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "60c1ef595dbfc5a5": {
+      "id": "60c1ef595dbfc5a5",
+      "timestamp": "2026-12-05T00:22:55+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Закарпаття: реактивний БпЛА курсом на Мукачево",
+      "text": "🏍 Закарпаття: реактивний БпЛА курсом на Мукачево",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.878,
+      "lon": 35.0738,
+      "url": "https://t.me/kpszsu/102109",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102109"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655262+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Zakarpacie: odrzutowy UAV skierował się do Mukaczewa",
+      "text_pl": "🏍 Zakarpacie: odrzutowy UAV skierował się do Mukaczewa",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "93c47dd3fdb37ad1": {
+      "id": "93c47dd3fdb37ad1",
+      "timestamp": "2026-12-05T00:17:23+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Obrona Przeciwlotnicza",
+      "tactical_category": "Obrona Przeciwlotnicza (OPL)",
+      "tactical_icon": "🛡️",
+      "title": "A U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued, two sources told CNN. An unmanned ...",
+      "text": "A U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued, two sources told CNN. An unmanned naval vessel was the first to reach the pilot in the water. The cause of the crash remains unclear, but initial indications reportedly suggest that the aircraft was shot down. https://iran.liveuamap.com/en/2026/4-december-23-a-us-f16-fighter-jet-crashed-near-the-strait",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 47.9316,
+      "lon": 35.2658,
+      "url": "https://t.me/liveuamap/12768",
+      "tactical_sources": [
+        {
+          "name": "#liveuamap",
+          "url": "https://t.me/liveuamap/12768"
+        },
+        {
+          "name": "Liveuamap",
+          "url": "https://iran.liveuamap.com/en/2026/4-december-23-a-us-f16-fighter-jet-crashed-near-the-strait"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Obrona Przeciwlotnicza (OPL)",
+        "Myśliwiec Bojowy"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "liveuamap",
+      "added_at": "2026-12-05T03:58:25.655443+00:00",
+      "verified_by_sources": [
+        "r_combatfootage",
+        "clashreport",
+        "liveuamap",
+        "defence24"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz, a pilot został uratowany, podają CNN dwa źródła. Bezzałogowy...",
+      "text_pl": "Amerykański myśliwiec F-16 rozbił się w pobliżu Cieśniny Ormuz, a pilot został uratowany, podają CNN dwa źródła. Do pilota w wodzie jako pierwszy dotarł bezzałogowy statek marynarki wojennej. Przyczyna katastrofy pozostaje niejasna, ale wstępne informacje sugerują, że samolot został zestrzelony. https://iran.liveuamap.com/en/2026/4-grudnia-23-a-us-f16-fighter-jet-rozbił się-w-cieśninie",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "f9cf666f4529c4d5": {
+      "id": "f9cf666f4529c4d5",
+      "timestamp": "2026-12-05T00:15:59+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Закарпаття: реактивний БпЛА курсом на Міжгір&#x27;я",
+      "text": "🏍 Закарпаття: реактивний БпЛА курсом на Міжгір&#x27;я",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8008,
+      "lon": 35.033,
+      "url": "https://t.me/kpszsu/102107",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102107"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655264+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Zakarpacie: odrzutowy UAV w kierunku Miżhirii",
+      "text_pl": "🏍 Zakarpacie: odrzutowy UAV w kierunku Miżhirii",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
+    },
+    "849a4f1edd778f0d": {
+      "id": "849a4f1edd778f0d",
+      "timestamp": "2026-12-05T00:09:45+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Івано-Франківщина: реактивні БпЛА курс на Яремчу",
+      "text": "🏍 Івано-Франківщина: реактивні БпЛА курс на Яремчу",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9672,
+      "lon": 35.2658,
+      "url": "https://t.me/kpszsu/102106",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102106"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T03:58:25.655265+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód iwano-frankowski: odrzutowe UAV zmierzają do Jaremczy",
+      "text_pl": "🏍 Obwód iwano-frankowski: odrzutowe UAV zmierzają do Jaremczy",
+      "archived_at": "2026-12-19T04:15:23.508659+00:00"
     }
   }
 }
