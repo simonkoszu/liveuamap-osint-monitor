@@ -1,11 +1,11 @@
 {
   "manifest": {
-    "total_archived": 24945,
+    "total_archived": 24988,
     "retention_days": 14,
     "first_archived_at": "2026-09-23T16:43:07.215300+00:00",
-    "last_archived_at": "2026-12-19T15:44:44.687497+00:00",
+    "last_archived_at": "2026-12-19T19:28:09.564074+00:00",
     "oldest_event_timestamp": "2023-06-05T21:48:13+00:00",
-    "newest_event_timestamp": "2026-12-05T15:30:53+00:00",
+    "newest_event_timestamp": "2026-12-05T19:26:11+00:00",
     "cloud_sync_enabled": false
   },
   "events": {
@@ -1083763,6 +1083763,1842 @@
       "title_pl": "Szef MI6 Blaise Metreweli o Rosji: Powinniśmy spodziewać się w przyszłości wzmożonej wojny poznawczej, w miarę jak Rosja dramatycznie zwiększa…",
       "text_pl": "Szef MI6 Blaise Metreweli o Rosji: Powinniśmy spodziewać się w przyszłości nasilenia wojny poznawczej, ponieważ Rosja dramatycznie zwiększa swój budżet na dezinformację, a sztuczna inteligencja skaluje spersonalizowaną manipulację. Właśnie w tym tygodniu rosyjskie media rozpowszechniły całkowicie fałszywą historię o moim premierze i prezydencie Macronie. Te podróbki są niebezpieczne i nadal będziemy je piętnować, gdy je zobaczymy. Siejąc strach i podziały, Rosja ma nadzieję osłabić naszą zbiorową determinację i sprawić, że zwątpimy w naszą zdolność do samoobrony. Nie pozwól na to. CZYTAJ WIĘCEJ",
       "archived_at": "2026-12-19T15:44:44.685894+00:00"
+    },
+    "ead202ac076f5a99": {
+      "id": "ead202ac076f5a99",
+      "timestamp": "2026-12-05T19:26:11+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "The U.S. Army has executed former major Nidal Hasan by firing squad, marking the first U.S. military execution since 196...",
+      "text": "The U.S. Army has executed former major Nidal Hasan by firing squad, marking the first U.S. military execution since 1961 and the first by firing squad since 1945.",
+      "location_name": "Inne",
+      "lat": 47.8084,
+      "lon": 34.8116,
+      "url": "https://t.me/ClashReport/108907",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108907"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/l0hyS9imUjp5MrLxJ295O6K3hG257h4VdUEEVNZXZKq2HS9gasFJDPFgKh23N28blkiB5iycXtN98vqx2c8rYNoP--noNHsf-lLlxKOJzh441OA82GFcsMI0AII2Kf15tHjEc6q1UnUXf-J9ZHB_W3ye3Kebx3K6vIaaT0vVqZ3VfzLXT2tIk76RonCh9YnobRIYyfFwjD2CLbe6uwcfU04KF3Njr3KXJWkkv-HY9-2JN57oaoJf9Qhto62MbpvnaJ_dm8Y49DfVr0PNqTiVnr9V2iXscLRR2ZzMETvnbcnxE4LcSMS5G_rJmPIIXuV5qAPgk1sjLwtcCI0Cg5BfRA.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133552+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Armia amerykańska dokonała egzekucji na byłym majorze Nidalu Hasanie przez rozstrzelanie, co stanowi pierwszą egzekucję wojskową USA od 196 roku…",
+      "text_pl": "Armia amerykańska wykonała rozstrzelanie na byłym majorze Nidalu Hasanie, co stanowi pierwszą egzekucję wojskową USA od 1961 r. i pierwszą przez rozstrzelanie od 1945 r.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "5e653452d02ec86e": {
+      "id": "5e653452d02ec86e",
+      "timestamp": "2026-12-05T19:18:54+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід.",
+      "text": "🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід.",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102309",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102309"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133336+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Obwód kijowski: odrzutowiec UAV przez strefę wykluczenia elektrowni jądrowej w Czarnobylu w kierunku zachodnim.",
+      "text_pl": "🏍 Obwód kijowski: odrzutowiec UAV przez strefę wykluczenia elektrowni jądrowej w Czarnobylu w kierunku zachodnim.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "d233d442bcbd0922": {
+      "id": "d233d442bcbd0922",
+      "timestamp": "2026-12-05T19:08:15+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Obrona Przeciwlotnicza",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "Системой ПВО Минобороны уничтожены пять беспилотников, летевших на Москву, сообщил мэр Сергей Собянин.",
+      "text": "Системой ПВО Минобороны уничтожены пять беспилотников, летевших на Москву, сообщил мэр Сергей Собянин.",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.1104,
+      "lon": 35.2712,
+      "url": "https://t.me/astrapress/133136",
+      "tactical_sources": [
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133136"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "astrapress",
+      "added_at": "2026-12-05T21:02:01.133455+00:00",
+      "verified_by_sources": [
+        "astrapress"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "System obrony powietrznej Ministerstwa Obrony zniszczył pięć dronów lecących w kierunku Moskwy, powiedział burmistrz Siergiej Sobianin.",
+      "text_pl": "System obrony powietrznej Ministerstwa Obrony zniszczył pięć dronów lecących w kierunku Moskwy, powiedział burmistrz Siergiej Sobianin.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "135a5d701a5c4d49": {
+      "id": "135a5d701a5c4d49",
+      "timestamp": "2026-12-05T19:05:47+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА курсом на Запоріжжя.",
+      "text": "🏍 Реактивний БпЛА курсом на Запоріжжя.",
+      "location_name": "Zaporoże",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "url": "https://t.me/kpszsu/102307",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102307"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133338+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress",
+        "war_monitor"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy BSP skierował się w stronę Zaporoża.",
+      "text_pl": "🏍 Odrzutowy BSP skierował się w stronę Zaporoża.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "84d6a70b6f4155d3": {
+      "id": "84d6a70b6f4155d3",
+      "timestamp": "2026-12-05T19:02:05+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🌊 Третя штурмова вперше переправила гаубицю М119 на позицію за допомогою НРК 📱 Про це повідомила 3-тя окрема штурмова бр...",
+      "text": "🌊 Третя штурмова вперше переправила гаубицю М119 на позицію за допомогою НРК 📱 Про це повідомила 3-тя окрема штурмова бригада . Американську 105-мм гаубицю М119 доставили на вогневу позицію під час операції «Вівальді» . 🔎 Маршрут перебував під постійною загрозою російських FPV-дронів, тому замість звичайного тягача з водієм вирішили залучити наземний роботизований комплекс. Бійці 2-го штурмового батальйону власноруч виготовили спеціальний зчіпний пристрій, а оператор дистанційно керував роботом під час буксирування. ℹ️ За даними АрміяInform , під час операції «Вівальді» НРК виконували близько 80% логістичних завдань та 90% евакуацій поранених у підрозділах 3-го армійського корпусу . Мапа 🛑 Блог 🛑 Написати нам 🛑 ЗСУHelp 🛑 Підтримати нас",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.178,
+      "lon": 34.9718,
+      "url": "https://t.me/DeepStateUA/24135",
+      "tactical_sources": [
+        {
+          "name": "DeepState",
+          "url": "https://t.me/DeepStateUA/24135"
+        },
+        {
+          "name": "#ab3brigade",
+          "url": "https://t.me/ab3brigade/15796"
+        },
+        {
+          "name": "armyinform.com.ua",
+          "url": "https://armyinform.com.ua/2026/12/05/zamist-tyagacha-robot-tretya-shturmova-vpershe-perepravyla-gaubyczyu-m119-na-pozycziyu-za-dopomogoyu-nrk/"
+        },
+        {
+          "name": "deepstatemap.live",
+          "url": "https://deepstatemap.live/"
+        },
+        {
+          "name": "deepstateua.com",
+          "url": "https://deepstateua.com/"
+        },
+        {
+          "name": "#newsdeepstatebot",
+          "url": "http://t.me/newsDeepStatebot"
+        },
+        {
+          "name": "#help_deepstateua",
+          "url": "https://t.me/help_deepstateua"
+        },
+        {
+          "name": "buymeacoffee.com",
+          "url": "https://www.buymeacoffee.com/deepstateua/membership"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/RFE1FPIOlC3wfAELEjLpqyzMaqeHsKSnwfOxaGHqf0sYOGCX8Dm9ldUXpyqh4KwTSZsoFByrL9lDz51ULHXwAjgJC9CP-Zsl3y73SeP8A9WZPP3-LfujL-7trXxZ5R-ihnrHOQrtU6673E7FfdN2yU2Q7GIo2Nb7058LQo1a-sYU8SRe8jR0g99Zwz07UaTNN_swVyTgkZ2Llb3gnXw7wW77nywxb51gG1l1whMrJZ5-B_LDFnmSMzO6XR19zTo9-yr0gr4XIPz0AFSk9OwD3jbh13ecBcSwpEYc4bS3MRyzT-RkxXJaWJIk4BuFfWFQyEWRT1mdrz61Yn_2E16b-Q"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "DeepStateUA",
+      "added_at": "2026-12-05T21:02:01.133494+00:00",
+      "verified_by_sources": [
+        "DeepStateUA"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🌊 Po raz pierwszy 3. brygada szturmowa przy pomocy NRK przetransportowała na miejsce haubicę M119 📱 Poinformowała o tym 3. oddzielna brygada szturmowa...",
+      "text_pl": "🌊 Po raz pierwszy 3. brygada szturmowa przy pomocy NRK przetransportowała na miejsce haubicę M119 📱 Poinformowała o tym 3. oddzielna brygada szturmowa. Amerykańska haubica 105 mm M119 została doprowadzona na stanowisko strzeleckie podczas operacji „Vivaldi”. 🔎 Trasa była pod ciągłym zagrożeniem ze strony rosyjskich dronów FPV, dlatego zamiast zwykłego traktora z kierowcą zdecydowano się na wykorzystanie naziemnego kompleksu robotycznego. Żołnierze 2. batalionu szturmowego własnoręcznie wykonali specjalne urządzenie sprzęgające, a operator zdalnie sterował robotem podczas holowania. ℹ️ Według ArmyInform, podczas operacji „Vivaldi” NRC wykonała około 80% zadań logistycznych i 90% ewakuacji rannych w jednostkach 3 Korpusu Armii. Mapa 🛑 Blog 🛑 Napisz do nas 🛑 ZSUHelp 🛑 Wesprzyj nas",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "3d4a0c226b57a41e": {
+      "id": "3d4a0c226b57a41e",
+      "timestamp": "2026-12-05T18:50:14+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Чернігівщина: реактивні БпЛА курсом на Прилуки",
+      "text": "🏍 Чернігівщина: реактивні БпЛА курсом на Прилуки",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1252,
+      "lon": 34.871,
+      "url": "https://t.me/kpszsu/102306",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102306"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133342+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód czernihowski: odrzutowe UAV skierowały się w stronę Pryluk",
+      "text_pl": "🏍 Obwód czernihowski: odrzutowe UAV skierowały się w stronę Pryluk",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "46756f4f502f8521": {
+      "id": "46756f4f502f8521",
+      "timestamp": "2026-12-05T18:41:48+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Putin: Having five children is also a good example for everyone, especially young people.",
+      "text": "Putin: Having five children is also a good example for everyone, especially young people.",
+      "location_name": "Inne",
+      "lat": 48.1024,
+      "lon": 35.0438,
+      "url": "https://t.me/ClashReport/108906",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108906"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/q6BDCyctY41zDSVSPhlraho2RLhtCrEhjtmbU-EgBkt0zsjCmdUcr2ri8tI_Q7gT-uR8AR-YtyOyn7kjSSwMclb3vy6E23cZagk2lTOh2LvAFtlJrTANeqhD-9PUuY4ANfs_HHPZ0du41B4i98cN8pFystXz-Cro6J3xg-ubL2WrASuN5A9epwdPcT9GvzMlcW0UVs4LOmQ6ZyzLEAhcKlQxCOp6AnpybD8pd0AT1NAsYNYvE8RpydMegmviMJ-8-4BvqOn_uUxWQ5KpBzRPCN_7ui24aE7LrcEyvkVBIuh4uaJMRh-MBAAe2K1wWNk0hNyqmbeaHB-MAhUwXSE-YA"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/b9d9430bdf.mp4?token=Jj4teGvqQhRhsw3m8sy2XDbL38RbxSzR4KDFgkVtV77QFEfFo5Q3uKkUuKPctKAYB-rEEsPNZbHK1YyQHH789sMqU9a05WcEU3zhPYVc8l-ElkHHZHx60cUXgNd57Vg5e38RSLJXQ2KhRIF0WRUr8hm9Bd0aL8qFAiLg8esm7Tj2NnGCH_kz2lNZgLj-ymcZqo3Fk6wqfgqUWWEOGutjl8deW2gFNCv9TZdliaPE9T8LpWP8cTu-kVZtfp8MeqpFOUtV-iWSECNFruKi2UKlalHOeGWzjVifXRxQTUxk2ETXA_xVYkeyBXopy3I_4kST8iefBNI2Vw7fBbiIXVdbUA",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133555+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Putin: Posiadanie pięciorga dzieci to także dobry przykład dla wszystkich, zwłaszcza młodych ludzi.",
+      "text_pl": "Putin: Posiadanie pięciorga dzieci to także dobry przykład dla wszystkich, zwłaszcza młodych ludzi.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "32446edab827e219": {
+      "id": "32446edab827e219",
+      "timestamp": "2026-12-05T18:40:07+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Ostrzał Artyleryjski",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Putin: I know what 70 kilometers means. When I was actively involved in sports, we went to training camps in the Leningr...",
+      "text": "Putin: I know what 70 kilometers means. When I was actively involved in sports, we went to training camps in the Leningrad region, and our morning exercises began with a run around a lake. It was 17 kilometers, if my memory serves me correctly. We were young, healthy members of the Leningrad judo team. We would run 17 kilometers and then have a training session. But sometimes, even after 17 kilometers, you no longer knew where you were.",
+      "location_name": "Inne",
+      "lat": 48.0132,
+      "lon": 34.8164,
+      "url": "https://t.me/ClashReport/108904",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108904"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/SErJFrmgfpsWJg1yVDGYqbqmiMm1wpKhDWmdoWTwW6htTrs93lkhRpyL2sJfv7bBfy4lPg6ib2yth_7ZfzB6maj8EcEfKjmVOk-gvNCJRrGNGuvnlUfhpHzHYYsCojKc-8s7R4wyF1Q0hT3Mq3KITqEDSVHklMv-TJstpyjm1lcqCJFtj50ZqcOqbF81SfO8ZkcxAfGuBYpOlSnBpZGRg8HEOPAOW07gvNBQKWCdLXuqGuLGaw7R_-_84wXhIApaGPkn0qeEyZA4PmJ_oRZTwhZ7nfEqz0n2sHOL0AB-ml6rmJeggdCa8mXn5r9-M_g68tGo2Wxgb2htK9Th-8JoxQ"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/472782c597.mp4?token=u2J64a0qa1h0Zv-ASFq0ioXMIeF_RjY8s1RM8I__IEGlPAwQR2tl-sGyiMwrozyp7ielDDMggnSH6kAnFg-aZZzc1SMupthG1c9ZIIbO2Pyr7KkZ4-XIdnnL-Frm2T-KEg4IH6hOnM0wZGJMpGfiEywAQyvkMveASKowCx_PuOXhYhsnjEaEhckFrRUYNwQaLn5VB638YssArZuWR0QQYrfh96R6xFNaw1Ns9YcE_wHPnh9o-j1Hbt1GlnYBq5FMzGxu3wMDFfeNDnpPfiuNZvxexok3_CWBoDaQ6ZSbHn6ZL0YyzfN2TFRTc1pA62s4qcEx1o1IdnoIPyvFduzvEw",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133559+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Putin: Wiem, co oznacza 70 kilometrów. Kiedy aktywnie uprawiałem sport, jeździliśmy na obozy szkoleniowe do Leningra...",
+      "text_pl": "Putin: Wiem, co oznacza 70 kilometrów. Kiedy aktywnie uprawiałem sport, jeździliśmy na obozy szkoleniowe w obwodzie leningradzkim, a nasze poranne ćwiczenia zaczynały się od biegania wokół jeziora. Było to 17 kilometrów, jeśli mnie pamięć nie myli. Byliśmy młodymi, zdrowymi członkami drużyny judo z Leningradu. Biegaliśmy 17 kilometrów, a potem mieliśmy sesję treningową. Ale czasami, nawet po 17 kilometrach, nie wiedziałeś już, gdzie jesteś.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "5a9e8b07232729f4": {
+      "id": "5a9e8b07232729f4",
+      "timestamp": "2026-12-05T18:38:23+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Putin: It is clear that the enemy uses a large number of these drones. They produce very little themselves. Everything i...",
+      "text": "Putin: It is clear that the enemy uses a large number of these drones. They produce very little themselves. Everything is supplied to them from abroad. They are mainly engaged in assembly, although, of course, they still have specialists dating back to Soviet times.",
+      "location_name": "Inne",
+      "lat": 48.1644,
+      "lon": 34.7396,
+      "url": "https://t.me/ClashReport/108903",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108903"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/T9J3-PqMKlkQOsb214hCuxiiO_ecABh-93jZ-MBcnuWB1ogxiMQ0ADaccOcLVmwRezi0hV33T4twyqEUv0A2OcyfpovCpklKXba7MqD-S2WQIUUNNkSeD7RzYylAS0LMU8mswvBeC8FY-GSQ5pK9N_CXSHEhisTaRSJ0byiiYBC5r9SD4Jvwneo8F1gzkcwPo94gUDmDdTuLz6gwEg5Kw2YTm0lhP82y_LvjfbERJ41io-qPm9Blhz1VLu0HxdH3A9DfxFI3qVP0Xc9w16UG_x125iaJWT4Nwgs-RKU94B-ZLyhTyAJHrkCZEtRgp1kuGLWGcedF1O-ULEK7Oufzdw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/74ef928e36.mp4?token=YfCsVqtx70_9Ku49lEqtaK9DZ9iXHN5R81V8583wevVF-PtDnL5-TQ_OiLtyiuD9kXOH4SudGTFgsdbWsD5x11ikkXCI90j5Pxkb01a0Yhn-pQt11_M_7Dzh5dEhrgQHXeAcUHGg-vICjolK4MfXtmCq8yxaQjdG5y_CvmEvFa9TMyEASGH9l-iHxUH-au-jbq2yAIH1HcYISshNU18AOPoGk7mtpd1DGQfgDxdovzLXIHGRMZG9oEMCUoW2U8eG7lFG9MoiPxRCMAcUHZAuhNDJG2aJ7YlcB654TufwydjJNZpvOsL_uaMWoObPncxF5mWz8giWg241GLyPfC0dDQ",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133563+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Putin: Jest oczywiste, że wróg używa dużej liczby tych dronów. Sami produkują bardzo mało. Wszystko, co...",
+      "text_pl": "Putin: Jest oczywiste, że wróg używa dużej liczby tych dronów. Sami produkują bardzo mało. Wszystko jest im dostarczane z zagranicy. Zajmują się głównie montażem, chociaż oczywiście nadal mają specjalistów sięgających czasów sowieckich.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "b4c96084abbff26c": {
+      "id": "b4c96084abbff26c",
+      "timestamp": "2026-12-05T18:37:23+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Putin: We certainly need to attract talented people, educated people with a good education and strong professional skill...",
+      "text": "Putin: We certainly need to attract talented people, educated people with a good education and strong professional skills, to work in Russia. Only 10% of those with strong professional skills who study here remain in Russia. This is unacceptable. It is too little. It is bad.",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.034,
+      "lon": 35.0672,
+      "url": "https://t.me/ClashReport/108902",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108902"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/IkOs6XP_jnT7uyT9xzTh2ROK5Ps_UhgmipiPjaUYtioFC3MD3U3qlaXpOWaJgw0H-Id5sTCz6A9rsFlpKfbmGvJm9EGAgJ7Xkwx1X6t0AvB8B6l3SqwvwF9kDjKa0TCa6-Lh0wwctKxY5VUH19dlX4OQX7hrj-2iPOtxcBUYjsxjuRbwd8-t9oYCL2Og5a_MBZdTEc0oUuDR0_iCJ2c-w7Muw-_8yyAh4tAm1ny-ioL4HoF9BTyzIhw-ClSAk6CKmmzEnFCVhter68XkXyZ4-5nBDRCjkLHw4nSjSEwLVspKiqL5sPC9NrNIYX_dBdzpc1ELdAE4mHM9b5BFLdHp5g"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/274d1193e4.mp4?token=qzof97xS2A2SeDjGSF3g7iC7rD7hso9DTvHwzOC7Y5L7jzcDI59RK8UTNF6cXEgfw_hmTJC5yFf9IjNcMY3SR0W2XoQKMhMY8anSxLIwvwC9Nn0OPq8nSybBXiqzMmjIDPtOpxdSty4__6tBhEcYNBORlmb0codyiIl2JOZu43CHCl6RR9THrE31-jf6xx_2PqTLOm-3gff3JyiBX1j-SzN4cVGh6J5u6MJt-fEG0aEjYsN7DAA8NNopIPmPK6oQbMFqaSKlPzMwlrYumNoagU8yJQKaukuzBK6qKlhAbUL2jJNXifcZPohGrlPGqcm7798NtdHTPZS4YqG0eembWw",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133566+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Putin: Z pewnością musimy przyciągnąć utalentowanych, wykształconych ludzi, z dobrym wykształceniem i dużymi umiejętnościami zawodowymi…",
+      "text_pl": "Putin: Z pewnością musimy przyciągnąć do pracy w Rosji utalentowanych, wykształconych ludzi, z dobrym wykształceniem i dużymi umiejętnościami zawodowymi. Tylko 10% studiujących tutaj osób o silnych umiejętnościach zawodowych pozostaje w Rosji. To jest niedopuszczalne. To za mało. Jest źle.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "d542c5270d35c1c0": {
+      "id": "d542c5270d35c1c0",
+      "timestamp": "2026-12-05T18:35:30+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА на Чернігівщині курсом на Батурин з півночі",
+      "text": "🏍 Реактивні БпЛА на Чернігівщині курсом на Батурин з півночі",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.1276,
+      "lon": 34.9892,
+      "url": "https://t.me/kpszsu/102304",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102304"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133345+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowe UAV w obwodzie czernihowskim skierowały się od północy w kierunku Baturynia",
+      "text_pl": "🏍 Odrzutowe UAV w obwodzie czernihowskim skierowały się od północy w kierunku Baturynia",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "e58ef5c85be8f510": {
+      "id": "e58ef5c85be8f510",
+      "timestamp": "2026-12-05T18:34:21+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Ostrzał Artyleryjski",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Putin: Those who left us have not only lost the Russian market — we will push them out of other markets as well. This pr...",
+      "text": "Putin: Those who left us have not only lost the Russian market — we will push them out of other markets as well. This process is gradually taking place.",
+      "location_name": "Inne",
+      "lat": 47.88,
+      "lon": 35.1242,
+      "url": "https://t.me/ClashReport/108901",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108901"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/p3aFwgviexN8ybSYsU_Q-paG_GuYW8NC8CycGgbeeAhGJebu_NTVMbwUY79xmGl-NhOMrZ0vbujIe7LUmDRVxfrXWyOgXeFt4awE6kvovirhQW1kec8wGLYKrtjEVQAmaqHrJSULfSaCJXLXVsZdSe2cWAQ7Wptr3RMbTGmLAnrWK-h4p8uNmZXXjLjZrQtKI79k39GtGPxUSSsjH70v69B-_nwle9Fkzkkew9CI1JH5Vn4qPaBXXI4VSMLIgaEsUbj2NqpkmOm9zFlYdeLVMXubpcg4A4S5goyp8AEaWeWn_e7Om_WhPBh9yd_OfL5xRG_0EH248Wl-6R_0uOcrQA"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/973653a497.mp4?token=RCClbZVPRKUvx7foGs57Mhaf6JK4PcszXnDZspJ942b7lRP6bd8GMvYJf-LXtqCZK8I0OnN6hjvGtFlfItGeshs0MH3VJoQ_jfket3cwKJviCXktc4P1ql_1RgCPHLznGZLHPzYxWFwHz8-PCpzEPVLSjPdpAxIMb7MLlHbkYQyJ-pCV8ku9_MIoJuKEcrYb0jADW824bbvEbxTXGT5VsMBDw7r_KcVDtVQB9IyThMAi3qQqJUljjJKh9brraLdxLxJVHc6HjDhiMhKSEAOamOU-_GZ5noPMk-2Zo7VilCA0xkdc0ReuiSFKaoPUDdDRctEzi3XnGh5QUGofklrr6w",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133568+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Putin: Ci, którzy nas opuścili, nie tylko stracili rynek rosyjski – wypchniemy ich także z innych rynków. Ten pr...",
+      "text_pl": "Putin: Ci, którzy nas opuścili, nie tylko stracili rynek rosyjski – wypchniemy ich także z innych rynków. Proces ten postępuje stopniowo.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "c32826cbd719c388": {
+      "id": "c32826cbd719c388",
+      "timestamp": "2026-12-05T18:32:57+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Putin: Unfortunately, some of our partners proved unreliable. They left our country. Many of them left involuntarily, un...",
+      "text": "Putin: Unfortunately, some of our partners proved unreliable. They left our country. Many of them left involuntarily, under political pressure. Those who exerted this political pressure apparently expected everything here to come to a halt, everything to collapse. Nothing of the sort happened.",
+      "location_name": "Inne",
+      "lat": 48.166,
+      "lon": 35.2058,
+      "url": "https://t.me/ClashReport/108900",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108900"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/QXvINfzzDS57A6EwNwS6at8EQGwgn1zTSzLZEbeWnPhRn6MwNvoMWiS5wBCH7g-QkEiaPv4-RdqSFh-ysfuzPu2LhgWmOrK-Vvek0teR8HLHWCMHERqWkq8MA5LCljUJimliK11xI-ai4Bi8vsKsvBMQ0njvP6UP72OPZHBUaUE3ZI6BT2PhGjl3jU41DxL9nGISJexN02Dm70eWftG_XKA5bwL5Rq4oRn-tft9jE1hlYlOfoh8kObOxluikGRj3pmyNmDUTa4acHeVMJx8T08X4HSyKCMCgHtAFAKnPqkqaZQaRj6_D1yJ_jJLu20C0MvHVvz9H5ro8VNFVnQw-Tg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133570+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Putin: Niestety, niektórzy z naszych partnerów okazali się niewiarygodni. Opuścili nasz kraj. Wielu z nich odeszło mimowolnie, bez...",
+      "text_pl": "Putin: Niestety, niektórzy z naszych partnerów okazali się niewiarygodni. Opuścili nasz kraj. Wielu z nich opuściło kraj wbrew swojej woli, pod naciskiem politycznym. Ci, którzy wywierali tę presję polityczną, najwyraźniej spodziewali się, że wszystko się tutaj zatrzyma, wszystko się zawali. Nic takiego się nie wydarzyło.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "705cf30d5a530b15": {
+      "id": "705cf30d5a530b15",
+      "timestamp": "2026-12-05T18:30:03+00:00",
+      "country": "Polska",
+      "flag": "🇵🇱",
+      "theater": "Wschodnia Flanka NATO (Polska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Polska i cztery potęgi Europy zgodne ws. negocjacji z Rosją. Wzywają Kreml do rozmów",
+      "text": "Polska i cztery potęgi Europy zgodne ws. negocjacji z Rosją. Wzywają Kreml do rozmów. Polska, wraz z pozostałymi państwami wchodzącymi w skład formatu E5, a także przedstawicielami Ukrainy, NATO oraz Unii Europejskiej, wezwała Rosjan do niezwłocznego rozpoczęcia negocjacji pokojowych. Tymczasem, coraz wyraźniej zarysowują się różnice w ocenie rosyjskich intencji przez poszczególnych przedstawicieli amerykańskiej administracji.",
+      "title_pl": "Polska i cztery potęgi Europy zgodne ws. negocjacji z Rosją. Wzywają Kreml do rozmów",
+      "text_pl": "Polska i cztery potęgi Europy zgodne ws. negocjacji z Rosją. Wzywają Kreml do rozmów. Polska, wraz z pozostałymi państwami wchodzącymi w skład formatu E5, a także przedstawicielami Ukrainy, NATO oraz Unii Europejskiej, wezwała Rosjan do niezwłocznego rozpoczęcia negocjacji pokojowych. Tymczasem, coraz wyraźniej zarysowują się różnice w ocenie rosyjskich intencji przez poszczególnych przedstawicieli amerykańskiej administracji.",
+      "location_name": "Wschodnia Flanka NATO (Polska)",
+      "lat": 52.2964,
+      "lon": 20.862,
+      "url": "https://defence24.pl/geopolityka/polska-i-cztery-potegi-europy-zgodne-ws-negocjacji-z-rosja-wzywaja-kreml-do-rozmow",
+      "tactical_sources": [
+        {
+          "name": "Defence24",
+          "url": "https://defence24.pl/geopolityka/polska-i-cztery-potegi-europy-zgodne-ws-negocjacji-z-rosja-wzywaja-kreml-do-rozmow"
+        }
+      ],
+      "media_urls": [
+        "https://cdn.defence24.pl/2026/09/24/320x240px/YfvIrDymwoXjaFlCCPWRIJy02ntA6eTsqOEY5H2u.enix.jpg",
+        "https://cdn.defence24.pl/2026/09/24/1200xpx/YfvIrDymwoXjaFlCCPWRIJy02ntA6eTsqOEY5H2u.w6fg.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "defence24",
+      "verified_by_sources": [
+        "defence24"
+      ],
+      "multi_source_verified": false,
+      "added_at": "2026-12-05T21:02:01.133658+00:00",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "2c25f5d93d9df174": {
+      "id": "2c25f5d93d9df174",
+      "timestamp": "2026-12-05T18:26:36+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Uderzenie Balistyczne / Rakieta",
+      "tactical_icon": "🚀",
+      "title": "Бойова робота за 5 грудня 2026 року розрахунку зенітного ракетного комплексу Iris-T по знищенню 2 крилатих ракет Х-101 в...",
+      "text": "Бойова робота за 5 грудня 2026 року розрахунку зенітного ракетного комплексу Iris-T по знищенню 2 крилатих ракет Х-101 в зоні відповідальності Повітряне командування &quot;Центр&quot;. Дякуюємо нашим військовослужбовцям за влучність! Дякуємо нашим союзникам за ту допомогу, що рятує життя! ——— Combat operations by an IRIS-T air defence system crew on 5 December 2026, during which two Kh-101 cruise missiles were destroyed within Air Command “CENTER” area of responsibility. We thank our service members for their precision! We thank our allies for their life-saving support!",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8448,
+      "lon": 34.9538,
+      "url": "https://t.me/kpszsu/102303",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102303"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/o27wbj3-JL7n3ccLCoKa9LfoOQVzDsFiooDHO0_6-D37IOlwMvv6ENEvo59-1LEhsMFElJLBPzlPH_JYVFLu8rIQYd2yWuYGU7mF7gF3-wyh6JDLN71YaQde0JsmW6RgYYt0EfZjJzASr5_1VWiXanw2QSLxYWuFvDs5TjN0iMgffxRXuFUGORj62Yh51KqxFamn-1iRi6SssuH-3p773_W4FzfQeZtkUL3NflXIfreoPquvQhJ3PSQGkTdl_nB-tjZsLCInjUUKrISNsYpb64TANJ3v7BBo8r30gm4Tq2sPaTbdo946UvH25Jx94wOR8yEzKdcuAUbxH59v4cxBsA"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Rakieta Manewrująca"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133347+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Prace bojowe na dzień 5 grudnia 2026 r. Obliczenia kompleksu rakiet przeciwlotniczych Iris-T do zniszczenia 2 rakiet manewrujących Kh-101 w...",
+      "text_pl": "Prace bojowe na dzień 5 grudnia 2026 r. Obliczenia kompleksu rakiet przeciwlotniczych Iris-T do zniszczenia 2 rakiet manewrujących Kh-101 na obszarze odpowiedzialności Centralnego Dowództwa Lotnictwa. Dziękujemy naszym serwisantom za dokładność! Dziękujemy naszym sojusznikom za pomoc ratującą życie! ——— Działania bojowe załogi systemu obrony powietrznej IRIS-T w dniu 5 grudnia 2026 r., podczas których na obszarze odpowiedzialności Dowództwa Powietrznego „CENTRUM” zniszczone zostały dwie rakiety manewrujące Kh-101. Dziękujemy naszym serwisantom za precyzję! Dziękujemy naszym sojusznikom za wsparcie ratujące życie!",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "764fb0ecb60fe282": {
+      "id": "764fb0ecb60fe282",
+      "timestamp": "2026-12-05T18:24:19+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "French Presidential Candidate Jean-Luc Mélenchon: For ten years, they have portrayed me, for whatever reason, as a frien...",
+      "text": "French Presidential Candidate Jean-Luc Mélenchon: For ten years, they have portrayed me, for whatever reason, as a friend of Putin, even though we are the only organization that welcomes Russian left-wing anti-war dissidents. Regarding Ukraine, we have always said that we would be absolutely opposed to resolving Europe&#x27;s problems through invasions.",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9724,
+      "lon": 34.8836,
+      "url": "https://t.me/ClashReport/108896",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108896"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/CR6iAj2n3s9OSIeOyantZkCN2N0zO0QDjycZAmmdkgd0ddfsCESF8Hk0ep94NMU1Lmi6i9blFs0uI3dwIoCtmRHwPH597TJcQqknNGNI6cegGG0wkKshZPWGmSeDQ71o2JBPbHkguxklfsewtE4v5u9r70BY0hQ9duuBwH43ZMlUDmQwkCkWUMEYgEVGZCyBR-Zz8-zO2xgkteG-qkm6srw1IG4HCE2MfJ_72tanx-PP6Mat6RtGDfKnFKNTCrCdJORLpdihTEYVraszn_OKVfgIsDDevjX2GTx512ZF3VbEC12IlbYprWipGEaap5PLasutlnQ7QMj9LyDiw4MzCQ"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/306dc1dbf5.mp4?token=Y5EYufxY2zR8ez2L4enDygyB9yrg8l4t-7k8jH8A9tlpF8ihVnOhPIG8aN34g94V2hDmpTlcqxN4f8kiqEdi3reF5hUueLOLAUtQY6FMfIEmmz-dCSYkgoy6nH1qJ6q8C1WzTqo_RC5AmgRAoiw7SO9rUuQKG3Ucy5iJX9xnq4l_1I-o4aQGoofvkgLqDEl6tK85Fd9u7hFqxPjnLDBEdgESTfWMaXNTWlcJiTPwAMVqhZfWZzF8g7W-0ZqndQcq-zDcSzQdV7emYlynNrCeEMimLXnSZ7o0nPwqH3gcr-u9vHWxoajpwu3hTCLXrOHtt5aNrWGbH-SFwMhvE-ZJ8w",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133572+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Kandydat na prezydenta Francji Jean-Luc Mélenchon: Przez dziesięć lat, z jakiegoś powodu, przedstawiali mnie jako przyjaciela…",
+      "text_pl": "Kandydat na prezydenta Francji Jean-Luc Mélenchon: Przez dziesięć lat przedstawiano mnie, z jakiegoś powodu, jako przyjaciela Putina, mimo że jesteśmy jedyną organizacją, która wita rosyjskich lewicowych antywojennych dysydentów. Jeśli chodzi o Ukrainę, zawsze mówiliśmy, że jesteśmy absolutnie przeciwni rozwiązywaniu problemów Europy poprzez inwazje.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "81e2febf8afde75a": {
+      "id": "81e2febf8afde75a",
+      "timestamp": "2026-12-05T18:10:19+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "U.S. F-16 Near Iran Likely Downed by American Friendly Fire, Report Says READ MORE",
+      "text": "U.S. F-16 Near Iran Likely Downed by American Friendly Fire, Report Says READ MORE",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.1796,
+      "lon": 35.201,
+      "url": "https://t.me/ClashReport/108890",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108890"
+        },
+        {
+          "name": "clashreport.com",
+          "url": "https://clashreport.com/defense/articles/f16-iran-friendly-fire-report-wkv24aogh4h"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/M3QAk6mbQgtMkteCh6PcHGtxZ0f69CfpmSz1j6aGeqt-wAzdEno3YYYvuMqIaQ0VMmZer6d4iMa_sTmWc9lqYf_yt34d2GTQrE0js2_uZ0OUsubaShbFL2fVoW5-yh8MMaMfrYDL-xh-JbT97dEe2VO7KYhVbw5qJlneC4mU90IvovneB0XtJsgvX8viDa6D9n1I6bIskNU0kB7U190Alo_qvJB3smhEnacP97FHiFSynfPh6GHcnj-IO8Wg81y3uHCHtzp4JLRsJNHq3MBerKmOh0sxuOWvTnUiZgQ6beBUNtJDMf5f1gRdpQQQaipJco4zTrDTlxzdVOyYHyfB_w.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Myśliwiec Bojowy"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133574+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Z raportu wynika, że ​​amerykański F-16 w pobliżu Iranu prawdopodobnie zestrzelony przez amerykański przyjacielski ogień. CZYTAJ WIĘCEJ",
+      "text_pl": "Z raportu wynika, że ​​amerykański F-16 w pobliżu Iranu prawdopodobnie zestrzelony przez amerykański przyjacielski ogień. CZYTAJ WIĘCEJ",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "58eae8fd2a2f45af": {
+      "id": "58eae8fd2a2f45af",
+      "timestamp": "2026-12-05T18:09:08+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Чернігівщина: реактивний БпЛА на Городню з півночі",
+      "text": "🏍 Чернігівщина: реактивний БпЛА на Городню з півночі",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.0252,
+      "lon": 34.9772,
+      "url": "https://t.me/kpszsu/102301",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102301"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133349+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód czernihowski: odrzutowy UAV na Horodny od północy",
+      "text_pl": "🏍 Obwód czernihowski: odrzutowy UAV na Horodny od północy",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "bc1142000fb57dd1": {
+      "id": "bc1142000fb57dd1",
+      "timestamp": "2026-12-05T18:08:24+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🛵 БпЛА на Савинці на Харківщині зі сходу",
+      "text": "🛵 БпЛА на Савинці на Харківщині зі сходу",
+      "location_name": "Charków",
+      "lat": 49.9935,
+      "lon": 36.2304,
+      "url": "https://t.me/kpszsu/102300",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102300"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133351+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🛵BpLA na Savynce w obwodzie charkowskim od wschodu",
+      "text_pl": "🛵BpLA na Savynce w obwodzie charkowskim od wschodu",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "80af6e2cff903c0c": {
+      "id": "80af6e2cff903c0c",
+      "timestamp": "2026-12-05T18:00:02+00:00",
+      "country": "Polska",
+      "flag": "🇵🇱",
+      "theater": "Wschodnia Flanka NATO (Polska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Putin oskarża NATO o agresywną postawę. Chce być gotowy na wojnę w Arktyce",
+      "text": "Putin oskarża NATO o agresywną postawę. Chce być gotowy na wojnę w Arktyce. Rosjanie mają przygotować swoje regiony arktyczne na ewentualność wybuchu konfliktu zbrojnego – wynika z zatwierdzonej przez Władimira Putina nowej strategii rozwoju Arktyki. Szczególnie dużo uwagi poświęcono w dokumencie działaniom trzech państw członkowskich NATO – Wielkiej Brytanii, Finlandii oraz Szwecji.",
+      "title_pl": "Putin oskarża NATO o agresywną postawę. Chce być gotowy na wojnę w Arktyce",
+      "text_pl": "Putin oskarża NATO o agresywną postawę. Chce być gotowy na wojnę w Arktyce. Rosjanie mają przygotować swoje regiony arktyczne na ewentualność wybuchu konfliktu zbrojnego – wynika z zatwierdzonej przez Władimira Putina nowej strategii rozwoju Arktyki. Szczególnie dużo uwagi poświęcono w dokumencie działaniom trzech państw członkowskich NATO – Wielkiej Brytanii, Finlandii oraz Szwecji.",
+      "location_name": "Wschodnia Flanka NATO (Polska)",
+      "lat": 52.0884,
+      "lon": 21.1848,
+      "url": "https://defence24.pl/geopolityka/putin-oskarza-nato-o-agresywna-postawe-chce-byc-gotowy-na-wojne-w-arktyce",
+      "tactical_sources": [
+        {
+          "name": "Defence24",
+          "url": "https://defence24.pl/geopolityka/putin-oskarza-nato-o-agresywna-postawe-chce-byc-gotowy-na-wojne-w-arktyce"
+        }
+      ],
+      "media_urls": [
+        "https://cdn.defence24.pl/2026/10/28/320x240px/MaeMRjpJ3srz5wThxhyIdvUzH3N7QMkIa1zSUChP.kjxm.jpg",
+        "https://cdn.defence24.pl/2026/10/28/1200xpx/MaeMRjpJ3srz5wThxhyIdvUzH3N7QMkIa1zSUChP.yzeo.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "defence24",
+      "verified_by_sources": [
+        "defence24"
+      ],
+      "multi_source_verified": false,
+      "added_at": "2026-12-05T21:02:01.133660+00:00",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "97d34022a5465630": {
+      "id": "97d34022a5465630",
+      "timestamp": "2026-12-05T17:46:58+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "A Ukrainian soldier lost both eyes, both hands and much of his face in a Russian drone strike. Oleksandr Pylypets spent ...",
+      "text": "A Ukrainian soldier lost both eyes, both hands and much of his face in a Russian drone strike. Oleksandr Pylypets spent six weeks in a coma and is now undergoing rehabilitation near Lviv. His wife, Iryna, urges the world not to look away, saying: “Society must learn to live alongside severely wounded soldiers, treat them with respect and understand the price they have paid for our freedom.”",
+      "location_name": "Lwów",
+      "lat": 49.8397,
+      "lon": 24.0297,
+      "url": "https://t.me/ClashReport/108887",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108887"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/SjjLHQl-gciRJTCJ2-ujcOy-djcUrV6jaW5mT5Ljm7wheXNDRiwyPFNXh_ZQWXGPmtrxyEacQLPkoDBzPoyVVV1xnTYUrouKXUnzM93c2hyHNQFM9pP_pG2gstYYNTIJm9fXyCTll3bTaqbMkwITixIUivhtLok7jEANFMSEGWCe1o5CalWYfqT3G9Wdn8OQr3ZoAiZn3EFspSjng11q_E87M6d0i2xfjf1XGhrvuR07VkiWLKsuWsJ5FLEXKWVCwIYeoPlRyYlf6fYXPjm6qfYsqggt6HrvVJdQcJw-M-cec60SPAykc9DI4QjwpOenKNOHw9Q_9QGeFmavzlnY5g.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133575+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Ukraiński żołnierz stracił oboje oczu, obie ręce i większą część twarzy w wyniku rosyjskiego ataku dronem. Oleksandr Pylypets spędził ...",
+      "text_pl": "Ukraiński żołnierz stracił oboje oczu, obie ręce i większą część twarzy w wyniku rosyjskiego ataku dronem. Oleksandr Pylypets sześć tygodni pozostawał w śpiączce, obecnie przechodzi rehabilitację pod Lwowem. Jego żona Iryna namawia świat, aby nie odwracał wzroku, mówiąc: „Społeczeństwo musi nauczyć się żyć obok ciężko rannych żołnierzy, traktować ich z szacunkiem i rozumieć cenę, jaką zapłacili za naszą wolność”.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "f7bf81316aef71dd": {
+      "id": "f7bf81316aef71dd",
+      "timestamp": "2026-12-05T17:44:35+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Полтава: реактивний БпЛА над містом",
+      "text": "🏍 Полтава: реактивний БпЛА над містом",
+      "location_name": "Połtawa",
+      "lat": 49.5883,
+      "lon": 34.5514,
+      "url": "https://t.me/kpszsu/102299",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102299"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133353+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Połtawa: odrzutowy UAV nad miastem",
+      "text_pl": "🏍 Połtawa: odrzutowy UAV nad miastem",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "66cdea091ba0e40a": {
+      "id": "66cdea091ba0e40a",
+      "timestamp": "2026-12-05T17:42:49+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Starcie Lądowe",
+      "tactical_category": "Eksplozja / Detonacja",
+      "tactical_icon": "💥",
+      "title": "❗️ Запоріжжя: внаслідок ворожих авіаударів загинули 4 людини, ще 7 травмовані Частково зруйнований двоповерховий житлови...",
+      "text": "❗️ Запоріжжя: внаслідок ворожих авіаударів загинули 4 людини, ще 7 травмовані Частково зруйнований двоповерховий житловий будинок. Рятувальники деблокували з-під уламків будівельних конструкцій тіла двох загиблих. Вибуховою хвилею також пошкоджені сусідній двоповерховий будинок, приватні оселі та автомобілі. Психологи ДСНС надали допомогу 9 мешканцям. Аварійно-рятувальні роботи завершені. 🇺🇦 Підписатися | Міністр | МВС | Гвардія наступу",
+      "location_name": "Zaporoże",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "url": "https://t.me/war_monitor/48210",
+      "tactical_sources": [
+        {
+          "name": "#war_monitor",
+          "url": "https://t.me/war_monitor/48210"
+        },
+        {
+          "name": "#mvs_ukraine",
+          "url": "https://t.me/mvs_ukraine"
+        },
+        {
+          "name": "#i_vyhivskyi",
+          "url": "https://t.me/I_Vyhivskyi"
+        },
+        {
+          "name": "mvs.gov.ua",
+          "url": "https://mvs.gov.ua/uk"
+        },
+        {
+          "name": "storm.mvs.gov.ua",
+          "url": "http://storm.mvs.gov.ua/"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/M7Q1S1I9FvMU5lUW72E8eeFn_17s4d6a-YClzuIyd0QFUFBK4pXmTE3JvoKnt05YSAnNDyyJMV6C491OwYff6fz7zXjxbKWgk81XjVf437GIpjYVZL9OUHKLDk_GQEjxIBuW0-uVV79MdgNz9YrNL1JxMQOcCt8E20hs_DlIhkQy9pIRKWe5wgy_HzJL7bdMxDO1Y3nHdapcRYStJPCKcYG9UhTDCeEZPp2Q2UfTArZZaX12nlRPmCcN0BEXtjK-ej4F5EjTfObflwoQ6jwbCdw_PIuDFu8ekcU2sg6eeL0TPfMp7fmYUmXZPJZVGbGaKGIQW2MgrkjlBsdwtGx9nA.jpg",
+        "https://cdn4.telesco.pe/file/JvjNTMCFB1i7KqghMauOWWWhVdvOUYhWk202W4z5DzAUXALI11VumQYyRms4jvhtpDJuGCbaOHZIQGeyCNPIKM2qCZmOn5OY23PC5MRv0g2DmgeiheXZviYuCZUmbu5p-dzAmUSsOzDDLjqOkZNKty4wprYX0-aPqxMRjSgq59WciOYWu4K50-fh6FAvJ9YFzEBd6ZJj8cpru0uFmL8YOwHdZKbc8Godk34SVOj26wYINNCiDQO-C62CqXofFR42ul40Q7lPIObxG27rFm5_iGgNccXjTZOUiMaMm7XhTuPqCIuhFuIei0c1_iPrrVe7xZylgcePE7Dodx9WLk3tHA.jpg",
+        "https://cdn4.telesco.pe/file/bIzQbou4bafcoQGVAij5EJufEfbqZjIbPxuNfwM1sIOCMvk2Y6eqhWX2BQzxfRC5wDUFzxGfPunyocG0cKmOeGihcEgLyB6Gu99ixAtvarSnvcsbFEYy1IRhCxMGts7VcFcM6cZPO3bcZY1z33zdZmqPYClHCQaEx7GQrvDX1iPqtA82o4s7KdgKVM4sEYjC85znDbXUog7MDPobFfVmhzet5YgaR7-J9YtHwDy0vCCzDCt2ixJpQJ-_IvmoGWDUmcIeM-zaEouB1zBVLpTxhk5rX-sZXrve56gS0lSqRl8MPf4wpKvfnoiL9XkMffDt84bnQ3JdvsEL_r0zMKoShQ.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "war_monitor",
+      "added_at": "2026-12-05T21:02:01.133429+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress",
+        "war_monitor"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "❗️Zaporoże: w wyniku nalotów wroga 4 osoby zginęły, 7 zostało rannych. Częściowo zniszczony dwupiętrowy budynek mieszkalny...",
+      "text_pl": "❗️Zaporoże: w wyniku nalotów wroga 4 osoby zginęły, 7 zostało rannych. Częściowo zniszczony został dwukondygnacyjny budynek mieszkalny. Ratownicy wydobyli ciała dwóch ofiar spod gruzów konstrukcji budowlanych. Fala uderzeniowa uszkodziła także pobliski dwupiętrowy budynek, domy prywatne i samochody. Psychologowie Państwowego Pogotowia Ratunkowego udzielili pomocy 9 mieszkańcom. Zakończono akcję ratowniczą i awaryjną. 🇺🇦 Subskrybuj | Ministrze | Straż Ofensywna Ministerstwa Spraw Wewnętrznych",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "2de18787f89d5206": {
+      "id": "2de18787f89d5206",
+      "timestamp": "2026-12-05T17:41:01+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Starcie Lądowe",
+      "tactical_category": "Starcie Lądowe / Szturm",
+      "tactical_icon": "⚔️",
+      "title": "📝 Бои на высотах 📝 Ширина «серой зоны» в зоне СВО растёт с каждым днём, а тыл становится дальше от ЛБС. В таких условиях...",
+      "text": "📝 Бои на высотах 📝 Ширина «серой зоны» в зоне СВО растёт с каждым днём, а тыл становится дальше от ЛБС. В таких условиях провести устойчивую конфигурацию фронта становится проблематично — что прекрасно иллюстрируют события на Славянском направлении . Некоторое время назад с северного фланга поступили кадры, свидетельствующие о присутствии российских подразделений в Пискуновке . Ранее на этом участке атаки предпринимали украинские формирования, но добиться уверенного контроля над занятыми позициями у них не вышло. На данный момент и само село, и его окрестности находятся в зоне боёв. Вполне вероятно, что в ближайшие недели обстановка здесь значительно не изменится. Пискуновка , как и соседняя Кривая Лука , расположена на цепи высот на левом берегу Северского Донца, что делает контроль над этим участком важным для обеих сторон. 📌 С позициях на возвышенностях возможно вести с наблюдение и воздействовать на коммуникации в окрестностях Заречного и Николаевки . В то же время в обустроенных на меловых отвалах опорных пунктах можно держать долговременную оборону, что уже было продемонстрировано в боях под Белогоровкой . ❗️ Для российских войск удержание этого рубежа необходимо для того, чтобы не допустить развития ВСУ наступления как на самом Славянском , так и на соседнем Лиманском направлениях . Пока украинские формирования будут стачивать личный состав в попытках занять левый берег Северского Донца , подразделения ВС РФ получат возможность наладить снабжение и укрепить оборону на подступах к Рай-Александровке и Ямполю . 📍 Карта в высоком разрешении 📍 English version 📍 Онлайн-карты доступны по подписке на map.rybar.ru #дайджест #карта #Россия #Славянск #Украина ✉ MAX 💸 Поддержать нас",
+      "location_name": "Mikołajów",
+      "lat": 46.975,
+      "lon": 31.9946,
+      "url": "https://t.me/rybar/85161",
+      "tactical_sources": [
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/85161"
+        },
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/70580"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/WarGonzo/AaI_gsMNYwk"
+        },
+        {
+          "name": "gallery.rybar.ru",
+          "url": "https://gallery.rybar.ru/images/upload/2026/12/05/20261205171944-f73d1877.jpg"
+        },
+        {
+          "name": "gallery.rybar.ru",
+          "url": "https://gallery.rybar.ru/images/upload/2026/12/05/20261205171937-4b33985d.jpg"
+        },
+        {
+          "name": "map.rybar.ru",
+          "url": "http://map.rybar.ru/"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/Rybar"
+        },
+        {
+          "name": "qr.nspk.ru",
+          "url": "https://qr.nspk.ru/BS1A0068ID10D33B9IBAQRQ4M9T0NIFN?type=01&amp;bank=100000000008&amp;crc=36CB"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/PROObwgFFpIQMeYE63ANmhZLqF9K0ErrvN66uw08fRQVWhjOdk6ZTPOdk5RnIEa40AbwRcs0v9NoKIkeoyyKRJNBHsIj_ufZgXoG_p7LpetzV2wLCyEXikaB5gUGu63c8Js9LjItLQ7IKEFXOoBLhZpt9SjDpV1tzrJEz501j0dNDe3xSKHizKv_OCPVmblGecil3P41JTxpXEy6eo3QTj_KTX2eGJiy3D9CZvL89msjlRcTUv1MmLH74yo8qmOPzfWCbPAv3yGlMJFZSXDWiYaiKzN5uj6DxfhWV1uo6c71sF_ysmcFMRP9EcK93OOBBuWE8DmYVOx_4Y9Wxw98JA.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "rybar",
+      "added_at": "2026-12-05T21:02:01.133520+00:00",
+      "verified_by_sources": [
+        "rybar"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "📝Walka na wysokościach 📝 Szerokość „szarej strefy” w strefie NVO rośnie z każdym dniem, a tyły coraz bardziej oddalają się od LBS. W takich warunkach...",
+      "text_pl": "📝Walka na wysokościach 📝 Szerokość „szarej strefy” w strefie NVO rośnie z każdym dniem, a tyły coraz bardziej oddalają się od LBS. W takich warunkach problematyczne staje się przeprowadzenie stabilnej konfiguracji frontu – co doskonale ilustrują wydarzenia na kierunku słowiańskim. Jakiś czas temu z północnej flanki otrzymano materiał filmowy wskazujący na obecność jednostek rosyjskich w Piskunowce. Wcześniej formacje ukraińskie przeprowadzały ataki w tym rejonie, nie udało im się jednak uzyskać pewnej kontroli nad okupowanymi pozycjami. W tej chwili zarówno sama wieś, jak i jej okolice znajdują się w strefie walk. Jest prawdopodobne, że w nadchodzących tygodniach sytuacja tutaj nie ulegnie istotnej zmianie. Piskunowka, podobnie jak sąsiednia Krivaya Luka, położona jest na łańcuchu wzniesień na lewym brzegu Siewierskiego Dońca, co sprawia, że ​​kontrola nad tym obszarem jest ważna dla obu stron. 📌Z pozycji na wzgórzach można obserwować i wpływać na komunikację w okolicach Zarechnego i Nikołajewki. Jednocześnie w twierdzach zbudowanych na hałdach kredy można utrzymać długoterminową obronę, co wykazano już w bitwach pod Biełogorowką. ❗️W przypadku wojsk rosyjskich utrzymanie tej linii jest konieczne, aby zapobiec rozwojowi ofensywy Sił Zbrojnych Ukrainy zarówno na kierunku słowiańskim, jak i na sąsiednich kierunkach limańskich. Podczas gdy formacje ukraińskie będą rozbijać personel w próbach zajęcia lewego brzegu Dońca Siewierskiego, jednostki Sił Zbrojnych Rosji będą miały możliwość zapewnienia zaopatrzenia i wzmocnienia obrony na podejściach do Rai-Aleksandrówki i Jampola. 📍 Mapa w wysokiej rozdzielczości 📍 Wersja angielska 📍 Mapy online dostępne są w ramach subskrypcji na map.rybar.ru #digest #map #Russia #Slavyansk #Ukraina ✉ MAX 💸 Wesprzyj nas",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "41b019ea7a320941": {
+      "id": "41b019ea7a320941",
+      "timestamp": "2026-12-05T17:40:55+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Iran’s Foreign Minister Abbas Araghchi: It was President Trump himself who admitted that during the war they sent arms t...",
+      "text": "Iran’s Foreign Minister Abbas Araghchi: It was President Trump himself who admitted that during the war they sent arms to some opposition groups, some anti-revolutionary groups who are based in our neighborhood. And he said, &quot;We don&#x27;t know what happened to those arms.&quot; It is a policy by the U.S. and Israel to arm terrorist elements and send them inside Iran for some sort of internal conflicts. That is something we will certainly confront. We don&#x27;t let anybody harm our security and harm our people. But the people have every right to protest.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.1348,
+      "lon": 34.7444,
+      "url": "https://t.me/ClashReport/108884",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108884"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/M7OZjyid9qyHST6MB3aI_wj_NgFCsnPB0GXQebgL31H6-a7XrtOTb5J6bDQtAN5vXlzEosBfO6nqS77eAT7n0B-BuxGmCKKq19IgktgSYKZXpn9o_An_sDOCDsO9_b4XsxE5bE0l5GkqLQpF_lJWVxzb60mMrvv_E1JuhiuvurfjQV_aX0l-N-PcqV-s97nz0kzXJgDnIn0_psHYrr9qf6Dg-pooSyA5pX7gIFr44PRETNNTyXuulLtJ85BCyFErrn2kRGCreSnkMWgMdLP3CIrwPNAHzMYeoYH_UDfqNnO5T2JfZS61uv26REN72XWgs3lT291ico0E5TuPcIfalg"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/ea6ce39e88.mp4?token=ONaVi972H6hIMXQCjNIFcOGL0UyzZEEm9lqK41tI0ZT1i6i_6rTC73725nLFycCWstS44-UfnfEVoXxSkw0hefwyCfW_XSKdHc82RUmcpnWHeMast0ZefyLZ985COaQurbyCNNSQb5UN7oD4X4ZOlqh6S0snA5fPYggX9HyYGN8MuYUx84M3-B7pzrcJ_PM2C66kZyup-0GYYRGOIxZrEIY8qcoxJFcNEEPzaWdZSfouYpZwRBVnTtMUUs5JNbt0rP5wbpLsqPPRGPlx2fN6c0scZNwL0pQbnEXoclTda-LYhxH5HCkw6Jt24qIUkl1AyhUcL2SaIny_ZZOMcgCBkQ",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133577+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Minister spraw zagranicznych Iranu Abbas Araghchi: To sam prezydent Trump przyznał, że w czasie wojny wysyłali broń do…",
+      "text_pl": "Minister spraw zagranicznych Iranu Abbas Araghchi: To sam prezydent Trump przyznał, że podczas wojny wysyłali broń do niektórych grup opozycyjnych, niektórych grup antyrewolucyjnych mających swoje siedziby w naszym sąsiedztwie. A on odpowiedział: „Nie wiemy, co stało się z tymi ramionami”. Polityka USA i Izraela polega na uzbrajaniu elementów terrorystycznych i wysyłaniu ich do Iranu w celu wywołania pewnego rodzaju konfliktów wewnętrznych. Jest to coś, z czym na pewno się skonfrontujemy. Nie pozwólmy nikomu szkodzić naszemu bezpieczeństwu i szkodzić naszym ludziom. Ale ludzie mają pełne prawo protestować.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "e689b71208227e08": {
+      "id": "e689b71208227e08",
+      "timestamp": "2026-12-05T17:39:49+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивні БпЛА на сході Полтавщини у напрямку Диканьки",
+      "text": "🏍 Реактивні БпЛА на сході Полтавщини у напрямку Диканьки",
+      "location_name": "Połtawa",
+      "lat": 49.5883,
+      "lon": 34.5514,
+      "url": "https://t.me/kpszsu/102297",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102297"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133356+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Samoloty odrzutowe na wschodzie obwodu połtawskiego w kierunku Dykanki",
+      "text_pl": "🏍 Samoloty odrzutowe na wschodzie obwodu połtawskiego w kierunku Dykanki",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "0514efd498749761": {
+      "id": "0514efd498749761",
+      "timestamp": "2026-12-05T17:36:35+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Komunikat Sztabowy / Dyplomacja",
+      "tactical_icon": "📡",
+      "title": "Iran’s Foreign Minister Abbas Araghchi: I am not saying that sanctions are not harmful. Yes, they are harmful. They are ...",
+      "text": "Iran’s Foreign Minister Abbas Araghchi: I am not saying that sanctions are not harmful. Yes, they are harmful. They are costly. But this is a cost to pay for our dignity. This is a cost to pay for our sovereignty, for our independence. And we continue to do so as long as it takes.",
+      "location_name": "Bliski Wschód (Zatoka Perska)",
+      "lat": 48.1904,
+      "lon": 35.1242,
+      "url": "https://t.me/ClashReport/108881",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/108881"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/Yp-VDMXWwNB_OZqc5kqD3TbWpXGttq2YB2d-y_GU5N6E3cmyjZ-U14r-YAmht5TKq-_Ijsr1iR6l_f8u_LJmX2_WHaJSFVwbqjzsUbpewuBK014bHBXJ9CMCu2ggEa0Q-KFRe17_xarDhV6bspMV3PzUsxkiJ1YMqzFRqm0O2bJluIE3zp6fllAhjdu0K_hblMI6ru38jzJYAbhIae9_AWkxfrv2vSbtPJeSdAru_vzFT4pkAUdjH5ZuaUOpIowZtYPbp1d7ygnV5fUoQ65x5RcJyf0HX5NeUKKZmESVEJX1qC65puLDld5BuQ_fmkwzeF0wSysVWGfbu8JULoD3SA"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/8054c0276f.mp4?token=gxQJc0yZLFYMxO1X34LGSFL_pnOrJDXIXah1-iEhaXg6xY2QpqXjuTEjDc3oRtloq5WfFCB4mwp5w4qDw3a4kZ6Bd-1UkXMneAF7JkcEHcNlGzZrPcMa_i0PWOnbjFQVmklIcBun-50Ld9-ZO_UM4QgiZHuSO1U_8zz1IG5Az0OBRoZP-iMxVj7deUu-DDAtU0XhFPT4wHL_vnQf1H7KuR1YGd-e3q5h3jrtm1MYd-7fpJNiyE1Pfx6C5iaspXnDJMwbJAff56uB6oChpcFNRDtnP7MzNw7LogWCKVG8Zw6NrUIKcp9LbxgDyjkVDvyR-c5pJWVJrNLIECg3E2Jc3Q",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-05T21:02:01.133579+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Minister spraw zagranicznych Iranu Abbas Araghchi: Nie twierdzę, że sankcje nie są szkodliwe. Tak, są szkodliwe. oni są...",
+      "text_pl": "Minister spraw zagranicznych Iranu Abbas Araghchi: Nie twierdzę, że sankcje nie są szkodliwe. Tak, są szkodliwe. Są kosztowne. Jest to jednak cena, jaką płacimy za naszą godność. To jest cena, jaką trzeba zapłacić za naszą suwerenność, za naszą niezależność. I będziemy to kontynuować tak długo, jak będzie to konieczne.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "f68cdf680ce32531": {
+      "id": "f68cdf680ce32531",
+      "timestamp": "2026-12-05T17:31:54+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Сумщина: реактивний БпЛА повз Дубов&#x27;язівку курсом на Чернігівщину",
+      "text": "🏍 Сумщина: реактивний БпЛА повз Дубов&#x27;язівку курсом на Чернігівщину",
+      "location_name": "Sumy",
+      "lat": 50.9077,
+      "lon": 34.7981,
+      "url": "https://t.me/kpszsu/102294",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102294"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133358+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Sumyszczyna: odrzutowy UAV przelatuje obok Dubowiazunki w kierunku obwodu czernihowskiego",
+      "text_pl": "🏍 Sumyszczyna: odrzutowy UAV przelatuje obok Dubowiazunki w kierunku obwodu czernihowskiego",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "b970e63223909642": {
+      "id": "b970e63223909642",
+      "timestamp": "2026-12-05T17:30:25+00:00",
+      "country": "Polska",
+      "flag": "🇵🇱",
+      "theater": "Wschodnia Flanka NATO (Polska)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Gen. Błazeusz o dronach z Rosji: Pilot musi mieć pewność, że nie będzie czekał na niego prokurator",
+      "text": "Gen. Błazeusz o dronach z Rosji: Pilot musi mieć pewność, że nie będzie czekał na niego prokurator. Polska w dalszym ciągu musi dostosowywać swoje przepisy do zmieniającego się charakteru zagrożeń ze strony Rosji – wynika ze słów gen. Piotra Błazeusza, przedstawiciela Polski przy Komitetach Wojskowych NATO i UE. Jedną z kwestii, które zdaniem generała wymagają uregulowania, jest odpowiedzialność prawna pilotów podejmujących decyzje o zestrzeliwaniu rosyjskich pocisków nad terytorium naszego kraju.",
+      "title_pl": "Gen. Błazeusz o dronach z Rosji: Pilot musi mieć pewność, że nie będzie czekał na niego prokurator",
+      "text_pl": "Gen. Błazeusz o dronach z Rosji: Pilot musi mieć pewność, że nie będzie czekał na niego prokurator. Polska w dalszym ciągu musi dostosowywać swoje przepisy do zmieniającego się charakteru zagrożeń ze strony Rosji – wynika ze słów gen. Piotra Błazeusza, przedstawiciela Polski przy Komitetach Wojskowych NATO i UE. Jedną z kwestii, które zdaniem generała wymagają uregulowania, jest odpowiedzialność prawna pilotów podejmujących decyzje o zestrzeliwaniu rosyjskich pocisków nad terytorium naszego kraju.",
+      "location_name": "Wschodnia Flanka NATO (Polska)",
+      "lat": 52.0444,
+      "lon": 21.168,
+      "url": "https://defence24.pl/polityka-obronna/gen-blazeusz-o-dronach-z-rosji-pilot-musi-miec-pewnosc-ze-nie-bedzie-czekal-na-niego-prokurator",
+      "tactical_sources": [
+        {
+          "name": "Defence24",
+          "url": "https://defence24.pl/polityka-obronna/gen-blazeusz-o-dronach-z-rosji-pilot-musi-miec-pewnosc-ze-nie-bedzie-czekal-na-niego-prokurator"
+        }
+      ],
+      "media_urls": [
+        "https://cdn.defence24.pl/2025/05/12/1200xpx/Kcq4MrrDMJ5SHFxmgSWxiRnUngzeLR8qWUl0LwHX.wffm.png",
+        "https://cdn.defence24.pl/2025/05/12/320x240px/Kcq4MrrDMJ5SHFxmgSWxiRnUngzeLR8qWUl0LwHX.67q5.png"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "defence24",
+      "verified_by_sources": [
+        "defence24"
+      ],
+      "multi_source_verified": false,
+      "added_at": "2026-12-05T21:02:01.133662+00:00",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "d43c879fae77923f": {
+      "id": "d43c879fae77923f",
+      "timestamp": "2026-12-05T17:27:08+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "В результате российского удара по Ровненской области погибли два человека, — ДСНС Как сообщили украинские спасатели, в р...",
+      "text": "В результате российского удара по Ровненской области погибли два человека, — ДСНС Как сообщили украинские спасатели, в результате удара по региону два человека погибли, еще двое пострадали. Под удар попал сервисный центр в Ровно и жилой сектор поселка Квасилов.",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 47.9236,
+      "lon": 35.069,
+      "url": "https://t.me/astrapress/133125",
+      "tactical_sources": [
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133125"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/Osn4FfJoDdftXhzANs1yfxYxt2EMqDfpDbr6pQ_-55rJOCPtEjpvEpzyCX0R_TF5Zvc0D9u2im01hz9qn8nXqydr8M9X9JhoNFNaq_o0CG4z7UMrI7ohptASGs3CBDxOQTvecH-k3jjmYRIs737LQ8eRwWJ_7_MFN1wzNF2uy4orK41v3t4kOPMRFY2uTh3iKZ4B7rHoB0I7TxZUhhr9ilIOu0SEXwRWwhC1OGLEq9ZMsGYocn86W8ah8G011MNpkQ2MZcZ4EjfE4qsrNC_rWJAY7bOkCjZToc04xpPu3J0YoOSKdksn_tMzeIwXigJcgARRF6vHn-87FvWMWQupPA.jpg",
+        "https://cdn4.telesco.pe/file/Q8prWmLBXrSFfIPEC6lwGjC3Q-vQpnVjkTcD85sv80hIPQp56VGKJiIIPfvCwafw8Hp6t6hDBDpwEeBppTwcSmUXQaw5WrnnQibnNngnSYgoYe-_Fi9fYfvIoTbgT4ArUeLoL-_19qWGwxhwrArP0zkmVrkQrfiWJY5E9BiOnxxbSfyXuYpAEKoCo1IPVO8JZwsG6p5Qq9n_NujqLfQ1C4kXQwnIZnTeP6aHjtXVkguxN1elqjwPDikrxDzks5jEFy5ClXxXMahzBzU8QLSuIgco_ZMis5Tq53m7Lz-uCX5Ld_eGjS6oZN-C7a3hFu8Gr6CbGdwYcC6Pu6lvbuY2AQ.jpg",
+        "https://cdn4.telesco.pe/file/J3gPAddimRSIJgdJNyTrawEJ3Ck7haFAOflEhESIuKxwamdwMndlraX9-_w2Z8MtgmHI5_AABmmm8lr3oURCmZ_l4SGjJMqFUbjl0Le6YFLqAqCsfsNh5MRgfB5QUjT6XBmqOFRlWZd7p5tByhMwBlxXFs-0NTFFIz0WNXUSQ5NkQbxfjbBU5f08SQFnpL5HcyuIlcZv0J8cgcOqPN1st-RQuACXuzTJ9n798MkEvL8hr2Lbxt4MyFQP8GBZvR8bKuwDS6sABfBbMn7QMK4q4_gz4MZlij0maqz9hp2FcLcFe4fu3xLNFCEPEhS8besyqqJo0KrIOqiaeAbnxh9LVw.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "astrapress",
+      "added_at": "2026-12-05T21:02:01.133457+00:00",
+      "verified_by_sources": [
+        "astrapress"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "W wyniku rosyjskiego strajku w obwodzie rówieńskim zginęły dwie osoby – DSNS Jak podali ukraińscy ratownicy, w...",
+      "text_pl": "W wyniku rosyjskiego uderzenia na obwód rówieński zginęły dwie osoby, - DSNS Jak podali ukraińscy ratownicy, w wyniku uderzenia na obwód rówieński dwie osoby zginęły, a dwie kolejne zostały ranne. Zaatakowano ośrodek usługowy w Równem i dzielnicę mieszkaniową wsi Kwasiłów.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "f2c939e80a0238ef": {
+      "id": "f2c939e80a0238ef",
+      "timestamp": "2026-12-05T17:11:58+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА в р-ні Київського водосховища у напрямку Києва",
+      "text": "🏍 Реактивний БпЛА в р-ні Київського водосховища у напрямку Києва",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102293",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102293"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133360+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy UAV w rejonie Zalewu Kijowskiego w kierunku Kijowa",
+      "text_pl": "🏍 Odrzutowy UAV w rejonie Zalewu Kijowskiego w kierunku Kijowa",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "2551e6ec565eafa1": {
+      "id": "2551e6ec565eafa1",
+      "timestamp": "2026-12-05T17:10:25+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА на н.п.Ічня з півночі Чернігівщини",
+      "text": "🏍 Реактивний БпЛА на н.п.Ічня з півночі Чернігівщини",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.8816,
+      "lon": 35.03,
+      "url": "https://t.me/kpszsu/102292",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102292"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133362+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV w Ichnyi z północy obwodu czernihowskiego",
+      "text_pl": "🏍 Odrzutowy UAV w Ichnyi z północy obwodu czernihowskiego",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "beaea5f2ca093c3c": {
+      "id": "beaea5f2ca093c3c",
+      "timestamp": "2026-12-05T17:09:38+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🛵 Харківщина БпЛА на Малу Данилівку.",
+      "text": "🛵 Харківщина БпЛА на Малу Данилівку.",
+      "location_name": "Charków",
+      "lat": 49.9935,
+      "lon": 36.2304,
+      "url": "https://t.me/kpszsu/102291",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102291"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133364+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🛵 obwód charkowski BpLA na Małej Daniliwce.",
+      "text_pl": "🛵 obwód charkowski BpLA na Małej Daniliwce.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "4cf102c121c37de2": {
+      "id": "4cf102c121c37de2",
+      "timestamp": "2026-12-05T17:03:14+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Russian drone hits Ukrainian civilians December 2026",
+      "text": "Russian drone hits Ukrainian civilians December 2026",
+      "location_name": "Inne",
+      "lat": 47.9728,
+      "lon": 34.7744,
+      "url": "https://redd.it/1ydl91n",
+      "tactical_sources": [
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://redd.it/1ydl91n"
+        },
+        {
+          "name": "Telegram (#r_combatfootage)",
+          "url": "https://t.me/r_combatfootage/43221"
+        },
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://t.me/r_combatfootage"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/rahpRJX7hCvsdWonuef78tknTF0-HUAPVI-kZWLrbtHY1u5P0kFBzymZObg0_EiLFFnURc1ZqylS_m4HPELsvMYrPnAxV7QKdez9B9Ke7Fs1N6V2TWWOKVTT5QpcjUEpttSwWw8W2d04YCzyOQB9TAmj0_sLm-ktgtgzBCp6SnxM8lde_kFZ-YFr-tTXU4PpLPdY6QGDI8t5YvePffFrWI-GenjDHyxre_eyCaOqOfYiQAJkMVzOJO2Hp6Hd4zbmUkNP-Bk4zGZw_UQ5V04F6f00aZ5Io4qVczr5xVsb09TKBmMMZYzIgBbfXprwgzcPdCMVwJi7_L93sauimFyn1A"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/68fe2a8a1c.mp4?token=PAOJNvLoC30cnZB3GrgVl1q2oQRHIk_9gBt0S63RA7Hpxo28_rXJ3jX9JgKpMe7HXeSGYRb2v_W5vonHyjJN56Uii9EKVAG2r11wCKC3C3p3qdSRG19QHZlUSlMvR0gPuJiPLug-TNJpl4BCA-V6goOQ9O8JltDfkKXh-C9qfUekjpBWqFRdlQfJGNvr578aSkU9qoC5Ahne3WsYZ3_tZGwhl4434sqcOUK-rAEMMg7zNA5XFmfxRY6yZgYmIyvFX-MuxtOJcDOU8pawsjioW049O2r434kFeOY-61GLaT1JjbuteE8vjNhuRxZSsk6DxSLLRuLtBqOYTO_tKdevRQ",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "r_combatfootage",
+      "added_at": "2026-12-05T21:02:01.133619+00:00",
+      "verified_by_sources": [
+        "r_combatfootage"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Rosyjski dron uderza w ukraińską ludność cywilną w grudniu 2026 r",
+      "text_pl": "Rosyjski dron uderza w ukraińską ludność cywilną w grudniu 2026 r",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "1d4c7132e65b2f08": {
+      "id": "1d4c7132e65b2f08",
+      "timestamp": "2026-12-05T16:41:33+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА в р-ні Канівського водосховища курсом на захід",
+      "text": "🏍 Реактивний БпЛА в р-ні Канівського водосховища курсом на захід",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9716,
+      "lon": 35.0762,
+      "url": "https://t.me/kpszsu/102290",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102290"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133365+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Odrzutowy UAV w rejonie Zbiornika Kaniowskiego zmierza na zachód",
+      "text_pl": "🏍 Odrzutowy UAV w rejonie Zbiornika Kaniowskiego zmierza na zachód",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "56109b5236697168": {
+      "id": "56109b5236697168",
+      "timestamp": "2026-12-05T16:13:06+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
+      "text": "🏍 Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102289",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102289"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133367+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy UAV z obwodu czernihowskiego (za Kozeletsem) w kierunku obwodu kijowskiego.",
+      "text_pl": "🏍 Odrzutowy UAV z obwodu czernihowskiego (za Kozeletsem) w kierunku obwodu kijowskiego.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "a246a0d4203c953b": {
+      "id": "a246a0d4203c953b",
+      "timestamp": "2026-12-05T16:12:28+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід.",
+      "text": "🏍 Київщина: реактивний БпЛА через зону відчуження Чорнобильської АЕС курсом на захід.",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102288",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102288"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133369+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Obwód kijowski: odrzutowiec UAV przez strefę wykluczenia elektrowni jądrowej w Czarnobylu w kierunku zachodnim.",
+      "text_pl": "🏍 Obwód kijowski: odrzutowiec UAV przez strefę wykluczenia elektrowni jądrowej w Czarnobylu w kierunku zachodnim.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "32e25289997dd81c": {
+      "id": "32e25289997dd81c",
+      "timestamp": "2026-12-05T16:07:14+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Komunikat Sztabowy / Dyplomacja",
+      "tactical_icon": "📡",
+      "title": "Путин вновь заявил о «полном контроле» над «ЛНР» «ЛНР полностью под контролем РФ. Ситуация в зоне СВО в Запорожской обла...",
+      "text": "Путин вновь заявил о «полном контроле» над «ЛНР» «ЛНР полностью под контролем РФ. Ситуация в зоне СВО в Запорожской области развивается позитивно», — заявил он. Последний раз Владимир Путин говорил «о полном освобождении» Луганской области Украины как минимум 3 июля. До этого он говорил о «полном контроле» над «ЛНР» с 1 апреля. В конце апреля начальник Генштаба ВС РФ Валерий Герасимов также заявил о том, что «полностью завершено освобождение Луганской народной республики». Тогда Минобороны РФ отчиталось об этом как минимум в пятый раз — впервые Путину доложили об этом в июле 2022 года. В Киеве новые заявления российских властей не комментировали.",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/astrapress/133123",
+      "tactical_sources": [
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133123"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/jGVkJArHHWIsgE4Lgh_Fus2GO10chaLSvAgdvJHXy9GPVQZdWo0sTN4QfLt4BVPVq3IC2gRqARtG6O_5i0FgVxukBHyfM-DGP9DNOYmmNgKTzGSHZImFHQLEOQn5DvhQzqNE54nrlN0CN4_oKSDsQWUITVeSXpLbkE6Y6Xmcv6UPF1JkSBEiek89AF-keSV9nSOdEJLvIBUG5KPJYLPNkLFrSGqhij1q5zq-X5-0ewarJ3lomFoqE-8MJQMtq4JLl8meSrpVzdpXhpHK7TiYDj2NiW3cp1ZYgfElTwn8kA-A7KwXT-YZ0WADO3dBk1EcXOWZ_hCP222gEjvJRiK_kw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/5e359eba96.mp4?token=AwGA-tLcbiFcj104DHqVTlju1NQlA09bCK6IKumgy7AxXxbETAFH6BcQOteEACsmTeN3NU70n39koatm-yBRMJjpEKZVNuGzRWfn_OcapGPyi2q4Cb6t1-KV9xNR-aIE1quOESBJV-giCKzNZSQfwIDisjJB7vcIYY9h6sVDRfBhQZXMHC8cM_33F6RIdwXrC6S_CFkJYyPlcoWMdX1719uL2MXgRfHU3w7cAlrOqlnhFRrwsp9H92AQNiUayyGqFrptzSy_OJ33bQ1FeZRpT1fRCyJRuh8wT31GqsDVqxNnRhSvzEjKV_d5tbKWsaSVK0rfElIRMFXZnfh38mp7z3GBZJ30mbvshvIZcpleK_TE93tu-UlNh_ZMqkneF4Df23DNXEzvAoamRwNH0XakrpuloUtLM7P7C62889-hBb1gYISEa188HQZ6qI8RNIImFQu0516j698g-I6gWeHdFGATZiKO-FQIx1y6bt3C6dgvSZ-167FvVbp8iHkhEEHb9tukZ_9y18UhE1AGuNzQ3K9UxHocLkkv72dwVx6qwnvHGSMnGfOIikHIgk0by0WBAH9PXktvwnK-bkjtiqUg4a7xOOkfHZxTCwNtKUK3kVIdeDn8IbWMTEQ7evVT66IFhnFBw7ja_MxI5BUJPMM0wIod36JxW7lyVv1drbuU09c",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "astrapress",
+      "added_at": "2026-12-05T21:02:01.133459+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Putin ponownie zadeklarował „pełną kontrolę” nad „LPR”. \"ŁRL jest całkowicie pod kontrolą Federacji Rosyjskiej. Sytuacja w strefie NWO w obwodzie zaporoskim...",
+      "text_pl": "Putin ponownie zadeklarował „pełną kontrolę” nad „LPR”. \"ŁRL jest całkowicie pod kontrolą Federacji Rosyjskiej. Sytuacja w strefie Północno-Wschodniego Okręgu Wojskowego w obwodzie zaporoskim rozwija się pozytywnie\" - powiedział. Władimir Putin ostatni raz mówił „o całkowitym wyzwoleniu” obwodu ługańskiego na Ukrainie co najmniej 3 lipca. Wcześniej mówił o „pełnej kontroli” nad „LPR” od 1 kwietnia. Pod koniec kwietnia szef Sztabu Generalnego Sił Zbrojnych Rosji Walerij Gierasimow ogłosił również, że „wyzwolenie Ługańskiej Republiki Ludowej zostało w pełni zakończone”. Wtedy co najmniej piąty raz informowało o tym Ministerstwo Obrony Rosji – po raz pierwszy o Putinie poinformowano o tym w lipcu 2022 roku. Kijów nie skomentował nowych wypowiedzi rosyjskich władz.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "dbfa283199494d69": {
+      "id": "dbfa283199494d69",
+      "timestamp": "2026-12-05T16:03:17+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "Ukrainian MiG-29 pilot shoots down Russian OWA UAV over Black Sea with fox-2, published 5 Dec 2026, music from source",
+      "text": "Ukrainian MiG-29 pilot shoots down Russian OWA UAV over Black Sea with fox-2, published 5 Dec 2026, music from source",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 48.0936,
+      "lon": 34.9898,
+      "url": "https://redd.it/1ydkcfo",
+      "tactical_sources": [
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://redd.it/1ydkcfo"
+        },
+        {
+          "name": "Telegram (#r_combatfootage)",
+          "url": "https://t.me/r_combatfootage/43220"
+        },
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://t.me/r_combatfootage"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/B7Q5pHjHxsF7Oj9wdwsSVUtwWOnXY9tjLobgCOBx9pGSocvVo4hfBtWMwpnECmyTaHZ1Ee9eEczVxFE-hpp3i8atuqajhXKAw16QXHdLSuWJaaWdnQrQ1oDDYnexeYp2uTAQTskbZv6TUqiipgnYgKiFn6sXXMnuaJFayvrqS5L1x1J5jbJk81bnpHhP3_Ak6MsUHp2pzU1Kx6BOJFKzTuEnaHAS5sWW6wzPIAyIBy-KPCBqMGfl8Z2Mz3HPB_HY7W68cKzaatKpre3dXpjZeFHxyY_-ixLNmTkt9zOL9K04MOt-iw1jH-a9BhhQnh7lyCUlgFNuVXfonTOdBSFiBw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/32edd35191.mp4?token=Dj6ehTNhEsY6gNh2iPeCKaCVniP00RVpcNSRkSdDNwsWmBPXAAixx7xJaCKwfqUSkl7i3slOPS1zIIwUtXGaQ-z6rgqRUqwC0it1uiTPAaQGkw16lDqWbtRlNOfx2V3T-tw0sYaAHF3tPzeWBzuhP9ztCeSi8xPhAJFbN5qbcNlazJHHDHXXs18qCYD3EjqMpvASpwLF5FUrNzb1Qo-roAUt2nlic2xzbIidZGgZltwbKO0kRqf_m0ei_TkWiCCVIK9oNRiw2Pcm13UJDfpUbV2TTDPrSsSl0C28mQYfK2o-vSjXFa9zbUD4UkolNlK371Cwg-o6tIt5QsTnPdrtSQ",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "r_combatfootage",
+      "added_at": "2026-12-05T21:02:01.133621+00:00",
+      "verified_by_sources": [
+        "r_combatfootage"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Ukraiński pilot MiG-29 zestrzelił rosyjski UAV nad Morzem Czarnym za pomocą Fox-2, publikacja 5 grudnia 2026, muzyka ze źródła",
+      "text_pl": "Ukraiński pilot MiG-29 zestrzelił rosyjski UAV nad Morzem Czarnym za pomocą Fox-2, publikacja 5 grudnia 2026, muzyka ze źródła",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "dc8a01ed97cf5126": {
+      "id": "dc8a01ed97cf5126",
+      "timestamp": "2026-12-05T16:00:25+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Харківщина: реактивні БпЛА повз Барвінкове в північному напрямку",
+      "text": "🏍 Харківщина: реактивні БпЛА повз Барвінкове в північному напрямку",
+      "location_name": "Charków",
+      "lat": 49.9935,
+      "lon": 36.2304,
+      "url": "https://t.me/kpszsu/102287",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102287"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133371+00:00",
+      "verified_by_sources": [
+        "kpszsu"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "🏍 Obwód charkowski: odrzutowe UAV obok Barwinkowa w kierunku północnym",
+      "text_pl": "🏍 Obwód charkowski: odrzutowe UAV obok Barwinkowa w kierunku północnym",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "fc4aaa77f8cc92f4": {
+      "id": "fc4aaa77f8cc92f4",
+      "timestamp": "2026-12-05T16:00:02+00:00",
+      "country": "Polska",
+      "flag": "🇵🇱",
+      "theater": "Wschodnia Flanka NATO (Polska)",
+      "event_type": "Incydent Powietrzny / Naruszenie Granicy",
+      "tactical_category": "Incydent Powietrzny / Naruszenie Granicy",
+      "tactical_icon": "🚨",
+      "title": "Powinniśmy zestrzeliwać rosyjskie rakiety nad Ukrainą? Kto za to zapłaci? | Defence24Week #178",
+      "text": "Powinniśmy zestrzeliwać rosyjskie rakiety nad Ukrainą? Kto za to zapłaci? | Defence24Week #178. Czy Polska powinna zestrzeliwać drony i rakiety rosyjskie nad Ukrainą? Jeżeli tak, to czym to robić – naziemną obroną powietrzną czy lotnictwem? Jak wygląda sprawa wykrywania zagrożeń nad Ukrainą? Kiedy kupimy nowe samoloty rozpoznania i dozoru przestrzeni powietrznej? O tym rozmawiają w 178 odcinku Defence24 Week Maciej Szopa, Antoni Walkowski i Mariusz Marszałkowski.",
+      "title_pl": "Powinniśmy zestrzeliwać rosyjskie rakiety nad Ukrainą? Kto za to zapłaci? | Defence24Week #178",
+      "text_pl": "Powinniśmy zestrzeliwać rosyjskie rakiety nad Ukrainą? Kto za to zapłaci? | Defence24Week #178. Czy Polska powinna zestrzeliwać drony i rakiety rosyjskie nad Ukrainą? Jeżeli tak, to czym to robić – naziemną obroną powietrzną czy lotnictwem? Jak wygląda sprawa wykrywania zagrożeń nad Ukrainą? Kiedy kupimy nowe samoloty rozpoznania i dozoru przestrzeni powietrznej? O tym rozmawiają w 178 odcinku Defence24 Week Maciej Szopa, Antoni Walkowski i Mariusz Marszałkowski.",
+      "location_name": "Wschodnia Flanka NATO (Polska)",
+      "lat": 52.15,
+      "lon": 20.9088,
+      "url": "https://defence24.pl/polityka-obronna/powinnismy-zestrzeliwac-rosyjskie-rakiety-nad-ukraina-kto-za-to-zaplaci-defence24week-178",
+      "tactical_sources": [
+        {
+          "name": "Defence24",
+          "url": "https://defence24.pl/polityka-obronna/powinnismy-zestrzeliwac-rosyjskie-rakiety-nad-ukraina-kto-za-to-zaplaci-defence24week-178"
+        }
+      ],
+      "media_urls": [
+        "https://cdn.defence24.pl/2026/12/05/1200xpx/ehbhERPTyCCvKXDOzp6MDTeXd6e9eF05XIEwMNMT.jjke.png",
+        "https://cdn.defence24.pl/2026/12/05/320x240px/ehbhERPTyCCvKXDOzp6MDTeXd6e9eF05XIEwMNMT.udmw.png"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "defence24",
+      "verified_by_sources": [
+        "defence24"
+      ],
+      "multi_source_verified": false,
+      "added_at": "2026-12-05T21:02:01.133663+00:00",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "c52b8f47ec3e267b": {
+      "id": "c52b8f47ec3e267b",
+      "timestamp": "2026-12-05T15:49:10+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🛵 БпЛА на Сумщині, курс на Конотоп",
+      "text": "🛵 БпЛА на Сумщині, курс на Конотоп",
+      "location_name": "Sumy",
+      "lat": 50.9077,
+      "lon": 34.7981,
+      "url": "https://t.me/kpszsu/102286",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102286"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133373+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🛵BpLA w obwodzie sumskim, kurs do Konotop",
+      "text_pl": "🛵BpLA w obwodzie sumskim, kurs do Konotop",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
+    },
+    "b09480f71cdeda3c": {
+      "id": "b09480f71cdeda3c",
+      "timestamp": "2026-12-05T15:47:07+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "🏍 Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
+      "text": "🏍 Реактивний БпЛА з Чернігівщини (повз Козелець) у напрямку Київщини.",
+      "location_name": "Kijów",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "url": "https://t.me/kpszsu/102285",
+      "tactical_sources": [
+        {
+          "name": "SP UA (kpszsu)",
+          "url": "https://t.me/kpszsu/102285"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 7,
+      "source_channel": "kpszsu",
+      "added_at": "2026-12-05T21:02:01.133375+00:00",
+      "verified_by_sources": [
+        "kpszsu",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "🏍 Odrzutowy UAV z obwodu czernihowskiego (za Kozeletsem) w kierunku obwodu kijowskiego.",
+      "text_pl": "🏍 Odrzutowy UAV z obwodu czernihowskiego (za Kozeletsem) w kierunku obwodu kijowskiego.",
+      "archived_at": "2026-12-19T19:28:09.562421+00:00"
     }
   }
 }
