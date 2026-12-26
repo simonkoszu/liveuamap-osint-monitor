@@ -1,11 +1,11 @@
 {
   "manifest": {
-    "total_archived": 26651,
+    "total_archived": 26667,
     "retention_days": 14,
     "first_archived_at": "2026-09-23T16:43:07.215300+00:00",
-    "last_archived_at": "2026-12-26T19:16:35.296456+00:00",
+    "last_archived_at": "2026-12-26T23:15:11.437174+00:00",
     "oldest_event_timestamp": "2023-06-05T21:48:13+00:00",
-    "newest_event_timestamp": "2026-12-12T19:03:14+00:00",
+    "newest_event_timestamp": "2026-12-12T23:03:26+00:00",
     "cloud_sync_enabled": false
   },
   "events": {
@@ -1159441,6 +1159441,868 @@
       "multi_source_verified": false,
       "added_at": "2026-12-13T03:31:29.555990+00:00",
       "archived_at": "2026-12-26T19:16:35.294150+00:00"
+    },
+    "0f228afd543beb54": {
+      "id": "0f228afd543beb54",
+      "timestamp": "2026-12-12T23:03:26+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Starcie Lądowe / Szturm",
+      "tactical_icon": "⚔️",
+      "title": "Ukrainian 43rd mechanised brigade evacuates wounded soldier with a help of “Ayudag-6” heavy drone, published 12 Dec 2026",
+      "text": "Ukrainian 43rd mechanised brigade evacuates wounded soldier with a help of “Ayudag-6” heavy drone, published 12 Dec 2026",
+      "location_name": "Inne",
+      "lat": 47.9616,
+      "lon": 35.2268,
+      "url": "https://redd.it/1yjf9os",
+      "tactical_sources": [
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://redd.it/1yjf9os"
+        },
+        {
+          "name": "Telegram (#r_combatfootage)",
+          "url": "https://t.me/r_combatfootage/43290"
+        },
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://t.me/r_combatfootage"
+        }
+      ],
+      "media_urls": [],
+      "video_url": "https://cdn4.telesco.pe/file/bfcbe6846a.mp4?token=dSgjUP4tABpofaGmPtEBduQCAjA62sI1GGVbJnPDyRdJODBhi7-b2uoO7-HkdhoZRuQwBTpELvI7mpICx_fD7DMBbc9HmcOS34oIPiazW_4kIdb16pTaElk1bZjiTMFuUPNWQUJ8p4cIiHPqu5KdBvVy0ofkYMTO4_-m2Fcs1J3BW08_SHGfYPW-tNFyh9sJGmGOAo0uaB4vAlEl8ewUM2j3vMkKisFedRzSZN61NsFh4dS7oIri-UeWtrV-L28yroipg00X2MYsYU1sznHWkwmwkeIHUUqeXXkBgb9OOomMc5J8THpzz4B_xc6NuyvHes407TGbmZn5_EQDTQzqlUBbhBho9FRliNdYHvTRBzl7EATL38uX7hK7gFMxPrfS0GCg35HOR0FcYkRaZcrI62AJlCrP7YYBVn4KgJy3zoAG36lOT0GFh7q-0iEkcPhoFJxry7LA829-I3ou4I8dxA5YoRFX6JOrF7zRgcTkeqZG8an_Oqutil55Al_kkHFyTBMoau-TsnxB7ee3k6WF-uzYJb3TCjIr19orlLdGUBYCxB8LZIRsrVGRwP7X5ITMFFKBG10v311DGMAqWUDfjXSM7sDscDnh-ycSVvjFdO2upcHC79TTa9td7zAshsW0ZrJVgna6YC1BcxoN3WGzBonpOwXyqz-bgo60t7RzUMI",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "r_combatfootage",
+      "added_at": "2026-12-13T03:31:29.555927+00:00",
+      "verified_by_sources": [
+        "r_combatfootage"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Ukraińska 43. brygada zmechanizowana ewakuuje rannego żołnierza przy pomocy ciężkiego drona „Ayudag-6”, opublikowano 12.12.2026",
+      "text_pl": "Ukraińska 43. brygada zmechanizowana ewakuuje rannego żołnierza przy pomocy ciężkiego drona „Ayudag-6”, opublikowano 12.12.2026",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "561eca9014812923": {
+      "id": "561eca9014812923",
+      "timestamp": "2026-12-12T21:49:21+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "ВС РФ атаковали Космический район Запорожья, пострадали три человека, — ОВА «В результате атаки повреждены частные дома…...",
+      "text": "ВС РФ атаковали Космический район Запорожья, пострадали три человека, — ОВА «В результате атаки повреждены частные дома… Ранения получили двое мужчин 72 и 48 лет, а также 70-летняя женщина», — сообщил и.о. главы ОВА Михаил Семикин. 12 декабря в Запорожье объявили день траура по жертвам российских ударов по общественному транспорту: в результате атак 11 декабря по маршрутке и муниципальному автобусу погибли 27 человек. В больницы доставили 39 пострадавших: самому старшему из них 99 лет, самому младшему — семь, сообщал канал «Суспільне».",
+      "location_name": "Zaporoże",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "url": "https://t.me/astrapress/133796",
+      "tactical_sources": [
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133796"
+        },
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133687"
+        },
+        {
+          "name": "suspilne.media",
+          "url": "https://suspilne.media/zaporizhzhia/1464611-39-postrazdalih-25-gospitalizovano-so-vidomo-pro-poranenih-vnaslidok-atak-rf-na-zaporizza-11-grudna/"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/CpJwjzidnfgvCNM3E5McYQAnFMRIc67tHpODvQWAaMfimmYi-xtrtvImst2_m-slPTnDt_WwfaY-f_lnli9W6F6ZOoXflSag1cFhxsJ9ypb7673daQS2sRBAS7ouhQD0xIXg553OE9JEjv5ETFQidSwqHqSKsGE5C215QToXVnfOiAV2DrNilkPVCJX6fD_fk98phzJhIVtHl9VzKDBfIbSPdAZdXZWX6dCPGqUiapJLvmprB2dZUzLNHJ1BFNH-5uNlYHiFJ2d7QghsNlab1hdMgXrt3WeDaak0EumldNiIGkZa8skuwdTe0RsWhioHgbSLmfDMLkwfV9aMnRY_qg.jpg",
+        "https://cdn4.telesco.pe/file/sV4G7MYxozVKKW_-U2U8xRzzUU9aREHriFWt5fqqT12Ako-xXbXa_c2HGSu-sbuz7FKflR_9agZVZd8w0Vnp7yyklo3dJBQspfYaU08hbKBE2pFSJUkAa7gTN0VjkzdCCoFLDRmXUXFCWkgmfe2JVX4fAshJTdPt6TbHVBx9rnmF5c9395C63DnHiQSUwTuGHpBYBQbg8lSSCISl3oT_y5NoyL38Pc2AkvVU1IMINr_usfY1wobuYMYiTPjk7XhZh27oEQQzoAxynAybXRZi4u8xQtDDoREKfc-AZAiYzftm5Gf27aZnKMhYlA1dYJEYWYhYUXQG1Op91ycsY8PMnw.jpg",
+        "https://cdn4.telesco.pe/file/bMUtxA8kOCx79-7ASo0Ryf6joGIMGFpfYc3J--76tQo0Jyi-pNVhgqlyPpovXlb68MDG4kYlL2AAvZo6-1JwexYQTachGK8V-dGJU8PyJvpXCHYzQDJsMtYWtk2ckEYxixcvRfYnEerDPo5NC9q97e1rsU7ZfDwFoQWwcWI6FwjcIrUmFaxG6Vv3QhybhaxJvq-GB_qb1DE5uM3b7V0fJ1kJ59RBHawdePUnPpfQfTVfUvqd6wt_rPX-sh9_K20G1vsOLyrLCAc_WtbxIEfzp_dxUetl8wVagDNqvhmdCSM-i2eoOeelwZajlsV7M6zDpoJm-Y25FlvUC23pVn6xcQ.jpg",
+        "https://cdn4.telesco.pe/file/CGykZ6YQZVUg24SyVYJ-z5APrBQ3TffRPUx4uV-iiWGUpuhClUktYbXsyHmHuzkwAmsoyjqjmQNiAu5ji23VAnqtrckG-MHy6TW6eiuthT4YCnw1qpzxBWJ1ol3XaJT-Lj1IXrs1dBmfgX6QrSFkakUQJfKNWnLK7n2eaEdAb-EsnE6fbNgSPdd7ApinvyDauE-3q41GXHR4AbOfrIAFbFCZma6Wbo6pCGQSZJIjZaBefpaq8z_iUuDVIGuwD-Q1a1bcK3AfRqKKMJxP63v9xf7crswzzjzvTNNZYsedGWVD14mdhiCueLMbjMCuZ288In1hbqjiXCFLEGX-ehc58A.jpg",
+        "https://cdn4.telesco.pe/file/kjuFzuQZ1UtEOEj8bSXtnAhwwfXztjbt3QFLDo31T7Xo_FbDdeLuoIHg4q09UEOLNPPwu_85yqGs0zkQCySIeXG61VYcu5V6AiYEEJSiOkRgBO4bUrYs8NpR8PGW0TjwD6j8L7hQSlb62sC-ZK1ugnziE5JFN8VhHsrmcX63JX8J0HWE5La4dcTlgj8NKA69SnhwMMxDllH52NfofsdRa0_WPE_kisBLT88DGFaQqga2io3n-xYyRyjyS5rASgLQKzfmsEHce8JBBUpY5cpEvR_nCc46HSusXbuLNJdfjhKeMo2DB_0WC5eIKlxi3d9gOd3uSpnniZBksbATvcQUow.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "astrapress",
+      "added_at": "2026-12-13T03:31:29.555746+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "astrapress"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "Rosyjskie Siły Zbrojne zaatakowały Kosmiczny Okręg Zaporoże, trzy osoby zostały ranne, - OVA „W wyniku ataku uszkodzone zostały domy prywatne......",
+      "text_pl": "Rosyjskie Siły Zbrojne zaatakowały Okręg Kosmiczny Zaporoże, trzy osoby zostały ranne, - OVA „W wyniku ataku uszkodzone zostały domy prywatne... Rannych zostało dwóch mężczyzn w wieku 72 i 48 lat oraz 70-letnia kobieta” – powiedział pełniący obowiązki dowódcy. Szef OVA Michaił Semikin. 12 grudnia w Zaporożu ogłoszono dzień żałoby po ofiarach rosyjskich ataków na transport publiczny: w wyniku ataków z 11 grudnia na minibus i autobus miejski zginęło 27 osób. 39 ofiar trafiło do szpitali: najstarsza z nich miała 99 lat, najmłodsza 7 – podał kanał Suspilne.",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "f8c3f1ea27e3d944": {
+      "id": "f8c3f1ea27e3d944",
+      "timestamp": "2026-12-12T21:46:42+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Forbes estimates Eric Trump’s net worth has fallen about 80% in 15 months, from $1.3 billion to roughly $270 million, as...",
+      "text": "Forbes estimates Eric Trump’s net worth has fallen about 80% in 15 months, from $1.3 billion to roughly $270 million, as shares of his bitcoin miner American Bitcoin lost 98% from their peak. READ MORE",
+      "location_name": "Inne",
+      "lat": 47.9108,
+      "lon": 34.8572,
+      "url": "https://t.me/ClashReport/110075",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/110075"
+        },
+        {
+          "name": "clashreport.com",
+          "url": "https://clashreport.com/world/articles/eric-trump-fortune-american-bitcoin-forbes-tlu7dcedjo"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/OYJmnhbXkRTc0CjvXRwURowMQaau8_4KZZyN_cA16mTLL82qJjy43hIGDoNuuOPkn-XjXDmWQVm2qXkoaCM1GH9kU1KzAitgRRuYZWoHNjg88W3vzMwt_jfD313D_Mc1HX_A146YSKtHrMqhzI-NgmyAGhxa8sXhCGMkzMkBpluWOEfNQf2X399j23CHVG8-2CZKMXPs-DCH7BPTr5RBEHxJb9kroBv1RfV-PtFHURYpk-fsOVWO3VgWHee0v87XiVw54dwBZxWPEEwzNXAAiRdhxxdWVwWbHRjEly8rS5fZjw4MG7aT_vaLpi098V2vo173ormBqix26Yi-9_sSjw.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-13T03:31:29.555852+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Forbes szacuje, że majątek netto Erica Trumpa spadł o około 80% w ciągu 15 miesięcy, z 1,3 miliarda dolarów do około 270 milionów dolarów, w związku z...",
+      "text_pl": "Forbes szacuje, że majątek netto Erica Trumpa spadł o około 80% w ciągu 15 miesięcy, z 1,3 miliarda dolarów do około 270 milionów dolarów, ponieważ akcje jego kopalni bitcoinów American Bitcoin straciły 98% w stosunku do szczytu. CZYTAJ WIĘCEJ",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "0167f4e83f6541c7": {
+      "id": "0167f4e83f6541c7",
+      "timestamp": "2026-12-12T21:34:25+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Легковушка пробила ограждение и чуть не вылетела в Москву-реку на юге столицы. Как рассказали SHOT очевидцы, пару часов ...",
+      "text": "Легковушка пробила ограждение и чуть не вылетела в Москву-реку на юге столицы. Как рассказали SHOT очевидцы, пару часов назад они услышали визг шин и гул мотора в районе Новоданиловской набережной. После этого послышался глухой удар, и местные жители увидели легковушку, частично повисшую над Москвой-рекой. Судя по всему, водитель не справился с управлением, пробил ограждение и чуть не вылетел в реку. Точной информации о пострадавших в данный момент нет. #SHOT #Происшествия ☺ Подписаться на SHOT: MAX , Telegram",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.1432,
+      "lon": 35.228,
+      "url": "https://t.me/shot_shot/103098",
+      "tactical_sources": [
+        {
+          "name": "Shot",
+          "url": "https://t.me/shot_shot/103098"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/shot"
+        },
+        {
+          "name": "Shot",
+          "url": "https://t.me/shot_shot"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/saNjxStRAmn_DiSRB5AHGIhmeq3Y7qRAo1DfKZ12Htu67iEk5u5BcE23pW9Qdos2ZyCqA8X-z7X9ybV7DwzAt8VcHMraftUitBWgC7Lx01kJ2jJMbAdIzH4TqUJKsQtybIZbh5NdMSFsI2-kH8xOfnRWkp0WAuXbzY9nbS7KZsUuIFvBo_aBD_NfxUMtLIVnlbZ-7yVpCIS0VaBZpDrqo0WySYbZnMzElGFmQLzRJmndzSbpPJQZBYsUKxNPGLUupyay1xiGvnIlVpnog4mHLmXI-xvVhf1I_qiNUGW_wLoG6o975j3EmGpftZC0kgEQOjgzYL7v9TyVhDYw4p30yA"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/e108ed2942.mp4?token=rkc4wozpnesexj4HFuGo4Lsc-9Lqk5uL-bM30jzBx7ABrEL-saO8QB_AsZnCDqXmr144MqXOe_gje8Ciy_Q1NgowRx9veoau9DaGDlaokifuRQ_rt-dKR9Q9hlX4LRZrmJGKqLbOo0xJKg_-6xQTqHrrga0eEMKkE_qoqT0ub1VfM7I92IisayysVGyn1ExhsmV1jLux_UhIfd9bvRuMIHKtMOJFPxeA-Rk79-fK6tBYqxzVje_gvx9xEx3pwFSQivAPFI6hjSYU-EWa0FUrPDrwdXM5odDWN5V6PRCvPAN_86hr5vxoO_Rrxy9sgLp9HoU-kR1_IS3405-ywx4TNDzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "shot_shot",
+      "added_at": "2026-12-13T03:31:29.555785+00:00",
+      "verified_by_sources": [
+        "shot_shot"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Samochód przedarł się przez płot i prawie wleciał do rzeki Moskwy na południu stolicy. Jak powiedzieli naoczni świadkowie SHOT, kilka godzin...",
+      "text_pl": "Samochód przedarł się przez płot i prawie wleciał do rzeki Moskwy na południu stolicy. Jak powiedzieli naoczni świadkowie SHOT, kilka godzin temu usłyszeli pisk opon i warkot silnika w rejonie nasypu Nowodaniłowskiego. Potem rozległ się głuchy łomot, a lokalni mieszkańcy zobaczyli samochód częściowo wiszący nad rzeką Moskwą. Wszystko wskazuje na to, że kierowca stracił panowanie nad pojazdem, przedarł się przez płot i prawie wpadł do rzeki. Na chwilę obecną nie ma dokładnych informacji o ofiarach. #SHOT #Incydenty ☺ Subskrybuj SHOT: MAX, Telegram",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "ad08a30142b67622": {
+      "id": "ad08a30142b67622",
+      "timestamp": "2026-12-12T21:23:19+00:00",
+      "country": "Iran",
+      "flag": "🇮🇷",
+      "theater": "Bliski Wschód (Zatoka Perska)",
+      "event_type": "Uderzenie Rakietowe / Dron",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "NEW: Russia has fielded a heavier &quot;Geran-5K Seeker&quot; jet drone with a 200 kg warhead. Pro-Russian channels describe the d...",
+      "text": "NEW: Russia has fielded a heavier &quot;Geran-5K Seeker&quot; jet drone with a 200 kg warhead. Pro-Russian channels describe the drone as a jet-powered, cruise-missile-like weapon with a speed of up to 600 km/h, a range of about 600 km, and camera-based terminal guidance to beat jamming. They say it was tested in at least two strikes on the remains of the Antonivsky Bridge near Kherson, punching holes up to 2.5 meters wide in the roadway, and later used against an overpass at the Dnipro hydroelectric plant in Zaporizhzhia.",
+      "location_name": "Zaporoże",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "url": "https://t.me/ClashReport/110071",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/110071"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/nPu6HNne8p020x8Plt_1IZV67GH8uT57Blwh_6y0NlZwxSTvuNTXeb6kvKlO-uYz0XewLUGZ21t4rmORxkHdhLremRvLO4ZmL00G5qF56TWL51TKWzcuTlW41CnnDNCjXsaK9M7iCgLqFVpEku-EU3aLmVncIL12eX5oS0wCK0SoyvVSD-MfIzO63zrFZDkVAjkTGF4a7RRgxXLAgidUzqmmT2d915XFXD3TxwaPcDbkiIeAX46vWSfcJlMUH8ibryUZqhNfDOPSuNUFljKssKuuwoGqlbXdpK7NWb4ftUpw3vSAhvUCfnRZVl7PjDa81NFjJF15YCcX2-OXboApFw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/6bc75723bb.mp4?token=Ab8Lw88Bw1e7G2t1P0fk5WF5hIVdsIG4ofTo5BBI67w9HUM9nIJhVQGzP7PgKicc9E7SXHNcEFhA_l0SzzTtIrts0-7IeG90t89ApVptKbnyzcszQYlMLUZZRTZ0RvBRQs9HkV4aHh7D5sepheAky-IXyzessv4DmnsYOd5ZSw7qcP2faGY4ZUoY7Ac9452cwXaaFxAb8J2rPJTFxYqbpmfk7CoqIOF9XySpsn4VlBTsxQCXI2DrgGCb7-El6SisNV6in6dTOSGNuuosRr492M1-AXFvTrwaFygaWLo-lQCpXCXmXdHc0IfvJD5QqMe0vYKp-8o_LIozVQhiaNooag",
+      "is_video": true,
+      "weapons": [
+        "Shahed / Dron Kamikadze"
+      ],
+      "target_type": "Obiekt Przemysłowy / Fabryka",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-13T03:31:29.555855+00:00",
+      "verified_by_sources": [
+        "clashreport",
+        "astrapress",
+        "OSINT Multi-Radar"
+      ],
+      "multi_source_verified": true,
+      "title_pl": "NOWOŚĆ: Rosja wystawiła cięższy dron odrzutowy „Geran-5K Seeker” z głowicą bojową o masie 200 kg. Kanały prorosyjskie opisują d...",
+      "text_pl": "NOWOŚĆ: Rosja wystawiła cięższy dron odrzutowy „Geran-5K Seeker” z głowicą bojową o masie 200 kg. Kanały prorosyjskie opisują drona jako broń o napędzie odrzutowym, przypominającą pocisk manewrujący, rozwijającą prędkość do 600 km/h, o zasięgu około 600 km i naprowadzającą terminal za pomocą kamery, aby pokonać zakłócenia. Mówi się, że został przetestowany podczas co najmniej dwóch uderzeń w pozostałości mostu Antoniwskiego pod Chersoniem, wybijając w jezdni dziury o szerokości do 2,5 metra, a później został użyty przeciwko wiaduktowi w elektrowni wodnej Dnipro w Zaporożu.",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "9df980f689d08925": {
+      "id": "9df980f689d08925",
+      "timestamp": "2026-12-12T21:21:49+00:00",
+      "country": "Liban",
+      "flag": "🇱🇧",
+      "theater": "Bliski Wschód (Liban)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Netanyahu: This government will not maintain our current lines in the &quot;security zones&quot; in Gaza, Syria and Lebanon. They ...",
+      "text": "Netanyahu: This government will not maintain our current lines in the &quot;security zones&quot; in Gaza, Syria and Lebanon. They will erase all the tremendous &quot;achievements&quot; we secured.",
+      "location_name": "Strefa Gazy",
+      "lat": 31.5017,
+      "lon": 34.4668,
+      "url": "https://t.me/ClashReport/110070",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/110070"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/MObMIzNxFs93m7Spp7oN57Sf_EI1K4D7J-7hKKNxPQH_QNp5pffbEIHnOgxds7LmYAptRKxkpOKs3ItCyzIbG55B3_P5FstGRSL78dHHqWLd75pbYsKoq7Jzx-HxU2LqqhMv2XvLRG7A7pognfX4zdvxW-sxPSOsn2B_A4L8LZZlgs60PEQC3ynd48iYAqOXHMNF-cLVDEtUsxo8qzqm4ETNce5q-N1x8dHgHeD-r1Z_0gTbj5KKm1x0_cPlXzkGpjGpNGYYBiFUsTXEOa1jOJeZvwpnXNjIMEsRwEu0EFg6NGwkuKFbc8wL0DKPd7-rJc9udJmIaKEcrPRuPGopNg"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/3baf28ee1b.mp4?token=PeatLnDk_EHMZr-hlm9NHRM7LkDt9VGqwnrlL2ZECMI6wPKJiu3ILulouYHvyZvHuJ9JDfRUO5ijESJfGGw0SYmt5cqQ2SGU0VEHJWNfb2fMZsr0Mzb4CtTFORzLAHwqwdRugfOK7P-OfdI4EdclcAiYl5mKChjq_aNRjit5zziWwcp1D-ekf5VUz5Nq83lPZG9QojxKKQxpW5KLrOi3VcpyHw4VWSKIa5IIuMdCOH2nc8nkm2k0qAodZBjWXFUzc85N3c-NqUmgzouIwlz4ROMZxCPm7290AlPC_bdUVg1Qqb0B77I34bcGSyKDXH2bbcTqXhHTwFiwcG2AP8BRjw",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-13T03:31:29.555857+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Netanjahu: Ten rząd nie będzie podtrzymywał naszych obecnych linii w „strefach bezpieczeństwa” w Gazie, Syrii i Libanie. Oni ...",
+      "text_pl": "Netanjahu: Ten rząd nie będzie podtrzymywał naszych obecnych linii w „strefach bezpieczeństwa” w Gazie, Syrii i Libanie. Wymażą wszystkie ogromne „osiągnięcia”, które zapewniliśmy.",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "36788809850bd129": {
+      "id": "36788809850bd129",
+      "timestamp": "2026-12-12T21:17:11+00:00",
+      "country": "Izrael i Palestyna",
+      "flag": "🇵🇸 🇮🇱",
+      "theater": "Bliski Wschód (Gaza / Zachodni Brzeg)",
+      "event_type": "Komunikat / Dyplomacja",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Former Israeli Defense Minister Israel Katz: Yesterday, when the IDF came to present the new Defense Minister Lieberman ...",
+      "text": "Former Israeli Defense Minister Israel Katz: Yesterday, when the IDF came to present the new Defense Minister Lieberman with plans for an Israeli attack or a joint attack with the United States, he said: &quot;I don&#x27;t want to hear about this at all. It is not relevant right now.&quot;",
+      "location_name": "Bliski Wschód (Gaza / Zachodni Brzeg)",
+      "lat": 48.1512,
+      "lon": 34.9268,
+      "url": "https://t.me/ClashReport/110068",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/110068"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/Rw0TDaAVKhSe8ETalgWWxBUWcEW5yuETUSqgC-li1Itc0oXkw5KganfVzSCENpC-veP4Qyxpm02xGkE0hwAjB7caUmiR3xqje8kjIifUVrxMY15yaV3P1fcTu0foiMVcDA82hUjV1JLuK02KCXROGxjUYy9MjXIkmkgx2j9k50pJnDTz3pfvg--3nwGuFuFUGgudWjKObnGbo5z_Exv-pED8bde1HcfhRhgQuSF29FH1FaMRqX_FMQ-YIAue9WfXOI8nSq2cQ2WYYSojSqlqtr4IBFjHumg9Yi1DDcHT5vme_O62mPXc8UMBUi7ghLjzCMyd6JWwIWZ-MAdglDi-pw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/2653950a47.mp4?token=pry4RD5a6Ej8l9a8TemdA4ylARvveY9GboPrgTcs5f8QfTe39LORI3Zh3cwOw-ptdVQuR0R2czujv5Gf_V4Gp7cwpzKwGOcy6zFXHBIuzmSPmWVcsaxSVR_pBe1gLq8SvtEbK1OyJioC6pf3tndfBxsUjlULXeUr7riR_LuL74ZfN9FDIDgcB13DRyvRLHtBQxVb3evUur3rpdmycjSMlRYIvxPRqSJ9AKTL6URswLnEtqW1KtAer-goU5RbLF2C40qI7UfVHwIPab9BjQW1HL91VYiWHu_wtdt_LQFZeLJB0Zvi8wNpcW2njxCyRrjRHjd4gqReb5cj1JQnDel6Dw",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-13T03:31:29.555859+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Były izraelski minister obrony Israel Katz: Wczoraj, kiedy IDF przybyło, aby przedstawić nowego ministra obrony Liebermana…",
+      "text_pl": "Były minister obrony Izraela Israel Katz: Wczoraj, kiedy IDF przybyło, aby przedstawić nowemu ministrowi obrony Liebermanowi plany izraelskiego ataku lub wspólnego ataku ze Stanami Zjednoczonymi, powiedział: „Nie chcę w ogóle o tym słyszeć. To nie jest w tej chwili istotne”.",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "fe5934512037d7a2": {
+      "id": "fe5934512037d7a2",
+      "timestamp": "2026-12-12T20:59:01+00:00",
+      "country": "Ukraina",
+      "flag": "🇺🇦",
+      "theater": "Wojna w Europie Wschodniej",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Eksplozja / Detonacja",
+      "tactical_icon": "💥",
+      "title": "📝 Главное от Рыбаря 📝 дайджест материалов за 12 декабря Обсудили, кто (вернее, что) на самом деле может стоять за взрыво...",
+      "text": "📝 Главное от Рыбаря 📝 дайджест материалов за 12 декабря Обсудили, кто (вернее, что) на самом деле может стоять за взрывом на небезызвестном военном заводе в Сербии, а также какого эффекта могут достичь ядерные испытания. ❗️ Подробнее об этих и других темах читайте в нашем дайджесте. ➡️ Рыбарь @rybar — говорим о сложном просто. Основной ресурс нашего аналитического центра. Самые важные и интересные материалы. ▪️ Хроника СВО, бои под Константиновкой ▪️ Как отбить у европейцев желание смотреть на Калининград и как этому помогут ядерные испытания ▪️ Ещё один пример, зачем нужна частная космонавтика ▪️ Политические проблемы на востоке НАТО ➡️ АМЕРИКАРЬ @rybar_america В США снова шутинг , Конгресс избегает шатдауна, а Пентагон создает новый ядерный флот. ➡️ АФРИКАРЬ @rybar_Africa Франция подписала военный договор с ДРК и расширяет сотрудничество с Руандой. В Уагадугу на крупнейшем параде показали армию Буркина-Фасо, которую тренируют российские инструкторы. ➡️ БАЛКАНАРЬ @balkanar В Сербии прогремел сильный взрыв на оборонном заводе, а на еще одном предприятии оборонки вспыхнул пожар. Больше тысячи людей пострадали и потеряли жилье. ➡️ ЕВРОПАРЬ @evropar В Германии дрэг-квин вручили высшую государственную награду страны. В Финляндии будут прослушивать граждан и читать их переписку. ➡️ КАВКАЗАРЬ @caucasar Турецкий ЦБ оставил ключевую ставку на уровне 36%, а в Армении откажутся от иностранных классов в школах: в первую очередь под удар попадет русскоязычное население. ➡️ ЛАТИНАРЬ @rybar_latam Над Кубой сгущаются тучи , а  Эль-Ниньо накрыл Эквадор. ➡️ ОРИЕНТАРЬ @rybar_mena Экспорт иракской нефти через Сирию пока вызывает сомнения , зато от турок в Ирак пошло электричество. Израильтяне взялись за поселенцев, а иранцы отказались от американских подачек. ➡️ ТУРАНАРЬ @rybar_stan Лидеры Средней Азии готовятся к саммиту G20 в Майами: президент Узбекистана решил приехать пораньше, а Токаев опубликовал по этому случаю статью. ©️ Подписывайтесь на все каналы ©️ #дайджест #итоги ✉️ MAX ",
+      "location_name": "Wojna w Europie Wschodniej",
+      "lat": 47.9608,
+      "lon": 35.2358,
+      "url": "https://t.me/rybar/85311",
+      "tactical_sources": [
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/85311"
+        },
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/85307"
+        },
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/85302"
+        },
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar"
+        },
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/85306"
+        },
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/85303"
+        },
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/85305"
+        },
+        {
+          "name": "Rybar",
+          "url": "https://t.me/rybar/85308"
+        },
+        {
+          "name": "#rybar_america",
+          "url": "https://t.me/rybar_america"
+        },
+        {
+          "name": "#rybar_america",
+          "url": "https://t.me/rybar_america/3110?single"
+        },
+        {
+          "name": "#rybar_america",
+          "url": "https://t.me/rybar_america/3112"
+        },
+        {
+          "name": "#rybar_america",
+          "url": "https://t.me/rybar_america/3113"
+        },
+        {
+          "name": "#rybar_africa",
+          "url": "https://t.me/rybar_Africa"
+        },
+        {
+          "name": "#rybar_africa",
+          "url": "https://t.me/rybar_africa/6566"
+        },
+        {
+          "name": "#rybar_africa",
+          "url": "https://t.me/rybar_africa/6563"
+        },
+        {
+          "name": "#balkanar",
+          "url": "https://t.me/balkanar"
+        },
+        {
+          "name": "#balkanar",
+          "url": "https://t.me/balkanar/3327"
+        },
+        {
+          "name": "#balkanar",
+          "url": "https://t.me/balkanar/3326"
+        },
+        {
+          "name": "#evropar",
+          "url": "https://t.me/evropar"
+        },
+        {
+          "name": "#evropar",
+          "url": "https://t.me/evropar/4077"
+        },
+        {
+          "name": "#evropar",
+          "url": "https://t.me/evropar/4076"
+        },
+        {
+          "name": "#caucasar",
+          "url": "https://t.me/caucasar"
+        },
+        {
+          "name": "#caucasar",
+          "url": "https://t.me/caucasar/2845"
+        },
+        {
+          "name": "#caucasar",
+          "url": "https://t.me/caucasar/2846"
+        },
+        {
+          "name": "#rybar_latam",
+          "url": "https://t.me/rybar_latam"
+        },
+        {
+          "name": "#rybar_latam",
+          "url": "https://t.me/rybar_latam/4592"
+        },
+        {
+          "name": "#rybar_latam",
+          "url": "https://t.me/rybar_latam/4593"
+        },
+        {
+          "name": "#rybar_mena",
+          "url": "https://t.me/rybar_mena"
+        },
+        {
+          "name": "#rybar_mena",
+          "url": "https://t.me/rybar_mena/7912"
+        },
+        {
+          "name": "#rybar_mena",
+          "url": "https://t.me/rybar_mena/7913"
+        },
+        {
+          "name": "#rybar_mena",
+          "url": "https://t.me/rybar_mena/7911"
+        },
+        {
+          "name": "#rybar_mena",
+          "url": "https://t.me/rybar_mena/7909"
+        },
+        {
+          "name": "#rybar_mena",
+          "url": "https://t.me/rybar_mena/7908"
+        },
+        {
+          "name": "#rybar_stan",
+          "url": "https://t.me/rybar_stan"
+        },
+        {
+          "name": "#rybar_stan",
+          "url": "https://t.me/rybar_stan/2855"
+        },
+        {
+          "name": "#rybar_stan",
+          "url": "https://t.me/rybar_stan/2856"
+        },
+        {
+          "name": "#addlist",
+          "url": "https://t.me/addlist/iGHEfAGrdWU5YWNh"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/Rybar"
+        },
+        {
+          "name": "qr.nspk.ru",
+          "url": "https://qr.nspk.ru/BS1A0068ID10D33B9IBAQRQ4M9T0NIFN?type=01&amp;bank=100000000008&amp;crc=36CB"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/AqRQx-kic4uxsed_qKLvRFkfoGYPbVwGw6b1useUhXYBQn0_du6a1pv8bJ25N7psaRvNw-2amnIWrpvDvTa3hdrJYh6lK1Ogi-TGRhprfTIcCjcJh9gXsWMcMDomKmo5Tmh2HLP2iSxYiDaBBFoEWxY-4cshIWjDUOsZ3B056ngXMyhjU81jxcpqHIdtmTK1DzZWGovbXO-F6vdF9zThT_KoL0yAcEEDcNh9lenx7_sv5Y0_VaH8HiEft4dGtjnlK3QykJ7MIFaD4iFAD9ffrqiY-sQ2Zhb3UK3rgIFpm521TevU69DMugAge3y51O34GIjfZMJGkRzW4k6axGYsPw"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/26d54017cc.mp4?token=jF0aW2nwoK7xWGBJHjT-AVtiHULGXTaCUmsIAUkYVA13VoXx9dcFGc_IJPymBZTo8WnYlxmB6U7e6cc4wjED9ihSBMqgCsevQIGwHyAzxEuFz6u47GujOZMmwZWnPZKP_vDmVP2U4IRGMcDb7u0kMm_UKoZ-d4U9vTkxvoFjOKhiNtN2ZtoEHmSIP-58w2QyOKLs2MRLFy5tHk9KxXhERWDL2tGg4Mqc1kPZvFEiPu2gaDmn1q20mF19-6rkxTvz5uPtt0YIUuUUakE2UWunEAqvH-wCureZyFcZeHreMu5t1OEY38Y91ttohkUUclrSIuamG2pU5_2ONRDPpAbS-IWOpGPPJgrUDPjvR3m_yJOfwRxPGsEpzEljmzYPM_ib305LxFaLPd8quvZ40nG9StDJNw4Nax8aoRuL-b8n-6oBPvwGr8dv3EhiyaKqNfG_gV9yGSa5ZYGah72x-eD3NdPOT5KFLz0rHzzCgVpF21iBWL2Mh-pu7emhKtuQ6RrzYc-exPxNBiFoTJJ4PSz4BcA7I0RbPUvvLPVvJS478EhQjqh_St8RHpk-3Wpaz8lMgpmY2V0l6NDEKTgkiX0IrwOxzwQ6jsb7EQRO3f6H6YGX2g2aDZYSErWvG97giqxzjDm64dEXG5M0_9VmmbDUMpm4EEasNpxSft6FvnJPxA8",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Obiekt Przemysłowy / Fabryka",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "rybar",
+      "added_at": "2026-12-13T03:31:29.555824+00:00",
+      "verified_by_sources": [
+        "rybar"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "📝 Najważniejsze z Rybara 📝 zestawienie materiałów z 12 grudnia Rozmawialiśmy o tym, kto (a raczej co) tak naprawdę może stać za eksplozją...",
+      "text_pl": "📝 Najważniejsze z Rybara 📝 podsumowania materiałów z 12 grudnia Rozmawialiśmy o tym, kto (a raczej co) tak naprawdę może stać za eksplozją w znanym zakładzie wojskowym w Serbii, a także jaki efekt mogą przynieść próby nuklearne. ❗️Więcej na te i inne tematy przeczytasz w naszym podsumowaniu. ➡️ Rybak @rybar - o skomplikowanych rzeczach mówimy po prostu. Główny zasób naszego centrum analitycznego. Najważniejsze i najciekawsze materiały. ▪️Kronika Północnego Okręgu Wojskowego, bitwy pod Konstantinowką ▪️Jak zniechęcić Europejczyków do patrzenia na Kaliningrad i jak w tym pomogą testy nuklearne ▪️Kolejny przykład na to, dlaczego potrzebna jest prywatna astronautyka ▪️Problemy polityczne na wschodzie NATO ➡️ AMERYKAŃSKI @rybar_america W USA znów są żarty, Kongres unika przestoju, a Pentagon tworzy nową flotę nuklearną. ➡️ AFRYKA @rybar_Africa Francja podpisała traktat wojskowy z DRK i rozszerza współpracę z Rwandą. W Wagadugu podczas największej parady pokazano armię Burkina Faso, która jest szkolona przez rosyjskich instruktorów. ➡️ BAŁKANARY @balkanar W Serbii doszło do silnej eksplozji w zakładzie zbrojeniowym, a w innym zakładzie zbrojeniowym wybuchł pożar. Ponad tysiąc osób zostało rannych i straciło domy. ➡️ EUROPAR @evropar W Niemczech drag queen została uhonorowana najwyższą w kraju nagrodą państwową. W Finlandii obywatele będą podsłuchiwani, a ich korespondencja będzie czytana. ➡️ CAUCASAR @caucasar Turecki Bank Centralny pozostawił podstawową stopę procentową na poziomie 36%, a w Armenii odmówią zajęć z języka obcego w szkołach: w pierwszej kolejności uderzy to w ludność rosyjskojęzyczną. ➡️ ŁACIŃSKI @rybar_latam Chmury zbierają się nad Kubą, a El Nino ogarnęło Ekwador. ➡️ ORIENTARY @rybar_mena Eksport irackiej ropy przez Syrię wciąż stoi pod znakiem zapytania, ale prąd trafił do Iraku od Turków. Izraelczycy przyjęli osadników, a Irańczycy odmówili amerykańskiej datków. ➡️ TURANAR @rybar_stan Przywódcy Azji Centralnej przygotowują się do szczytu G20 w Miami: Prezydent Uzbekistanu zdecydował się na wcześniejsze przybycie, a Tokajew opublikował z tej okazji artykuł. ©️ Subskrybuj wszystkie kanały ©️ #digest #results ✉️ MAX",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "6eefd0ed8870fe56": {
+      "id": "6eefd0ed8870fe56",
+      "timestamp": "2026-12-12T20:35:38+00:00",
+      "country": "Inne / Globalne",
+      "flag": "🌐",
+      "theater": "Inne",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Vance declares “the era of globalism is over” in prepared remarks for Fortune 100 CEOs. He argues Trump “won the argumen...",
+      "text": "Vance declares “the era of globalism is over” in prepared remarks for Fortune 100 CEOs. He argues Trump “won the argument” on open borders, H-1B visas and offshored factories. READ MORE",
+      "location_name": "Inne",
+      "lat": 48.1552,
+      "lon": 34.9676,
+      "url": "https://t.me/ClashReport/110065",
+      "tactical_sources": [
+        {
+          "name": "Clash Report",
+          "url": "https://t.me/ClashReport/110065"
+        },
+        {
+          "name": "clashreport.com",
+          "url": "https://clashreport.com/world/articles/vance-era-of-globalism-over-ceos-wz4lmqx6kn"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/ep24_1gyBGeI7CRByxsQIg4LGF66d_WFvAYwvbJa8GC7dEShurd0vPkgTQm6iIeT_rvXE_9NVoWUAraiwBnH3DaAsNxWwcRRql6_oUsPhux-7uByTE28ZhE7wqWl03KxmLKODKtbrKCvC6O_CuifcAmTZ7Moxz4nDRYd52uvkMeYsb98pHYZdd3_MU7g76PJgGISRt7P0Z2OhDIsjkOaKh2AWoPf8FWYt3VCsCi22e5ZqZuwk0nrlHCD_YiYiU29IR2NUUaNpk_oqy1N_A_6fSe6wtnCE2OafcYT8fk-kBSe0S8kbqPBl9ksfMgUHzGKJK97PWOsTZWidHSxHZJeUQ.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "clashreport",
+      "added_at": "2026-12-13T03:31:29.555861+00:00",
+      "verified_by_sources": [
+        "clashreport"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Vance w przygotowanych uwagach dla dyrektorów generalnych z listy Fortune 100 stwierdza, że ​​„era globalizmu dobiegła końca”. Twierdzi, że Trump „wygrał spór…",
+      "text_pl": "Vance w przygotowanych uwagach dla dyrektorów generalnych z listy Fortune 100 stwierdza, że ​​„era globalizmu dobiegła końca”. Twierdzi, że Trump „wygrał spór” w sprawie otwartych granic, wiz H-1B i fabryk offshore. CZYTAJ WIĘCEJ",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "812f8c2a686aede1": {
+      "id": "812f8c2a686aede1",
+      "timestamp": "2026-12-12T20:09:43+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Eksplozja / Detonacja",
+      "tactical_icon": "💥",
+      "title": "Десять человек, в том числе шестеро детей, пострадали при взрыве газа в частной бане на Ставрополье. Всё произошло в пос...",
+      "text": "Десять человек, в том числе шестеро детей, пострадали при взрыве газа в частной бане на Ставрополье. Всё произошло в посёлке Новокумском. На территории частного дома взорвалась газовоздушная смесь, после чего баню охватил пожар. Огонь распространился на 40 квадратных метров. Все пострадавшие получили травмы, их состояние пока уточняется. На месте продолжают работать пожарные. Upd: Число пострадавших выросло до 12 человек — шесть взрослых и шестеро детей. Всех госпитализировали. BAZA в Telegram BAZA в MAX",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.07,
+      "lon": 34.9178,
+      "url": "https://t.me/bazabazon/51642",
+      "tactical_sources": [
+        {
+          "name": "Baza",
+          "url": "https://t.me/bazabazon/51642"
+        },
+        {
+          "name": "Baza",
+          "url": "https://t.me/bazabazon"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/baza"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/Jw2qw-6x1DsojS8PvqGPRuVLdl8o25Egw427T-KEz88ErkWEcKfHY6jpvxd6uTLfzDsolRpVVXxqsEbn1cMa5dpGsiU0ZIwfE1k2HSO_uq6rBnvcTW33l8WJizDxhQqTZYrwKTb2xy7IDe_h4fKEDmA3uKDmQzA98_6KBjLxjLNwZbjN693IWdKSla-8gDmH_zr2hnmZ-KKqJrGsyqwNDZr507Wm7SwjaJQHDaHOGE7tqdlx4yptUdAwK2WaoTFHPFnrQZqsKkQhFCfP0MQ-BX8hCLPLhUAY00jBTzI0oTuVqH1it3ikthPslYdkMDkQ2b-0S74D27PZJP2NWJL0kg.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "bazabazon",
+      "added_at": "2026-12-13T03:31:29.555775+00:00",
+      "verified_by_sources": [
+        "bazabazon"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Dziesięć osób, w tym sześcioro dzieci, zostało rannych w wyniku wybuchu gazu w prywatnej łaźni w obwodzie stawropolskim. Wszystko wydarzyło się w...",
+      "text_pl": "Dziesięć osób, w tym sześcioro dzieci, zostało rannych w wyniku wybuchu gazu w prywatnej łaźni w obwodzie stawropolskim. Wszystko wydarzyło się we wsi Nowokumski. Mieszanka gazowo-powietrzna eksplodowała na terenie prywatnego domu, po czym łaźnia stanęła w ogniu. Ogień rozprzestrzenił się na 40 metrów kwadratowych. Wszystkie ofiary zostały ranne, ich stan jest nadal ustalany. Strażacy nadal pracują na miejscu zdarzenia. Aktualizacja: Liczba ofiar wzrosła do 12 osób – sześciu dorosłych i sześcioro dzieci. Wszyscy zostali hospitalizowani. BAZA w Telegramie BAZA w MAX",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "4dba4032cfeb195a": {
+      "id": "4dba4032cfeb195a",
+      "timestamp": "2026-12-12T20:09:08+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Eksplozja / Detonacja",
+      "tactical_icon": "💥",
+      "title": "Шестеро детей и четверо взрослых ранены при взрыве газа в бане в Ставропольском крае. В посёлке Новокумском на улице Ком...",
+      "text": "Шестеро детей и четверо взрослых ранены при взрыве газа в бане в Ставропольском крае. В посёлке Новокумском на улице Комсомольской произошёл взрыв газовоздушной смеси в бане частного дома. После этого начался пожар на площади 40 квадратных метров. Сотрудников МЧС вызвали местные жители. По их словам, звук взрыва был очень мощным. Возгорание уже локализовано. Пострадали 10 человек. Их состояние и степень тяжести травм уточняются. ☺ Подписаться на SHOT: MAX , Telegram",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 47.9824,
+      "lon": 35.1878,
+      "url": "https://t.me/shot_shot/103089",
+      "tactical_sources": [
+        {
+          "name": "Shot",
+          "url": "https://t.me/shot_shot/103089"
+        },
+        {
+          "name": "max.ru",
+          "url": "https://max.ru/shot"
+        },
+        {
+          "name": "Shot",
+          "url": "https://t.me/shot_shot"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/cgTFvz672p2ko8zT_aSzUMj337zTyFi9W_p_g-HPpZqBP66IPmexEXVseIAfLVzPA-x9lMd6mcWtm-Ws383QTo8YGUa5OFdBGLiZMozm012NOuyLBPLmPTwBvnB9wHjwwa3rJMqCUGa8rg75InPhh44TyD204TZueNwZH7WDtYhECLmxnT0ArdTl_XFGWlc14DCcp8k66bN5K6rbfFYIvqq_z88b1LX2VGTQyDmuXs9HKRlgmS19ToY2ss16KccbE1DQRXzwzlHYnnQ4WPn6JgoUWZDzPNozB0qxScupsI8Lqfq9R1rJmoYg65xSXkklhYJZ1cJ0iyeFWTDo7ofEhA.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": true,
+      "threat_score": 5,
+      "source_channel": "shot_shot",
+      "added_at": "2026-12-13T03:31:29.555787+00:00",
+      "verified_by_sources": [
+        "shot_shot"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Sześcioro dzieci i czworo dorosłych zostało rannych w wyniku wybuchu gazu w łaźni na terytorium Stawropola. We wsi Nowokumski przy ulicy Kom...",
+      "text_pl": "Sześcioro dzieci i czworo dorosłych zostało rannych w wyniku wybuchu gazu w łaźni na terytorium Stawropola. We wsi Nowokumski przy ulicy Komsomolskiej doszło do eksplozji mieszanki gazowo-powietrznej w łaźni prywatnego domu. Następnie na powierzchni 40 metrów kwadratowych wybuchł pożar. Pracownicy Ministerstwa Sytuacji Nadzwyczajnych zostali wezwani przez okolicznych mieszkańców. Według nich odgłos eksplozji był bardzo potężny. Pożar został już zlokalizowany. 10 osób zostało rannych. Trwa wyjaśnianie ich stanu i ciężkości obrażeń. ☺ Subskrybuj SHOT: MAX, Telegram",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "eff937f21244ac70": {
+      "id": "eff937f21244ac70",
+      "timestamp": "2026-12-12T20:05:01+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Россия готовит дальнейшие диверсии в Европе и наращивает численность военных в Калининградской области в десятки раз, — ...",
+      "text": "Россия готовит дальнейшие диверсии в Европе и наращивает численность военных в Калининградской области в десятки раз, — Зеленский   По данным украинской разведки, Россия планирует создать в Калининградской области новую общевойсковую армию численностью более…",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.1164,
+      "lon": 35.129,
+      "url": "https://t.me/astrapress/133795",
+      "tactical_sources": [
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133795"
+        }
+      ],
+      "media_urls": [
+        "https://cdn1.telesco.pe/file/rBpho_uPyinVgj0qUTIolSWb-9i3cVh0N1_2QjMoaKYCPPMsk2iaMwVzAMRjtsU3rv0gDBou8UAlEs8F4NKGju9Op9j-Ep52155qjNDvphd4bgvpjP5YH0sGavxtdbIpd0IKIzykdf5SqBvc1epvWVPIc_WXyGvryFwWgNXBRpgT0mvodH4YJ3wfrh7tcQpPHAGecd2xWccpTmL8YP-FL900Tvk0dFjIZswDhNISUmu1jk_SviVg5Vv3QyQX0pX8Vuq6fcr-9iMcmZhjLGCqtUITYMn2YrAou9FqHuHeXiMUtB2IamBPyR960uGz53JLALs-ZRfXjXkPvsWZIptfEw.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "astrapress",
+      "added_at": "2026-12-13T03:31:29.555748+00:00",
+      "verified_by_sources": [
+        "astrapress"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Rosja przygotowuje dalszy sabotaż w Europie i dziesięciokrotnie zwiększa liczebność personelu wojskowego w obwodzie kaliningradzkim,...",
+      "text_pl": "Rosja przygotowuje dalszy sabotaż w Europie i dziesięciokrotnie zwiększa liczebność personelu wojskowego w obwodzie kaliningradzkim, - Zełenski Według ukraińskiego wywiadu Rosja planuje utworzenie w obwodzie kaliningradzkim nowej połączonej armii zbrojnej w sile ponad...",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "bce6da6c00d91dfd": {
+      "id": "bce6da6c00d91dfd",
+      "timestamp": "2026-12-12T20:03:22+00:00",
+      "country": "Pakistan / Afganistan",
+      "flag": "🇵🇰 🇦🇫",
+      "theater": "Azja Południowa",
+      "event_type": "Starcie Lądowe",
+      "tactical_category": "Starcie Lądowe / Szturm",
+      "tactical_icon": "⚔️",
+      "title": "Pakistan military raid Taliban hideout, 3 Taliban neutralised, North Waziristan 11th December",
+      "text": "Pakistan military raid Taliban hideout, 3 Taliban neutralised, North Waziristan 11th December",
+      "location_name": "Waziristan, Pakistan",
+      "lat": 32.3,
+      "lon": 69.85,
+      "url": "https://redd.it/1yjaikr",
+      "tactical_sources": [
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://redd.it/1yjaikr"
+        },
+        {
+          "name": "Telegram (#r_combatfootage)",
+          "url": "https://t.me/r_combatfootage/43289"
+        },
+        {
+          "name": "Reddit (r/CombatFootage)",
+          "url": "https://t.me/r_combatfootage"
+        }
+      ],
+      "media_urls": [
+        "https://cdn4.telesco.pe/file/LEOsJ5sTNyIBgev5_5u86Bu9f0jAdlxpiuiF3GLNBgJGYIqka37B0h3lVQqIRohp31shproJZIm3aZboOXG85mASzUVEDwzuQVYNE5w-9N-mbDwI410Ez4XMjIo5eB9wy0mOK8nkqgj7JAcgj13s9DA8QNntIRqd3jfMTP--oAHuNqZP6gLJEsYwFYYYxsp1BlWopoa7VthXDr0OTRm54sA1MCM8wt0Vbz2bHBpanwzJkk2FUGVCUiK-1G4JRHpq19sLObdnKZkjgLZq0--Bht1EVQcqAZPjAHsRPJEy2altC-b3ognl-H4PSGbViF3Y47WyIMP2z_F8DHSVio-vMQ"
+      ],
+      "video_url": "https://cdn4.telesco.pe/file/d469bc7437.mp4?token=TZ6dQIrhPrn2f1_oSGWGExFiX00nDFFFIOcm6FwqvhbA5_aZqW-FnOsCkJ8ifciVIdvnyF_sm0gmw0T7pqdHMyPegS42UVkLVEDWhEugdpaSZBiDmhhl8NCpc7UZHOyL5HdSS7egSBnssSqUmjJ7wPsiQuHk5MbjXUUMvlwOGyutnyhWQlC2ONFyqiWs4OWKXyAPpti6RWXXBE3D71yiNjmS-8XZ_2kVlMutNs0kBvYzyf8ljpeNYzkx6tL7vig6NgN3XVEcw74N3yLl7GfAMWyNNQh_TZr9FA_XNO3wd6vqSpEUZtCA-zP5Ycj__GY2a0tCUccn4qGGdDw3JkyWOQ",
+      "is_video": true,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "r_combatfootage",
+      "added_at": "2026-12-13T03:31:29.555929+00:00",
+      "verified_by_sources": [
+        "r_combatfootage"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Pakistański nalot wojskowy na kryjówkę talibów, 3 zneutralizowanych talibów, Północny Waziristan, 11 grudnia",
+      "text_pl": "Pakistański nalot wojskowy na kryjówkę talibów, 3 zneutralizowanych talibów, Północny Waziristan, 11 grudnia",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "4c4b9a43b8a0f9c1": {
+      "id": "4c4b9a43b8a0f9c1",
+      "timestamp": "2026-12-12T19:58:45+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "Правительство Бельгии ушло в отставку Премьер-министр Бельгии Барт де Вевер 12 декабря подал королю Филиппу прошение об ...",
+      "text": "Правительство Бельгии ушло в отставку Премьер-министр Бельгии Барт де Вевер 12 декабря подал королю Филиппу прошение об отставке правительства. Монарх принял его решение и поручил кабинету продолжить работу в статусе временного правительства, отвечающего за текущие дела. Причиной политического кризиса, как пишут местные СМИ, стал провал переговоров между пятью партиями правящей коалиции по бюджету на 2027 год. Участники коалиции не смогли договориться о мерах по сокращению бюджетного дефицита. Власти планировали сэкономить около 10 млрд евро к 2029 году. Разногласия касались, в частности, сокращения социальных расходов, финансирования здравоохранения и возможного повышения НДС. Социалисты выступали против урезания социальных гарантий и предлагали увеличить налоговую нагрузку на состоятельных граждан.",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 47.8268,
+      "lon": 35.2802,
+      "url": "https://t.me/astrapress/133794",
+      "tactical_sources": [
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133794"
+        }
+      ],
+      "media_urls": [
+        "https://cdn1.telesco.pe/file/P3eS4QoHcM9VI0B39mQvVy0jwFACBusToL1WuUJOkrGdJgeTlKhFZPGUYq2ONfwpaDaLbpikTkjSy7kjg7QpAKm-urgPUhnKJ7CKwOyxRsoHp_xQvEXKCn1UU8NfJYKkfZqMz8vOAZ7vq_GyAqyOGhNU_scv8OYTO33mX1Z3yYU7jKVobu8VmlVNqH3uGxtAywKLKKCl63xH4S3KjV53J3WECEv7tDfOW7oTt5sV9DcrwfuCnaCkfvw1TdXWnA90fwwxEAihGC61Ijdt6bdkpz-TzODXm2xkdVynqwea0DRXniBWz5JXgHJQc2JjOueWIkAM96PL0WuyvJkeV1XTJA.jpg"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "astrapress",
+      "added_at": "2026-12-13T03:31:29.555751+00:00",
+      "verified_by_sources": [
+        "astrapress"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "Rząd belgijski podał się do dymisji. 12 grudnia belgijski premier Bart de Wever złożył petycję do króla Filipa o...",
+      "text_pl": "Rząd belgijski podał się do dymisji. 12 grudnia premier Belgii Bart de Wever zwrócił się do króla Filipa z prośbą o dymisję rządu. Monarcha przyjął jego decyzję i polecił gabinetowi kontynuować pracę w charakterze rządu tymczasowego odpowiedzialnego za sprawy bieżące. Przyczyną kryzysu politycznego, jak piszą lokalne media, była fiasko negocjacji pomiędzy pięcioma partiami koalicji rządzącej w sprawie budżetu na 2027 rok. Uczestnikom Koalicji nie udało się dojść do porozumienia w sprawie działań mających na celu zmniejszenie deficytu budżetowego. Władze planowały zaoszczędzić do 2029 r. ok. 10 mld euro. Nieporozumienia dotyczyły w szczególności cięć wydatków socjalnych, finansowania służby zdrowia i ewentualnej podwyżki podatku VAT. Socjaliści sprzeciwiali się cięciom w gwarancjach socjalnych i proponowali zwiększenie obciążeń podatkowych zamożnych obywateli.",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "511622bf9694c2df": {
+      "id": "511622bf9694c2df",
+      "timestamp": "2026-12-12T19:35:01+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Atak Dronów Kamikadze",
+      "tactical_icon": "🛸",
+      "title": "12 человек пострадали при атаке ВСУ на город Валуйки в Белгородской области, — губернатор Александр Шуваев В городе Валу...",
+      "text": "12 человек пострадали при атаке ВСУ на город Валуйки в Белгородской области, — губернатор Александр Шуваев В городе Валуйки после атаки на коммерческий объект одной женщине оказали помощь на месте — она получила осколочные ранения лица. Двух других женщин доставили в больницу. В самом здании произошло возгорание. При атаке на инфраструктурный объект в округе произошло частичное отключение электроэнергии. Кроме того, в Валуйскую ЦРБ поступили еще четверо детей: девочки 4, 6, 8 лет и 14-летний мальчик с осколочными ранениями, а также пять женщин с различными травмами. По оценке медиков, в тяжелом состоянии находятся одна женщина и один ребенок. В городе полностью уничтожены два коммерческих объекта. В поселке Уразово от удара беспилотника сгорело коммерческое здание.",
+      "location_name": "Biełgorod, Rosja",
+      "lat": 50.5954,
+      "lon": 36.5873,
+      "url": "https://t.me/astrapress/133793",
+      "tactical_sources": [
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133793"
+        },
+        {
+          "name": "#aleksandr_shuvaev",
+          "url": "https://t.me/aleksandr_shuvaev/3042"
+        }
+      ],
+      "media_urls": [],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "astrapress",
+      "added_at": "2026-12-13T03:31:29.555753+00:00",
+      "verified_by_sources": [
+        "astrapress"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "12 osób zostało rannych podczas ataku Sił Zbrojnych Ukrainy na miasto Waluiki w obwodzie białogorodskim, – gubernator Aleksander Szuwajew W mieście Waluiki...",
+      "text_pl": "12 osób zostało rannych podczas ataku Sił Zbrojnych Ukrainy na miasto Waluiki w obwodzie białogorodskim – gubernator Aleksander Szuwajew. W mieście Valuiki, po ataku na obiekt handlowy, jednej kobiecie udzielono pomocy na miejscu – otrzymała rany od odłamków twarzy. Dwie inne kobiety zostały zabrane do szpitala. W samym budynku doszło do pożaru. Podczas ataku na obiekt infrastrukturalny w dzielnicy nastąpiła częściowa przerwa w dostawie prądu. Ponadto do Centralnego Szpitala Okręgowego w Walujskiej przyjęto jeszcze czworo dzieci: dziewczynki w wieku 4, 6, 8 lat i 14-letniego chłopca z ranami odłamkowymi, a także pięć kobiet z różnymi obrażeniami. Według lekarzy stan jednej kobiety i jednego dziecka jest ciężki. Całkowitemu zniszczeniu uległy dwa obiekty handlowe w mieście. We wsi Urazowo w wyniku ataku drona spłonął budynek handlowy.",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
+    },
+    "25dae49d3869cdb6": {
+      "id": "25dae49d3869cdb6",
+      "timestamp": "2026-12-12T19:29:24+00:00",
+      "country": "Rosja",
+      "flag": "🇷🇺",
+      "theater": "Wojna w Europie Wschodniej (Obszar FR)",
+      "event_type": "Incydent Bojowy",
+      "tactical_category": "Incydent Bojowy",
+      "tactical_icon": "⚔️",
+      "title": "В Риме тысячи человек вышли на митинг против высокой стоимости жизни. Полиция применила водометы В итальянской столице с...",
+      "text": "В Риме тысячи человек вышли на митинг против высокой стоимости жизни. Полиция применила водометы В итальянской столице состоялась массовая демонстрация против роста стоимости жизни, увеличения военных расходов и политики правительства Джорджи Мелони. Акцию организовали профсоюз USB, студенческие объединения, политические организации и общественные движения. Участники прошли от площади Республики до площади Сан-Джованни, требуя отставки правительства и перенаправления средств с военных расходов на образование, здравоохранение и социальную поддержку. На отдельных участках маршрута произошли столкновения с полицией. Некоторые демонстранты бросали в правоохранителей бутылки, камни, петарды и дымовые шашки. Полиция применила водометы и провела несколько разгонов. Организаторы акции утверждают, что на улицы вышли около 100 тыс. человек. Фото: La Repubblica",
+      "location_name": "Wojna w Europie Wschodniej (Obszar FR)",
+      "lat": 48.0848,
+      "lon": 34.8878,
+      "url": "https://t.me/astrapress/133787",
+      "tactical_sources": [
+        {
+          "name": "Astra",
+          "url": "https://t.me/astrapress/133787"
+        }
+      ],
+      "media_urls": [
+        "https://cdn1.telesco.pe/file/oMFzjj7jPEw1TvmOpY1ui-RzIsv8UGlu0_Pw1AYu5lm875Ym_r4r1zVJ44tPU2zGQWKHjARWfi4yIKyvLF6IucKOipFenqgZW2i60Tw7BylgzT_0E1JVtRe7sP2ImWxlIf786IkWmwYGUEDn5X5WcWB_-YbdNIX6BEUcSiSvK7nYqSmnus_4QbbDIxjkxOxbPETHCEqt63LO2xQbATTXG88p7g0YtLdZ4vdqD3EOLbA1SvWvyYrBJ0hoYrf8sbaSVUJOrX7DDKsUz4SfCFeL4c-3Htc5Qd5jyNTu80Wqd5DvWoiqySnqbrGxCWW2T5sKd4EwpnGg5p5l5G4g5g5oDQ.jpg",
+        "https://cdn1.telesco.pe/file/ILBlfILnxpbOQZ8eNsb3qpH_73wTid6UHPSKTZ_BM-YXnr-hPdltL7w99UYKuFn-ROHe3pou5VnfHdTKVxICzCEwC1UPQaTlVQHuTeVGRZV6-d3sLInytEhIFs2orbWloZ5PyuWsG2bNS_j8-eLsIQkafPIn5Zv8KpEW0epElGiNYNDYMxjKJyMyJvgOA-rb5kmdQLrw4cbMM_4btAIfhedgj5GwSa_8DlMTD77snp_IcvNxXXN3hMf-s-au6wZ_HiXOsHr7Xizmd6g6O_NR6YCnakQ4uHJYklT_mGL2sK6Wq4y_BWM3WjrhUoyFiEg8t9ffJwP-mP2GpjxXieD4gA.jpg",
+        "https://cdn1.telesco.pe/file/bwgd6z6gvLpnmk9pP6LuyE4jDfpyrZGQ58BAUpF4l7fIZT7Xh_uw9Vc_VLPkuCN9MKX8Gm1VbAwX8v5m68qevw9ilJlM6RsJoNHPflkZrcMS_7nEO9gv2YqBgZWd_7c8ZzQ1GjINLuctrH_1bxFBxQPbCpAVNLXRUJKDrXmFS6ujwoQwQB-Cr1y1nkaw2HoxBc8Vi3u6zOWno6RvxBrCREP0iWWFmlRDz6naG4U98Y3FQVb3VytHly6LwvJr41j9ENIo5lGutviVbnoxqZUtjLvPVVyY1fcn4nDRT84_b68VmqnVTi4WO9wSx9czL_BYB01OMvN13WkjD5vKdrHbtQ.jpg",
+        "https://cdn1.telesco.pe/file/XGEDkol3ej2lgeIMQMxYXb1rz92AEvy5rItlAWzEWAaPiU28FNLv3WY1_ec-r5clJrk79etMKMSYY3Mxu-U5Swp4YMHX7sNselJaDg6yk9G7y06G_rrulzSTKKsOmxPJ4fLMeJ1m5Fr7qvU4tnkX922RvK_kc-g_82pClvnronjHOltyDTbBI8eoS_7Mb7aJnAPJZ_Z8yzuK4mGFaXbtvdN9jLKOqK5aKWftHL_NBJg25l5MAaJllJvXyfbJ26ZNAIiXDG7ctgYlkDGJEI6_ifQPPPOXZFFuyx4LyPxK9Ww2uZhPW_pWhWvkbJcWGJRyahyYukpnhGpxSPHcxPweVw.jpg",
+        "https://cdn1.telesco.pe/file/i3jf355OctMnec3vXufM1H4wSUasD-sjp28vQGuWgQovQMoCNNUkcSFSfwLVaAg9EnQWuTHO0PhC5rcqpzyOrZglbUvWfF6S6syu1_XIKdRgmK6ODNDsJ10vhWPD3WXPbEjMqvk9edKUQc27Yqv-L0gRbij9W88cS5NEnt5kiCUCYkjfmPJ4AW-8v9QCHXrwSCp_XkI38VnNhAOk7a7o0VDvLLXWGy-ToFo7pWt-y-0J500H7ZaYgOl-kPExEkX3gZGV-HNCr_LCG6LIi2xfsoXOwmxbZtmyUSqK7kGCGpH6WWMVTTmYZjFSUfkrcMP-rrcXh5-0hLsk4nPMQD1WdQ.jpg",
+        "https://cdn1.telesco.pe/file/WvbRUD1OQ61SmYDui3F9SdZ5geh8DiKFTIKoxQSaBwyQwMDDqmTQ6zvtkhPxbfv9V7PFE9TdXr7HrvAHx2Pa4GQEABoLsfQ0AhB_DEw4UoS6laveDSdQhIe9O9OZ1BM0quiAOwdpi5ZwwBZR0KK_97K55fjVa7_mpxdZOVO1472Zy8eMxhtRJ_0QOiMzaB_XbcLdvBcM8NPudTC6JZjR8Zb45xb9wMifQ5AbL4ELpEJk9NO1Gt5zQQRa26ZMPKZ4KvoUiXTp5v9lElPtuQHqcBJEPJAJStEYy3Ru9LrTw8aex2tvDEq3H_YznA_51vpvC8ABRKwedgge6tAMZ9ouSQ"
+      ],
+      "video_url": null,
+      "is_video": false,
+      "weapons": [],
+      "target_type": "Pozycje / Teren Działań",
+      "is_fire": false,
+      "threat_score": 5,
+      "source_channel": "astrapress",
+      "added_at": "2026-12-13T03:31:29.555755+00:00",
+      "verified_by_sources": [
+        "astrapress"
+      ],
+      "multi_source_verified": false,
+      "title_pl": "W Rzymie tysiące ludzi protestowało przeciwko wysokim kosztom życia. Policja użyła armatek wodnych w stolicy Włoch...",
+      "text_pl": "W Rzymie tysiące ludzi protestowało przeciwko wysokim kosztom życia. Policja użyła armatek wodnych. W stolicy Włoch odbyła się masowa demonstracja przeciwko rosnącym kosztom życia, zwiększonym wydatkom na wojsko i polityce rządu Giorgi Meloni. Akcję zorganizowały związek zawodowy USB, stowarzyszenia studenckie, organizacje polityczne i ruchy społeczne. Uczestnicy maszerowali od Piazzale Repubblica do Piazza San Giovanni, żądając dymisji rządu i przekierowania środków z wydatków wojskowych na edukację, opiekę zdrowotną i pomoc społeczną. Na niektórych odcinkach trasy doszło do starć z policją. Część demonstrantów rzucała w funkcjonariuszy organów ścigania butelkami, kamieniami, petardami i bombami dymnymi. Policja użyła armatek wodnych i przeprowadziła kilka akcji represyjnych. Organizatorzy akcji podają, że na ulice wyszło ok. 100 tys. osób. Zdjęcie: La Repubblica",
+      "archived_at": "2026-12-26T23:15:11.435185+00:00"
     }
   }
 }
